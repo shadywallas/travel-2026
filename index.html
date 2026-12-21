@@ -359,7 +359,7 @@ window.dash = (function () {
   </section>
 
   <ul class="tc-notes" id="tc-notes">
-    <li>Day 1 is Friday 25 December, after the overnight flight from Cairo on Thursday 24 December; the plans end on Friday 1 January and you fly home on Saturday 2 January. Japan (November) is the exception: the same Japan plan in the cheapest week of November, to compare costs.</li>
+    <li>Day 1 is Friday 25 December, after the overnight flight from Cairo on Thursday 24 December; the plans end on Friday 1 January and you fly home on Saturday 2 January. There are two exceptions. Japan (November) is the same Japan plan in the cheapest week of November, to compare costs. Japan (booked) is the trip that is booked: ten days in Tokyo, flying home on the evening of Sunday 3 January.</li>
     <li>The number of days per stop is chosen for each route; open Plan notes (the (i) button at the top of each plan) to see why.</li>
     <li>Each plan has at most one or two beach days, and no swimming, pool or onsen from 24 to 28 December (days 1 to 4).</li>
     <li>On a phone, the TikTok and YouTube buttons open the apps when they are installed, and the website otherwise. On a computer, video and photo buttons open TikTok, YouTube Shorts or Google Images search results in a new tab.</li>
@@ -544,7 +544,7 @@ window.dash = (function () {
       addLine(c.days[l.day] || (c.days[l.day] = newBucket()), l);
       var cb = c.cities[city] || (c.cities[city] = newBucket());
       addLine(cb, l);
-      if (l.category === 'accommodation') (cb.nights || (cb.nights = {}))[l.day] = true;
+      if (l.category === 'accommodation' && l.usd > 0) (cb.nights || (cb.nights = {}))[l.day] = true;
     });
     return out;
   }

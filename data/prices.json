@@ -1464,6 +1464,334 @@
   "source": ""
  },
  {
+  "country": "Japan (booked)",
+  "day": 0,
+  "category": "flights",
+  "item": "Direct economy return for two, Cairo–Tokyo Narita, out 24 Dec and back 3 Jan, already paid: EGP 99,232 at EGP 54.33 per USD",
+  "usd": 1826,
+  "source": ""
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 0,
+  "category": "visa",
+  "item": "Japan tourist visas for two, already issued (same fee estimate as the other Japan plans)",
+  "usd": 40,
+  "source": "https://www.eg.emb-japan.go.jp/itpr_en/00_000059.html"
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 1,
+  "category": "accommodation",
+  "item": "APA Hotel Asakusa Kaminarimon Minami, Standard Double, room only, already paid: ¥161,568 for 9 nights (¥17,952 a night)",
+  "usd": 111,
+  "source": ""
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 1,
+  "category": "transport",
+  "item": "Access Express, Narita to Asakusa, 2 × ¥1,276",
+  "usd": 16,
+  "source": ""
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 1,
+  "category": "food",
+  "item": "Gyukatsu dinner or a convenience-store supper",
+  "usd": 13,
+  "source": ""
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 2,
+  "category": "accommodation",
+  "item": "APA Hotel Asakusa Kaminarimon Minami, Standard Double, room only, already paid: ¥161,568 for 9 nights (¥17,952 a night)",
+  "usd": 111,
+  "source": ""
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 2,
+  "category": "transport",
+  "item": "Ginza line to Akihabara and back, for two",
+  "usd": 6,
+  "source": ""
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 2,
+  "category": "food",
+  "item": "Tempura bowls at Daikokuya (from ¥2,300 each), snacks and matcha gelato",
+  "usd": 38,
+  "source": ""
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 2,
+  "category": "food",
+  "item": "Simple dinner in Asakusa (Imahan sukiyaki would be ¥15,000 to ¥25,000 each)",
+  "usd": 31,
+  "source": ""
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 3,
+  "category": "accommodation",
+  "item": "APA Hotel Asakusa Kaminarimon Minami, Standard Double, room only, already paid: ¥161,568 for 9 nights (¥17,952 a night)",
+  "usd": 111,
+  "source": ""
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 3,
+  "category": "transport",
+  "item": "Metro and Yurikamome to Toyosu and Ginza, for two",
+  "usd": 9,
+  "source": ""
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 3,
+  "category": "activity",
+  "item": "teamLab Planets, 2 × from ¥4,600",
+  "usd": 57,
+  "source": "https://www.teamlab.art/e/planets/"
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 3,
+  "category": "food",
+  "item": "Seafood lunch at Senkyaku Banrai",
+  "usd": 25,
+  "source": ""
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 3,
+  "category": "food",
+  "item": "Sushi dinner at Sushi no Midori, Ginza (sets from ¥3,600 each)",
+  "usd": 49,
+  "source": ""
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 4,
+  "category": "accommodation",
+  "item": "APA Hotel Asakusa Kaminarimon Minami, Standard Double, room only, already paid: ¥161,568 for 9 nights (¥17,952 a night)",
+  "usd": 111,
+  "source": ""
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 4,
+  "category": "transport",
+  "item": "Metro and JR for the day, for two",
+  "usd": 9,
+  "source": ""
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 4,
+  "category": "activity",
+  "item": "Shibuya Sky, entry before 15:00, 2 × ¥2,700",
+  "usd": 33,
+  "source": "https://www.shibuya-scramble-square.com/sky/"
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 4,
+  "category": "food",
+  "item": "Yuzu ramen lunch at AFURI Harajuku and coffee",
+  "usd": 37,
+  "source": ""
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 4,
+  "category": "food",
+  "item": "Tsukemen at Fuunji, and snacks",
+  "usd": 37,
+  "source": ""
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 5,
+  "category": "accommodation",
+  "item": "APA Hotel Asakusa Kaminarimon Minami, Standard Double, room only, already paid: ¥161,568 for 9 nights (¥17,952 a night)",
+  "usd": 111,
+  "source": ""
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 5,
+  "category": "transport",
+  "item": "Trains Asakusa–Maihama return and Disney Resort Line, for two",
+  "usd": 9,
+  "source": ""
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 5,
+  "category": "activity",
+  "item": "Tokyo DisneySea 1-Day Passport, 2 × ¥11,900",
+  "usd": 147,
+  "source": "https://www.tokyodisneyresort.jp/en/ticket/index/202612/"
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 5,
+  "category": "food",
+  "item": "Lunch, dinner and snacks in the park",
+  "usd": 46,
+  "source": ""
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 6,
+  "category": "accommodation",
+  "item": "APA Hotel Asakusa Kaminarimon Minami, Standard Double, room only, already paid: ¥161,568 for 9 nights (¥17,952 a night)",
+  "usd": 111,
+  "source": ""
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 6,
+  "category": "transport",
+  "item": "Toei Asakusa line and Yurikamome, for two",
+  "usd": 17,
+  "source": ""
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 6,
+  "category": "activity",
+  "item": "Comiket 109 wristbands, 2 × about ¥1,300 (the morning price; the afternoon one may be cheaper)",
+  "usd": 16,
+  "source": "https://www.comiket.co.jp/info-a/TAFO/C109TAFO/index.html"
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 6,
+  "category": "food",
+  "item": "Lunch, and dinner in DiverCity",
+  "usd": 44,
+  "source": ""
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 7,
+  "category": "accommodation",
+  "item": "APA Hotel Asakusa Kaminarimon Minami, Standard Double, room only, already paid: ¥161,568 for 9 nights (¥17,952 a night)",
+  "usd": 111,
+  "source": ""
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 7,
+  "category": "transport",
+  "item": "Trains Asakusa–Maihama return, for two",
+  "usd": 9,
+  "source": ""
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 7,
+  "category": "activity",
+  "item": "Tokyo Disneyland 1-Day Passport, 2 × ¥11,900",
+  "usd": 147,
+  "source": "https://www.tokyodisneyresort.jp/en/ticket/index/202612/"
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 7,
+  "category": "food",
+  "item": "Lunch and snacks in the park, and toshikoshi soba in Asakusa",
+  "usd": 56,
+  "source": ""
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 8,
+  "category": "accommodation",
+  "item": "APA Hotel Asakusa Kaminarimon Minami, Standard Double, room only, already paid: ¥161,568 for 9 nights (¥17,952 a night)",
+  "usd": 111,
+  "source": ""
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 8,
+  "category": "transport",
+  "item": "Metro for the day, for two",
+  "usd": 6,
+  "source": ""
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 8,
+  "category": "activity",
+  "item": "Tokyo Skytree tickets, 2 × about ¥2,600",
+  "usd": 32,
+  "source": ""
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 8,
+  "category": "food",
+  "item": "New Year sweets at ENGAWA and simple meals",
+  "usd": 25,
+  "source": ""
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 9,
+  "category": "accommodation",
+  "item": "APA Hotel Asakusa Kaminarimon Minami, Standard Double, room only, already paid: ¥161,568 for 9 nights (¥17,952 a night)",
+  "usd": 111,
+  "source": ""
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 9,
+  "category": "transport",
+  "item": "Metro for the day, for two",
+  "usd": 6,
+  "source": ""
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 9,
+  "category": "food",
+  "item": "Ramen lunch, coffee in Ginza and dinner",
+  "usd": 77,
+  "source": ""
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 10,
+  "category": "accommodation",
+  "item": "No hotel night: check out of APA Hotel Asakusa Kaminarimon Minami by 10:00, evening flight home",
+  "usd": 0,
+  "source": ""
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 10,
+  "category": "transport",
+  "item": "Access Express, Asakusa to Narita, 2 × ¥1,276",
+  "usd": 16,
+  "source": ""
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 10,
+  "category": "food",
+  "item": "Light lunch, snacks and an airport dinner",
+  "usd": 37,
+  "source": ""
+ },
+ {
   "country": "Japan",
   "day": 0,
   "category": "flights",

@@ -686,6 +686,244 @@
   "query": "SM by the Bay Manila Bay sunset"
  },
  {
+  "country": "Japan (booked)",
+  "day": 1,
+  "kind": "activity",
+  "name": "Asakusa Gyukatsu dinner",
+  "query": "Asakusa Gyukatsu beef cutlet"
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 1,
+  "kind": "romantic",
+  "name": "Kaminarimon gate at night",
+  "query": "Kaminarimon gate night Asakusa"
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 2,
+  "kind": "activity",
+  "name": "Senso-ji and Nakamise street",
+  "query": "Senso-ji Asakusa Nakamise"
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 2,
+  "kind": "activity",
+  "name": "Akihabara anime shops and arcades",
+  "query": "Akihabara anime shops arcade"
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 2,
+  "kind": "activity",
+  "name": "Suzukien matcha gelato",
+  "query": "Suzukien matcha gelato Asakusa"
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 2,
+  "kind": "romantic",
+  "name": "Sukiyaki at Asakusa Imahan",
+  "query": "Asakusa Imahan sukiyaki"
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 3,
+  "kind": "activity",
+  "name": "teamLab Planets",
+  "query": "teamLab Planets Toyosu"
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 3,
+  "kind": "activity",
+  "name": "Toyosu Senkyaku Banrai food hall",
+  "query": "Toyosu Senkyaku Banrai food"
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 3,
+  "kind": "activity",
+  "name": "Ginza department store food halls",
+  "query": "Ginza depachika food hall"
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 3,
+  "kind": "romantic",
+  "name": "teamLab Planets light rooms",
+  "query": "teamLab Planets couple"
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 4,
+  "kind": "activity",
+  "name": "Meiji Jingu and Takeshita Street",
+  "query": "Meiji Jingu Harajuku"
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 4,
+  "kind": "activity",
+  "name": "Shibuya Crossing",
+  "query": "Shibuya Scramble Crossing"
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 4,
+  "kind": "activity",
+  "name": "AFURI yuzu ramen",
+  "query": "AFURI Harajuku yuzu shio ramen"
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 4,
+  "kind": "activity",
+  "name": "Kamakura (alternative day)",
+  "query": "Kamakura Great Buddha Hasedera"
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 4,
+  "kind": "romantic",
+  "name": "Shibuya Sky by day",
+  "query": "Shibuya Sky rooftop daytime"
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 5,
+  "kind": "activity",
+  "name": "Tokyo DisneySea",
+  "query": "Tokyo DisneySea Fantasy Springs"
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 5,
+  "kind": "romantic",
+  "name": "Mediterranean Harbor at night",
+  "query": "Tokyo DisneySea Mediterranean Harbor night"
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 6,
+  "kind": "activity",
+  "name": "Comiket 109 cosplay",
+  "query": "Comiket cosplay Tokyo Big Sight"
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 6,
+  "kind": "activity",
+  "name": "Odaiba Gundam statue",
+  "query": "Unicorn Gundam statue Odaiba"
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 6,
+  "kind": "romantic",
+  "name": "Rainbow Bridge from Odaiba",
+  "query": "Odaiba Rainbow Bridge night"
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 7,
+  "kind": "activity",
+  "name": "Tokyo Disneyland",
+  "query": "Tokyo Disneyland winter"
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 7,
+  "kind": "activity",
+  "name": "Toshikoshi soba",
+  "query": "Toshikoshi soba Tokyo"
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 7,
+  "kind": "romantic",
+  "name": "Senso-ji midnight bell",
+  "query": "Senso-ji New Year midnight bell"
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 8,
+  "kind": "activity",
+  "name": "Hatsumode and omikuji at Senso-ji",
+  "query": "Senso-ji hatsumode omikuji"
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 8,
+  "kind": "activity",
+  "name": "ENGAWA Asakusa tea sweets",
+  "query": "ENGAWA Asakusa cafe"
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 8,
+  "kind": "activity",
+  "name": "Tokyo Camii mosque",
+  "query": "Tokyo Camii mosque"
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 8,
+  "kind": "romantic",
+  "name": "Tokyo Skytree view",
+  "query": "Tokyo Skytree observation deck night"
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 9,
+  "kind": "activity",
+  "name": "Emperor’s New Year greeting",
+  "query": "Imperial Palace New Year greeting"
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 9,
+  "kind": "activity",
+  "name": "Ginza sales and fukubukuro",
+  "query": "Ginza fukubukuro New Year sale"
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 9,
+  "kind": "activity",
+  "name": "T’s Tantan vegan ramen",
+  "query": "T's Tantan vegan ramen Tokyo Station"
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 9,
+  "kind": "romantic",
+  "name": "Café de l’Ambre",
+  "query": "Cafe de l'Ambre Ginza"
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 10,
+  "kind": "activity",
+  "name": "Don Quijote Asakusa",
+  "query": "Don Quijote Asakusa"
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 10,
+  "kind": "activity",
+  "name": "Nakamise street gifts",
+  "query": "Nakamise street souvenirs"
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 10,
+  "kind": "romantic",
+  "name": "Sumida River walk",
+  "query": "Sumida River walk Asakusa Skytree"
+ },
+ {
   "country": "Japan",
   "day": 1,
   "kind": "activity",

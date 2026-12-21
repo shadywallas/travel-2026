@@ -81,6 +81,15 @@
   "source": "https://en.wikipedia.org/wiki/Manila"
  },
  {
+  "country": "Japan (booked)",
+  "city": "Tokyo",
+  "high_c": 12.0,
+  "low_c": 3.8,
+  "humidity_pct": 56,
+  "rainy_days": 5.8,
+  "source": "https://en.wikipedia.org/wiki/Tokyo#Climate"
+ },
+ {
   "country": "Japan",
   "city": "Tokyo",
   "high_c": 12.0,

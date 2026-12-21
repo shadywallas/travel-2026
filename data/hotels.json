@@ -99,6 +99,17 @@
   "booking_url": "https://www.booking.com/hotel/ph/seda-bonifacio-global-city.html"
  },
  {
+  "country": "Japan (booked)",
+  "city": "Tokyo",
+  "order": 1,
+  "hotel": "APA Hotel Asakusa Kaminarimon Minami",
+  "style": "3-star city hotel, Asakusa",
+  "why": "Already booked: a Standard Double for 9 nights, 25 December to 3 January, a few steps from the Kaminarimon gate, Senso-ji and Asakusa station, with a direct train to Narita. Breakfast is not included (¥2,000 each a day), and the city tax is paid at the hotel. Check-out is by 10:00.",
+  "query": "APA Hotel Asakusa Kaminarimon Minami",
+  "image": "",
+  "booking_url": "https://www.booking.com/searchresults.html?ss=APA+Hotel+Asakusa+Kaminarimon+Minami"
+ },
+ {
   "country": "Japan",
   "city": "Tokyo",
   "order": 1,

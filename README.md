@@ -1,6 +1,6 @@
 # New Year Trip Destination Comparison
 
-A small static website comparing city and activity trips for 24 Dec to 2 Jan (plus Japan in November for comparison), with day-by-day plans, recommended hotels, and links to TikTok, YouTube Shorts and photo searches for each activity.
+A small static website comparing city and activity trips for 24 Dec to 2 Jan (plus Japan in November for comparison, and the booked Tokyo trip, 24 Dec to 3 Jan), with day-by-day plans, recommended hotels, and links to TikTok, YouTube Shorts and photo searches for each activity.
 
 ## Files
 
@@ -24,7 +24,7 @@ Each row in `data/prices.json` is one cost line:
 
 - `country` matches `country` in `trips.json`, and `day` matches `day` in `itinerary.json`. The page uses the itinerary to find the city for that day, so city totals follow the plan automatically.
 - `day` 0 is for costs of the whole trip: international flights and visas.
-- `category` is one of `transport`, `activity`, `accommodation`, `food`, `flights` or `visa`. Hotels have one `accommodation` row per night (the night of that day).
+- `category` is one of `transport`, `activity`, `accommodation`, `food`, `flights` or `visa`. Hotels have one `accommodation` row per night (the night of that day); a last day with no hotel night has a row with `usd` 0, which the page does not count as a night.
 - `usd` is the total for both people, in whole US dollars.
 - `source` is the page the price came from, or an empty string for an estimate.
 
