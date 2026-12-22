@@ -1,0 +1,768 @@
+[
+ {
+  "country": "Japan (booked)",
+  "id": "hotel",
+  "group": "base",
+  "layer": "Hotel and airport",
+  "kind": "hotel",
+  "name": "APA Hotel Asakusa Kaminarimon Minami",
+  "days": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "lat": 35.7096,
+  "lng": 139.79514,
+  "maps_query": "APA Hotel Asakusa Kaminarimon Minami",
+  "note": "The hotel, 25 December to 3 January. Check-in closes at midnight and check-out is by 10:00.",
+  "activities": []
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "narita-t1",
+  "group": "base",
+  "layer": "Hotel and airport",
+  "kind": "airport",
+  "name": "Narita Airport Terminal 1",
+  "days": [
+   1,
+   10
+  ],
+  "lat": 35.7654,
+  "lng": 140.38599,
+  "maps_query": "Narita Airport Terminal 1",
+  "note": "Land at 18:30 on 25 December. The flight home leaves at 20:30 on 3 January.",
+  "activities": []
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "asakusa-station",
+  "group": "base",
+  "layer": "Hotel and airport",
+  "kind": "station",
+  "name": "Asakusa station (Toei Asakusa line)",
+  "days": [
+   1,
+   10
+  ],
+  "lat": 35.70896,
+  "lng": 139.79657,
+  "maps_query": "Asakusa Station Toei Asakusa Line, Tokyo",
+  "note": "Direct trains to and from Narita Terminal 1, about an hour.",
+  "activities": []
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "kaminarimon",
+  "group": "asakusa",
+  "layer": "Around the hotel (Asakusa)",
+  "kind": "historic",
+  "name": "Kaminarimon gate",
+  "days": [
+   1,
+   7
+  ],
+  "lat": 35.71113,
+  "lng": 139.79637,
+  "maps_query": "Kaminarimon Gate, Asakusa, Tokyo",
+  "note": "The lit-up gate on the first evening. On New Year's Eve the queue for Senso-ji starts here.",
+  "activities": [
+   "Kaminarimon gate at night"
+  ]
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "asakusa-gyukatsu",
+  "group": "asakusa",
+  "layer": "Around the hotel (Asakusa)",
+  "kind": "food",
+  "name": "Asakusa Gyukatsu",
+  "days": [
+   1
+  ],
+  "lat": 35.71077,
+  "lng": 139.79602,
+  "maps_query": "Asakusa Gyukatsu, Kaminarimon, Taito, Tokyo",
+  "note": "Beef cutlet; closes at about 22:00, so it only works on the first night if you are early.",
+  "activities": []
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "sensoji",
+  "group": "asakusa",
+  "layer": "Around the hotel (Asakusa)",
+  "kind": "temple",
+  "name": "Senso-ji temple",
+  "days": [
+   2,
+   7,
+   8
+  ],
+  "lat": 35.7134,
+  "lng": 139.79553,
+  "maps_query": "Senso-ji Temple, Asakusa, Tokyo",
+  "note": "Morning visit on day 2, the midnight bell on New Year's Eve, and the first shrine visit and omikuji late on 1 January.",
+  "activities": [
+   "Senso-ji and Nakamise street",
+   "Senso-ji midnight bell",
+   "Hatsumode and omikuji at Senso-ji"
+  ]
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "nakamise",
+  "group": "asakusa",
+  "layer": "Around the hotel (Asakusa)",
+  "kind": "shopping",
+  "name": "Nakamise street",
+  "days": [
+   2,
+   10
+  ],
+  "lat": 35.71252,
+  "lng": 139.79652,
+  "maps_query": "Nakamise-dori Street, Asakusa, Tokyo",
+  "note": "Warm sweets on day 2 and gifts on the last day.",
+  "activities": [
+   "Nakamise street gifts"
+  ]
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "suzukien",
+  "group": "asakusa",
+  "layer": "Around the hotel (Asakusa)",
+  "kind": "sweets",
+  "name": "Suzukien (matcha gelato)",
+  "days": [
+   2
+  ],
+  "lat": 35.71638,
+  "lng": 139.79693,
+  "maps_query": "Suzukien Asakusa, Tokyo",
+  "note": "Matcha gelato behind the temple; it closes at about 17:00.",
+  "activities": [
+   "Suzukien matcha gelato"
+  ]
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "daikokuya",
+  "group": "asakusa",
+  "layer": "Around the hotel (Asakusa)",
+  "kind": "food",
+  "name": "Daikokuya Tempura",
+  "days": [
+   2
+  ],
+  "lat": 35.71274,
+  "lng": 139.79559,
+  "maps_query": "Daikokuya Tempura, Asakusa, Tokyo",
+  "note": "Prawn tempura bowl for lunch. Cash only, no bookings.",
+  "activities": []
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "imahan",
+  "group": "asakusa",
+  "layer": "Around the hotel (Asakusa)",
+  "kind": "food",
+  "name": "Asakusa Imahan, Kokusai Street (sukiyaki)",
+  "days": [
+   2
+  ],
+  "lat": 35.71392,
+  "lng": 139.79222,
+  "maps_query": "Asakusa Imahan Kokusai-dori, Nishi-Asakusa, Tokyo",
+  "note": "Sukiyaki dinner, if booked. About 14 minutes on foot from the hotel.",
+  "activities": [
+   "Sukiyaki at Asakusa Imahan"
+  ]
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "engawa",
+  "group": "asakusa",
+  "layer": "Around the hotel (Asakusa)",
+  "kind": "food",
+  "name": "ENGAWA Asakusa",
+  "days": [
+   8
+  ],
+  "lat": 35.71298,
+  "lng": 139.79776,
+  "maps_query": "ENGAWA ASAKUSA, 2-1-16 Asakusa, Taito, Tokyo",
+  "note": "New Year sweets and tea.",
+  "activities": [
+   "ENGAWA Asakusa tea sweets"
+  ]
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "donki",
+  "group": "asakusa",
+  "layer": "Around the hotel (Asakusa)",
+  "kind": "shopping",
+  "name": "Don Quijote Asakusa",
+  "days": [
+   10
+  ],
+  "lat": 35.71386,
+  "lng": 139.79309,
+  "maps_query": "Don Quijote Asakusa, Tokyo",
+  "note": "Gifts on the last morning.",
+  "activities": [
+   "Don Quijote Asakusa"
+  ]
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "uniqlo-asakusa",
+  "group": "asakusa",
+  "layer": "Around the hotel (Asakusa)",
+  "kind": "clothes",
+  "name": "UNIQLO Asakusa",
+  "days": [],
+  "lat": 35.71393,
+  "lng": 139.7934,
+  "maps_query": "UNIQLO Asakusa, 2-6-7 Asakusa, Taito, Tokyo",
+  "note": "The closest UNIQLO to the hotel, about 500 m (7 minutes on foot). Floors 1 and 2 of the Tokyo Rakutenchi Asakusa building, next to Don Quijote. Check the opening hours for the New Year days.",
+  "activities": []
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "gu-asakusa",
+  "group": "asakusa",
+  "layer": "Around the hotel (Asakusa)",
+  "kind": "clothes",
+  "name": "GU Asakusa ROX-3G",
+  "days": [],
+  "lat": 35.71266,
+  "lng": 139.79326,
+  "maps_query": "GU Asakusa ROX 3G, 1-26-5 Asakusa, Taito, Tokyo",
+  "note": "The closest GU to the hotel, about 400 m (6 minutes on foot). Floor 2 of the ROX-3G building. Usually open 10:30 to 21:00; check the opening hours for the New Year days.",
+  "activities": []
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "halal-ramen-asakusa",
+  "group": "asakusa",
+  "layer": "Around the hotel (Asakusa)",
+  "kind": "ramen",
+  "name": "Halal Wagyu Ramen, Asakusa branch",
+  "days": [
+   10
+  ],
+  "lat": 35.71152,
+  "lng": 139.79236,
+  "maps_query": "Halal Wagyu Ramen Shinjuku-tei Asakusa, 1-10-2 Asakusa, Taito, Tokyo",
+  "note": "Lunch option on the last day.",
+  "activities": []
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "sumida",
+  "group": "asakusa",
+  "layer": "Around the hotel (Asakusa)",
+  "kind": "walk",
+  "name": "Sumida River walk",
+  "days": [
+   10
+  ],
+  "lat": 35.7143,
+  "lng": 139.80254,
+  "maps_query": "Sumida Park, Taito, Tokyo",
+  "note": "A last walk along the river, with the Skytree across the water.",
+  "activities": [
+   "Sumida River walk"
+  ]
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "akihabara",
+  "group": "day2",
+  "layer": "Day 2, Sat 26 Dec: Akihabara and Ueno",
+  "kind": "shopping",
+  "name": "Akihabara Electric Town",
+  "days": [
+   2
+  ],
+  "lat": 35.6984,
+  "lng": 139.77262,
+  "maps_query": "Akihabara Electric Town, Tokyo",
+  "note": "Anime, manga and figure shops, gachapon and arcades. Ginza line from Asakusa to Suehirocho.",
+  "activities": [
+   "Akihabara anime shops and arcades"
+  ]
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "ameyoko",
+  "group": "day2",
+  "layer": "Day 2, Sat 26 Dec: Akihabara and Ueno",
+  "kind": "shopping",
+  "name": "Ameyoko market, Ueno",
+  "days": [
+   2
+  ],
+  "lat": 35.71002,
+  "lng": 139.77454,
+  "maps_query": "Ameyoko Shopping Street, Ueno, Tokyo",
+  "note": "Seafood and street snacks on the way back from Akihabara.",
+  "activities": [
+   "Ameyoko market street food"
+  ]
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "teamlab-borderless",
+  "group": "day3",
+  "layer": "Day 3, Sun 27 Dec: Azabudai Hills and Ginza",
+  "kind": "art",
+  "name": "teamLab Borderless, Azabudai Hills",
+  "days": [
+   3
+  ],
+  "lat": 35.662,
+  "lng": 139.74342,
+  "maps_query": "teamLab Borderless, Azabudai Hills, Tokyo",
+  "note": "Timed ticket. Lunch is in the Azabudai Hills food market downstairs.",
+  "activities": [
+   "teamLab Borderless Azabudai",
+   "EN Tea House at teamLab"
+  ]
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "ginza-mitsukoshi",
+  "group": "day3",
+  "layer": "Day 3, Sun 27 Dec: Azabudai Hills and Ginza",
+  "kind": "shopping",
+  "name": "Ginza department stores (Mitsukoshi)",
+  "days": [
+   3,
+   9
+  ],
+  "lat": 35.67119,
+  "lng": 139.76591,
+  "maps_query": "Ginza Mitsukoshi, Tokyo",
+  "note": "Basement food halls on day 3. New Year sales and fukubukuro lucky bags from 10:00 on 2 January.",
+  "activities": [
+   "Ginza department store food halls",
+   "Ginza sales and fukubukuro"
+  ]
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "sushi-midori",
+  "group": "day3",
+  "layer": "Day 3, Sun 27 Dec: Azabudai Hills and Ginza",
+  "kind": "sushi",
+  "name": "Sushi no Midori Ginza",
+  "days": [
+   3
+  ],
+  "lat": 35.67041,
+  "lng": 139.7597,
+  "maps_query": "Umegaoka Sushi no Midori Ginza, Tokyo",
+  "note": "Sushi dinner, if booked.",
+  "activities": [
+   "Sushi no Midori Ginza"
+  ]
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "meiji",
+  "group": "day4",
+  "layer": "Day 4, Mon 28 Dec: Harajuku, Shibuya and Shinjuku",
+  "kind": "shrine",
+  "name": "Meiji Jingu shrine",
+  "days": [
+   4
+  ],
+  "lat": 35.67484,
+  "lng": 139.69963,
+  "maps_query": "Meiji Jingu, Tokyo",
+  "note": "Morning walk through the forest to the shrine.",
+  "activities": [
+   "Meiji Jingu and Takeshita Street"
+  ]
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "takeshita",
+  "group": "day4",
+  "layer": "Day 4, Mon 28 Dec: Harajuku, Shibuya and Shinjuku",
+  "kind": "shopping",
+  "name": "Takeshita Street",
+  "days": [
+   4
+  ],
+  "lat": 35.67116,
+  "lng": 139.70496,
+  "maps_query": "Takeshita Street, Harajuku, Tokyo",
+  "note": "After Meiji Jingu.",
+  "activities": []
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "afuri",
+  "group": "day4",
+  "layer": "Day 4, Mon 28 Dec: Harajuku, Shibuya and Shinjuku",
+  "kind": "ramen",
+  "name": "AFURI Harajuku (yuzu ramen)",
+  "days": [
+   4
+  ],
+  "lat": 35.67299,
+  "lng": 139.70381,
+  "maps_query": "AFURI Harajuku, Tokyo",
+  "note": "Lunch: order the vegan ramen or ask for no chashu. Bring a card.",
+  "activities": [
+   "AFURI yuzu ramen"
+  ]
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "shibuya-sky",
+  "group": "day4",
+  "layer": "Day 4, Mon 28 Dec: Harajuku, Shibuya and Shinjuku",
+  "kind": "view",
+  "name": "Shibuya Sky",
+  "days": [
+   4
+  ],
+  "lat": 35.65829,
+  "lng": 139.70226,
+  "maps_query": "Shibuya Sky, Tokyo",
+  "note": "Entry slot before 15:00.",
+  "activities": [
+   "Shibuya Sky by day"
+  ]
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "shibuya-crossing",
+  "group": "day4",
+  "layer": "Day 4, Mon 28 Dec: Harajuku, Shibuya and Shinjuku",
+  "kind": "photo",
+  "name": "Shibuya Crossing",
+  "days": [
+   4
+  ],
+  "lat": 35.6595,
+  "lng": 139.7005,
+  "maps_query": "Shibuya Scramble Crossing, Tokyo",
+  "note": "After Shibuya Sky.",
+  "activities": [
+   "Shibuya Crossing"
+  ]
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "halal-ramen-shinjuku",
+  "group": "day4",
+  "layer": "Day 4, Mon 28 Dec: Harajuku, Shibuya and Shinjuku",
+  "kind": "ramen",
+  "name": "Halal Wagyu Ramen Shinjuku-tei",
+  "days": [
+   4
+  ],
+  "lat": 35.69193,
+  "lng": 139.70639,
+  "maps_query": "Halal Wagyu Ramen Shinjuku-tei, 3-11-6 Shinjuku, Tokyo",
+  "note": "Dinner, five minutes from Shinjuku-sanchome station; book on TableCheck.",
+  "activities": [
+   "Halal Wagyu Ramen Shinjuku-tei"
+  ]
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "kamakura-buddha",
+  "group": "day4",
+  "layer": "Day 4, Mon 28 Dec: Harajuku, Shibuya and Shinjuku",
+  "kind": "temple",
+  "name": "Kamakura Great Buddha (alternative day)",
+  "days": [
+   4
+  ],
+  "lat": 35.3165,
+  "lng": 139.53573,
+  "maps_query": "Kotoku-in Great Buddha, Kamakura",
+  "note": "Alternative for day 4, an hour from Tokyo by train.",
+  "activities": [
+   "Kamakura (alternative day)"
+  ]
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "kamakura-hasedera",
+  "group": "day4",
+  "layer": "Day 4, Mon 28 Dec: Harajuku, Shibuya and Shinjuku",
+  "kind": "temple",
+  "name": "Hasedera temple, Kamakura (alternative day)",
+  "days": [
+   4
+  ],
+  "lat": 35.31227,
+  "lng": 139.53331,
+  "maps_query": "Hasedera Temple, Kamakura",
+  "note": "Alternative for day 4.",
+  "activities": []
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "kamakura-komachi",
+  "group": "day4",
+  "layer": "Day 4, Mon 28 Dec: Harajuku, Shibuya and Shinjuku",
+  "kind": "shopping",
+  "name": "Komachi street, Kamakura (alternative day)",
+  "days": [
+   4
+  ],
+  "lat": 35.32078,
+  "lng": 139.55196,
+  "maps_query": "Komachi-dori Street, Kamakura",
+  "note": "Alternative for day 4.",
+  "activities": []
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "disneysea",
+  "group": "disney",
+  "layer": "Days 5 and 7: Tokyo Disney",
+  "kind": "theme-park",
+  "name": "Tokyo DisneySea",
+  "days": [
+   5
+  ],
+  "lat": 35.62726,
+  "lng": 139.88441,
+  "maps_query": "Tokyo DisneySea",
+  "note": "All day on Tuesday 29 December. Arrive before the 09:00 opening.",
+  "activities": [
+   "Tokyo DisneySea",
+   "Mediterranean Harbor at night"
+  ]
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "disneyland",
+  "group": "disney",
+  "layer": "Days 5 and 7: Tokyo Disney",
+  "kind": "theme-park",
+  "name": "Tokyo Disneyland",
+  "days": [
+   7
+  ],
+  "lat": 35.63266,
+  "lng": 139.88142,
+  "maps_query": "Tokyo Disneyland",
+  "note": "New Year's Eve by day (09:00 to 21:00); leave by about 18:30.",
+  "activities": [
+   "Tokyo Disneyland"
+  ]
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "teamlab-planets",
+  "group": "day6",
+  "layer": "Day 6, Wed 30 Dec: Toyosu and Comiket",
+  "kind": "art",
+  "name": "teamLab Planets",
+  "days": [
+   6
+  ],
+  "lat": 35.64938,
+  "lng": 139.78973,
+  "maps_query": "teamLab Planets TOKYO, Toyosu",
+  "note": "09:00 ticket, online only. You walk barefoot through knee-deep water, so bring a small towel.",
+  "activities": [
+   "teamLab Planets"
+  ]
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "senkyaku",
+  "group": "day6",
+  "layer": "Day 6, Wed 30 Dec: Toyosu and Comiket",
+  "kind": "food",
+  "name": "Toyosu Senkyaku Banrai food hall",
+  "days": [
+   6
+  ],
+  "lat": 35.64546,
+  "lng": 139.78366,
+  "maps_query": "Toyosu Senkyaku Banrai, Tokyo",
+  "note": "Early lunch next to teamLab Planets.",
+  "activities": [
+   "Toyosu Senkyaku Banrai food hall"
+  ]
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "bigsight",
+  "group": "day6",
+  "layer": "Day 6, Wed 30 Dec: Toyosu and Comiket",
+  "kind": "event",
+  "name": "Tokyo Big Sight (Comiket 109)",
+  "days": [
+   6
+  ],
+  "lat": 35.62976,
+  "lng": 139.79398,
+  "maps_query": "Tokyo Big Sight",
+  "note": "Be there by about 12:00; afternoon wristbands are sold from 12:30 and the halls close at about 16:00.",
+  "activities": [
+   "Comiket 109 cosplay"
+  ]
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "manyo-club",
+  "group": "day6",
+  "layer": "Day 6, Wed 30 Dec: Toyosu and Comiket",
+  "kind": "onsen",
+  "name": "Tokyo Toyosu Manyo Club onsen",
+  "days": [
+   6
+  ],
+  "lat": 35.64606,
+  "lng": 139.78311,
+  "maps_query": "Tokyo Toyosu Manyo Club",
+  "note": "Evening onsen at Senkyaku Banrai, with a rooftop footbath over Tokyo Bay. No tattoos.",
+  "activities": [
+   "Tokyo Toyosu Manyo Club onsen",
+   "Manyo Club rooftop footbath"
+  ]
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "camii",
+  "group": "day8",
+  "layer": "Day 8, Fri 1 Jan: New Year's Day",
+  "kind": "mosque",
+  "name": "Tokyo Camii mosque",
+  "days": [
+   8
+  ],
+  "lat": 35.66817,
+  "lng": 139.67655,
+  "maps_query": "Tokyo Camii, Shibuya, Tokyo",
+  "note": "Friday prayer, if you like; about 50 minutes from Asakusa.",
+  "activities": [
+   "Tokyo Camii mosque"
+  ]
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "skytree",
+  "group": "day8",
+  "layer": "Day 8, Fri 1 Jan: New Year's Day",
+  "kind": "tower",
+  "name": "Tokyo Skytree and Solamachi",
+  "days": [
+   8
+  ],
+  "lat": 35.71005,
+  "lng": 139.81071,
+  "maps_query": "Tokyo Skytree",
+  "note": "Ticket for about 16:00 to see the sunset, then dinner downstairs in Tokyo Solamachi.",
+  "activities": [
+   "Tokyo Skytree at sunset"
+  ]
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "palace",
+  "group": "day9",
+  "layer": "Day 9, Sat 2 Jan: Imperial Palace, Ginza and Tokyo Tower",
+  "kind": "historic",
+  "name": "Imperial Palace (New Year greeting)",
+  "days": [
+   9
+  ],
+  "lat": 35.68062,
+  "lng": 139.75623,
+  "maps_query": "Imperial Palace Main Gate Nijubashi, Tokyo",
+  "note": "Free, no booking. Enter by the Main Gate (Nijubashi) between 09:30 and 14:10; bags are checked.",
+  "activities": [
+   "Emperor’s New Year greeting"
+  ]
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "kagari",
+  "group": "day9",
+  "layer": "Day 9, Sat 2 Jan: Imperial Palace, Ginza and Tokyo Tower",
+  "kind": "ramen",
+  "name": "Ginza Kagari (chicken ramen)",
+  "days": [
+   9
+  ],
+  "lat": 35.67113,
+  "lng": 139.76151,
+  "maps_query": "Ginza Kagari Honten, Tokyo",
+  "note": "Lunch option: creamy chicken ramen. Check that it is open.",
+  "activities": []
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "tstantan",
+  "group": "day9",
+  "layer": "Day 9, Sat 2 Jan: Imperial Palace, Ginza and Tokyo Tower",
+  "kind": "ramen",
+  "name": "T's Tantan (vegan ramen)",
+  "days": [
+   9
+  ],
+  "lat": 35.67957,
+  "lng": 139.76694,
+  "maps_query": "T's Tantan Tokyo Station Keiyo Street",
+  "note": "Lunch option, inside the ticket gates of Tokyo Station.",
+  "activities": [
+   "T’s Tantan vegan ramen"
+  ]
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "tokyo-tower",
+  "group": "day9",
+  "layer": "Day 9, Sat 2 Jan: Imperial Palace, Ginza and Tokyo Tower",
+  "kind": "tower",
+  "name": "Tokyo Tower",
+  "days": [
+   9
+  ],
+  "lat": 35.65845,
+  "lng": 139.74554,
+  "maps_query": "Tokyo Tower",
+  "note": "In the evening, lit up.",
+  "activities": [
+   "Tokyo Tower from Shiba Park"
+  ]
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "zojoji",
+  "group": "day9",
+  "layer": "Day 9, Sat 2 Jan: Imperial Palace, Ginza and Tokyo Tower",
+  "kind": "temple",
+  "name": "Zojo-ji temple, Shiba Park",
+  "days": [
+   9
+  ],
+  "lat": 35.65728,
+  "lng": 139.74834,
+  "maps_query": "Zojoji Temple, Shiba Park, Tokyo",
+  "note": "The view of Tokyo Tower from beside the temple.",
+  "activities": []
+ }
+]

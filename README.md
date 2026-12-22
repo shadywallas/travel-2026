@@ -12,6 +12,9 @@ A small static website comparing city and activity trips for 24 Dec to 2 Jan (pl
 - `data/todos.json` - the to-do list for the booked trip, shown at the top of the page in file order under each `group`; ticks are saved per browser under each task’s `id`, so keep an `id` when you reword a task
 - `data/prices.json` - estimated costs for two people in US dollars, one row per cost line (see below)
 - `data/climate.json` - late-December climate averages per city, used to work out the weather in `trips.json` (see Weather)
+- `data/places.json` - the places of a trip with their coordinates, used for the Map buttons and the Google map (see Map)
+- `data/maps.json` - the Google My Maps map of a trip (`map_id`), shown under the Trip map button
+- `maps/japan-booked.kml` - the file to import into Google My Maps, built from `places.json` by `scripts/build_map.py`
 
 To change the trip, edit the JSON files and commit; the page reads them on load.
 
@@ -34,6 +37,38 @@ The page adds the rows up into a total per day, per city and per destination, sh
 ## Weather
 
 The weather skill (below) works out `day_c`, `night_c`, `feels_c`, `humidity_pct`, `rain` and `rain_level` in `trips.json` from `data/climate.json`, which has one row per city with its December averages and the page they came from. Each city counts for its number of days in the day plan. Feels like is the heat index at the day temperature, using the afternoon humidity. Until the skill has been run for a destination, its weather values are earlier estimates and `data/climate.json` may not exist yet.
+
+## Map
+
+Japan (booked) has a Google map with a pin for the hotel, the airport and every planned place. The colour of a pin shows its day, and the icon inside shows the kind of place (hotel, food, temple, shopping and so on). Places that are not in the day plan can have a pin too, such as the UNIQLO and GU shops closest to the hotel.
+
+Each row in `data/places.json` is one pin:
+
+```json
+{ "country": "Japan (booked)", "id": "sensoji", "group": "asakusa", "layer": "Around the hotel (Asakusa)", "kind": "temple", "name": "Senso-ji temple", "days": [2, 7, 8],
+  "lat": 35.7134, "lng": 139.79553, "maps_query": "Senso-ji Temple, Asakusa, Tokyo", "note": "...", "activities": ["Senso-ji and Nakamise street"] }
+```
+
+- `group` and `layer` put the pin in one layer of the map; pins of a group share a colour. Google My Maps allows at most 10 layers.
+- `kind` picks the icon of the pin. The kinds and their icons are the `ICONS` list in `scripts/build_map.py`; a kind that is not in the list gets a plain pin.
+- `days` are the days of the plan the place is visited; they go in front of the pin's name. Use `[]` for a place with no day, such as a shop.
+- `maps_query` is the text the Map button searches for in Google Maps.
+- `activities` lists the names in `activities.json` that happen at this place. Those activity buttons get a Map link. Every hotel card has a Map link too.
+
+After changing the plan or `places.json`, rebuild the import file. The script also lists activities that have no place, places that name an activity the plan no longer has, and places whose kind has no icon:
+
+```bash
+python3 scripts/build_map.py
+```
+
+To put the map on Google (once, and again after a rebuild):
+
+1. Open <https://www.google.com/maps/d/> signed in to your Google account and choose **Create a new map**.
+2. Under the first layer choose **Import**, and upload `maps/japan-booked.kml`. For a rebuild, delete the old layers first.
+3. Choose **Share**, turn on **Anyone with this link can view**, and copy the link.
+4. Put the part of the link after `mid=` into `map_id` in `data/maps.json`. The Trip map button then appears at the top of the plan.
+
+On a phone, the map is in the Google Maps app under **You**, then **Maps**. It needs an internet connection.
 
 ## Updating prices and weather with Claude Code
 

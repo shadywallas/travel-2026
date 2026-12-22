@@ -1,0 +1,718 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+ <Document>
+  <name>Japan (booked) trip map</name>
+  <Style id="icon-1504-A52714-normal">
+   <IconStyle><color>ff1427a5</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>0</scale></LabelStyle>
+  </Style>
+  <Style id="icon-1504-A52714-highlight">
+   <IconStyle><color>ff1427a5</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>1</scale></LabelStyle>
+  </Style>
+  <StyleMap id="icon-1504-A52714">
+   <Pair><key>normal</key><styleUrl>#icon-1504-A52714-normal</styleUrl></Pair>
+   <Pair><key>highlight</key><styleUrl>#icon-1504-A52714-highlight</styleUrl></Pair>
+  </StyleMap>
+  <Style id="icon-1509-006064-normal">
+   <IconStyle><color>ff646000</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>0</scale></LabelStyle>
+  </Style>
+  <Style id="icon-1509-006064-highlight">
+   <IconStyle><color>ff646000</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>1</scale></LabelStyle>
+  </Style>
+  <StyleMap id="icon-1509-006064">
+   <Pair><key>normal</key><styleUrl>#icon-1509-006064-normal</styleUrl></Pair>
+   <Pair><key>highlight</key><styleUrl>#icon-1509-006064-highlight</styleUrl></Pair>
+  </StyleMap>
+  <Style id="icon-1509-0F9D58-normal">
+   <IconStyle><color>ff589d0f</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>0</scale></LabelStyle>
+  </Style>
+  <Style id="icon-1509-0F9D58-highlight">
+   <IconStyle><color>ff589d0f</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>1</scale></LabelStyle>
+  </Style>
+  <StyleMap id="icon-1509-0F9D58">
+   <Pair><key>normal</key><styleUrl>#icon-1509-0F9D58-normal</styleUrl></Pair>
+   <Pair><key>highlight</key><styleUrl>#icon-1509-0F9D58-highlight</styleUrl></Pair>
+  </StyleMap>
+  <Style id="icon-1523-9C27B0-normal">
+   <IconStyle><color>ffb0279c</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>0</scale></LabelStyle>
+  </Style>
+  <Style id="icon-1523-9C27B0-highlight">
+   <IconStyle><color>ffb0279c</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>1</scale></LabelStyle>
+  </Style>
+  <StyleMap id="icon-1523-9C27B0">
+   <Pair><key>normal</key><styleUrl>#icon-1523-9C27B0-normal</styleUrl></Pair>
+   <Pair><key>highlight</key><styleUrl>#icon-1523-9C27B0-highlight</styleUrl></Pair>
+  </StyleMap>
+  <Style id="icon-1535-9C27B0-normal">
+   <IconStyle><color>ffb0279c</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>0</scale></LabelStyle>
+  </Style>
+  <Style id="icon-1535-9C27B0-highlight">
+   <IconStyle><color>ffb0279c</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>1</scale></LabelStyle>
+  </Style>
+  <StyleMap id="icon-1535-9C27B0">
+   <Pair><key>normal</key><styleUrl>#icon-1535-9C27B0-normal</styleUrl></Pair>
+   <Pair><key>highlight</key><styleUrl>#icon-1535-9C27B0-highlight</styleUrl></Pair>
+  </StyleMap>
+  <Style id="icon-1549-0288D1-normal">
+   <IconStyle><color>ffd18802</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>0</scale></LabelStyle>
+  </Style>
+  <Style id="icon-1549-0288D1-highlight">
+   <IconStyle><color>ffd18802</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>1</scale></LabelStyle>
+  </Style>
+  <StyleMap id="icon-1549-0288D1">
+   <Pair><key>normal</key><styleUrl>#icon-1549-0288D1-normal</styleUrl></Pair>
+   <Pair><key>highlight</key><styleUrl>#icon-1549-0288D1-highlight</styleUrl></Pair>
+  </StyleMap>
+  <Style id="icon-1568-C2185B-normal">
+   <IconStyle><color>ff5b18c2</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>0</scale></LabelStyle>
+  </Style>
+  <Style id="icon-1568-C2185B-highlight">
+   <IconStyle><color>ff5b18c2</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>1</scale></LabelStyle>
+  </Style>
+  <StyleMap id="icon-1568-C2185B">
+   <Pair><key>normal</key><styleUrl>#icon-1568-C2185B-normal</styleUrl></Pair>
+   <Pair><key>highlight</key><styleUrl>#icon-1568-C2185B-highlight</styleUrl></Pair>
+  </StyleMap>
+  <Style id="icon-1577-006064-normal">
+   <IconStyle><color>ff646000</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>0</scale></LabelStyle>
+  </Style>
+  <Style id="icon-1577-006064-highlight">
+   <IconStyle><color>ff646000</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>1</scale></LabelStyle>
+  </Style>
+  <StyleMap id="icon-1577-006064">
+   <Pair><key>normal</key><styleUrl>#icon-1577-006064-normal</styleUrl></Pair>
+   <Pair><key>highlight</key><styleUrl>#icon-1577-006064-highlight</styleUrl></Pair>
+  </StyleMap>
+  <Style id="icon-1577-0288D1-normal">
+   <IconStyle><color>ffd18802</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>0</scale></LabelStyle>
+  </Style>
+  <Style id="icon-1577-0288D1-highlight">
+   <IconStyle><color>ffd18802</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>1</scale></LabelStyle>
+  </Style>
+  <StyleMap id="icon-1577-0288D1">
+   <Pair><key>normal</key><styleUrl>#icon-1577-0288D1-normal</styleUrl></Pair>
+   <Pair><key>highlight</key><styleUrl>#icon-1577-0288D1-highlight</styleUrl></Pair>
+  </StyleMap>
+  <Style id="icon-1598-0288D1-normal">
+   <IconStyle><color>ffd18802</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>0</scale></LabelStyle>
+  </Style>
+  <Style id="icon-1598-0288D1-highlight">
+   <IconStyle><color>ffd18802</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>1</scale></LabelStyle>
+  </Style>
+  <StyleMap id="icon-1598-0288D1">
+   <Pair><key>normal</key><styleUrl>#icon-1598-0288D1-normal</styleUrl></Pair>
+   <Pair><key>highlight</key><styleUrl>#icon-1598-0288D1-highlight</styleUrl></Pair>
+  </StyleMap>
+  <Style id="icon-1598-1A237E-normal">
+   <IconStyle><color>ff7e231a</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>0</scale></LabelStyle>
+  </Style>
+  <Style id="icon-1598-1A237E-highlight">
+   <IconStyle><color>ff7e231a</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>1</scale></LabelStyle>
+  </Style>
+  <StyleMap id="icon-1598-1A237E">
+   <Pair><key>normal</key><styleUrl>#icon-1598-1A237E-normal</styleUrl></Pair>
+   <Pair><key>highlight</key><styleUrl>#icon-1598-1A237E-highlight</styleUrl></Pair>
+  </StyleMap>
+  <Style id="icon-1602-A52714-normal">
+   <IconStyle><color>ff1427a5</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>0</scale></LabelStyle>
+  </Style>
+  <Style id="icon-1602-A52714-highlight">
+   <IconStyle><color>ff1427a5</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>1</scale></LabelStyle>
+  </Style>
+  <StyleMap id="icon-1602-A52714">
+   <Pair><key>normal</key><styleUrl>#icon-1602-A52714-normal</styleUrl></Pair>
+   <Pair><key>highlight</key><styleUrl>#icon-1602-A52714-highlight</styleUrl></Pair>
+  </StyleMap>
+  <Style id="icon-1607-0288D1-normal">
+   <IconStyle><color>ffd18802</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>0</scale></LabelStyle>
+  </Style>
+  <Style id="icon-1607-0288D1-highlight">
+   <IconStyle><color>ffd18802</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>1</scale></LabelStyle>
+  </Style>
+  <StyleMap id="icon-1607-0288D1">
+   <Pair><key>normal</key><styleUrl>#icon-1607-0288D1-normal</styleUrl></Pair>
+   <Pair><key>highlight</key><styleUrl>#icon-1607-0288D1-highlight</styleUrl></Pair>
+  </StyleMap>
+  <Style id="icon-1640-0288D1-normal">
+   <IconStyle><color>ffd18802</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>0</scale></LabelStyle>
+  </Style>
+  <Style id="icon-1640-0288D1-highlight">
+   <IconStyle><color>ffd18802</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>1</scale></LabelStyle>
+  </Style>
+  <StyleMap id="icon-1640-0288D1">
+   <Pair><key>normal</key><styleUrl>#icon-1640-0288D1-normal</styleUrl></Pair>
+   <Pair><key>highlight</key><styleUrl>#icon-1640-0288D1-highlight</styleUrl></Pair>
+  </StyleMap>
+  <Style id="icon-1640-1A237E-normal">
+   <IconStyle><color>ff7e231a</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>0</scale></LabelStyle>
+  </Style>
+  <Style id="icon-1640-1A237E-highlight">
+   <IconStyle><color>ff7e231a</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>1</scale></LabelStyle>
+  </Style>
+  <StyleMap id="icon-1640-1A237E">
+   <Pair><key>normal</key><styleUrl>#icon-1640-1A237E-normal</styleUrl></Pair>
+   <Pair><key>highlight</key><styleUrl>#icon-1640-1A237E-highlight</styleUrl></Pair>
+  </StyleMap>
+  <Style id="icon-1640-9C27B0-normal">
+   <IconStyle><color>ffb0279c</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>0</scale></LabelStyle>
+  </Style>
+  <Style id="icon-1640-9C27B0-highlight">
+   <IconStyle><color>ffb0279c</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>1</scale></LabelStyle>
+  </Style>
+  <StyleMap id="icon-1640-9C27B0">
+   <Pair><key>normal</key><styleUrl>#icon-1640-9C27B0-normal</styleUrl></Pair>
+   <Pair><key>highlight</key><styleUrl>#icon-1640-9C27B0-highlight</styleUrl></Pair>
+  </StyleMap>
+  <Style id="icon-1673-795548-normal">
+   <IconStyle><color>ff485579</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>0</scale></LabelStyle>
+  </Style>
+  <Style id="icon-1673-795548-highlight">
+   <IconStyle><color>ff485579</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>1</scale></LabelStyle>
+  </Style>
+  <StyleMap id="icon-1673-795548">
+   <Pair><key>normal</key><styleUrl>#icon-1673-795548-normal</styleUrl></Pair>
+   <Pair><key>highlight</key><styleUrl>#icon-1673-795548-highlight</styleUrl></Pair>
+  </StyleMap>
+  <Style id="icon-1677-9C27B0-normal">
+   <IconStyle><color>ffb0279c</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>0</scale></LabelStyle>
+  </Style>
+  <Style id="icon-1677-9C27B0-highlight">
+   <IconStyle><color>ffb0279c</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>1</scale></LabelStyle>
+  </Style>
+  <StyleMap id="icon-1677-9C27B0">
+   <Pair><key>normal</key><styleUrl>#icon-1677-9C27B0-normal</styleUrl></Pair>
+   <Pair><key>highlight</key><styleUrl>#icon-1677-9C27B0-highlight</styleUrl></Pair>
+  </StyleMap>
+  <Style id="icon-1684-0288D1-normal">
+   <IconStyle><color>ffd18802</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>0</scale></LabelStyle>
+  </Style>
+  <Style id="icon-1684-0288D1-highlight">
+   <IconStyle><color>ffd18802</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>1</scale></LabelStyle>
+  </Style>
+  <StyleMap id="icon-1684-0288D1">
+   <Pair><key>normal</key><styleUrl>#icon-1684-0288D1-normal</styleUrl></Pair>
+   <Pair><key>highlight</key><styleUrl>#icon-1684-0288D1-highlight</styleUrl></Pair>
+  </StyleMap>
+  <Style id="icon-1684-0F9D58-normal">
+   <IconStyle><color>ff589d0f</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>0</scale></LabelStyle>
+  </Style>
+  <Style id="icon-1684-0F9D58-highlight">
+   <IconStyle><color>ff589d0f</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>1</scale></LabelStyle>
+  </Style>
+  <StyleMap id="icon-1684-0F9D58">
+   <Pair><key>normal</key><styleUrl>#icon-1684-0F9D58-normal</styleUrl></Pair>
+   <Pair><key>highlight</key><styleUrl>#icon-1684-0F9D58-highlight</styleUrl></Pair>
+  </StyleMap>
+  <Style id="icon-1684-9C27B0-normal">
+   <IconStyle><color>ffb0279c</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>0</scale></LabelStyle>
+  </Style>
+  <Style id="icon-1684-9C27B0-highlight">
+   <IconStyle><color>ffb0279c</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>1</scale></LabelStyle>
+  </Style>
+  <StyleMap id="icon-1684-9C27B0">
+   <Pair><key>normal</key><styleUrl>#icon-1684-9C27B0-normal</styleUrl></Pair>
+   <Pair><key>highlight</key><styleUrl>#icon-1684-9C27B0-highlight</styleUrl></Pair>
+  </StyleMap>
+  <Style id="icon-1684-F57C00-normal">
+   <IconStyle><color>ff007cf5</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>0</scale></LabelStyle>
+  </Style>
+  <Style id="icon-1684-F57C00-highlight">
+   <IconStyle><color>ff007cf5</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>1</scale></LabelStyle>
+  </Style>
+  <StyleMap id="icon-1684-F57C00">
+   <Pair><key>normal</key><styleUrl>#icon-1684-F57C00-normal</styleUrl></Pair>
+   <Pair><key>highlight</key><styleUrl>#icon-1684-F57C00-highlight</styleUrl></Pair>
+  </StyleMap>
+  <Style id="icon-1706-0288D1-normal">
+   <IconStyle><color>ffd18802</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>0</scale></LabelStyle>
+  </Style>
+  <Style id="icon-1706-0288D1-highlight">
+   <IconStyle><color>ffd18802</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>1</scale></LabelStyle>
+  </Style>
+  <StyleMap id="icon-1706-0288D1">
+   <Pair><key>normal</key><styleUrl>#icon-1706-0288D1-normal</styleUrl></Pair>
+   <Pair><key>highlight</key><styleUrl>#icon-1706-0288D1-highlight</styleUrl></Pair>
+  </StyleMap>
+  <Style id="icon-1706-1A237E-normal">
+   <IconStyle><color>ff7e231a</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>0</scale></LabelStyle>
+  </Style>
+  <Style id="icon-1706-1A237E-highlight">
+   <IconStyle><color>ff7e231a</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>1</scale></LabelStyle>
+  </Style>
+  <StyleMap id="icon-1706-1A237E">
+   <Pair><key>normal</key><styleUrl>#icon-1706-1A237E-normal</styleUrl></Pair>
+   <Pair><key>highlight</key><styleUrl>#icon-1706-1A237E-highlight</styleUrl></Pair>
+  </StyleMap>
+  <Style id="icon-1706-9C27B0-normal">
+   <IconStyle><color>ffb0279c</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>0</scale></LabelStyle>
+  </Style>
+  <Style id="icon-1706-9C27B0-highlight">
+   <IconStyle><color>ffb0279c</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>1</scale></LabelStyle>
+  </Style>
+  <StyleMap id="icon-1706-9C27B0">
+   <Pair><key>normal</key><styleUrl>#icon-1706-9C27B0-normal</styleUrl></Pair>
+   <Pair><key>highlight</key><styleUrl>#icon-1706-9C27B0-highlight</styleUrl></Pair>
+  </StyleMap>
+  <Style id="icon-1713-006064-normal">
+   <IconStyle><color>ff646000</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>0</scale></LabelStyle>
+  </Style>
+  <Style id="icon-1713-006064-highlight">
+   <IconStyle><color>ff646000</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>1</scale></LabelStyle>
+  </Style>
+  <StyleMap id="icon-1713-006064">
+   <Pair><key>normal</key><styleUrl>#icon-1713-006064-normal</styleUrl></Pair>
+   <Pair><key>highlight</key><styleUrl>#icon-1713-006064-highlight</styleUrl></Pair>
+  </StyleMap>
+  <Style id="icon-1715-1A237E-normal">
+   <IconStyle><color>ff7e231a</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>0</scale></LabelStyle>
+  </Style>
+  <Style id="icon-1715-1A237E-highlight">
+   <IconStyle><color>ff7e231a</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>1</scale></LabelStyle>
+  </Style>
+  <StyleMap id="icon-1715-1A237E">
+   <Pair><key>normal</key><styleUrl>#icon-1715-1A237E-normal</styleUrl></Pair>
+   <Pair><key>highlight</key><styleUrl>#icon-1715-1A237E-highlight</styleUrl></Pair>
+  </StyleMap>
+  <Style id="icon-1715-795548-normal">
+   <IconStyle><color>ff485579</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>0</scale></LabelStyle>
+  </Style>
+  <Style id="icon-1715-795548-highlight">
+   <IconStyle><color>ff485579</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>1</scale></LabelStyle>
+  </Style>
+  <StyleMap id="icon-1715-795548">
+   <Pair><key>normal</key><styleUrl>#icon-1715-795548-normal</styleUrl></Pair>
+   <Pair><key>highlight</key><styleUrl>#icon-1715-795548-highlight</styleUrl></Pair>
+  </StyleMap>
+  <Style id="icon-1716-A52714-normal">
+   <IconStyle><color>ff1427a5</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>0</scale></LabelStyle>
+  </Style>
+  <Style id="icon-1716-A52714-highlight">
+   <IconStyle><color>ff1427a5</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>1</scale></LabelStyle>
+  </Style>
+  <StyleMap id="icon-1716-A52714">
+   <Pair><key>normal</key><styleUrl>#icon-1716-A52714-normal</styleUrl></Pair>
+   <Pair><key>highlight</key><styleUrl>#icon-1716-A52714-highlight</styleUrl></Pair>
+  </StyleMap>
+  <Style id="icon-1731-0288D1-normal">
+   <IconStyle><color>ffd18802</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>0</scale></LabelStyle>
+  </Style>
+  <Style id="icon-1731-0288D1-highlight">
+   <IconStyle><color>ffd18802</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>1</scale></LabelStyle>
+  </Style>
+  <StyleMap id="icon-1731-0288D1">
+   <Pair><key>normal</key><styleUrl>#icon-1731-0288D1-normal</styleUrl></Pair>
+   <Pair><key>highlight</key><styleUrl>#icon-1731-0288D1-highlight</styleUrl></Pair>
+  </StyleMap>
+  <Style id="icon-1811-006064-normal">
+   <IconStyle><color>ff646000</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>0</scale></LabelStyle>
+  </Style>
+  <Style id="icon-1811-006064-highlight">
+   <IconStyle><color>ff646000</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>1</scale></LabelStyle>
+  </Style>
+  <StyleMap id="icon-1811-006064">
+   <Pair><key>normal</key><styleUrl>#icon-1811-006064-normal</styleUrl></Pair>
+   <Pair><key>highlight</key><styleUrl>#icon-1811-006064-highlight</styleUrl></Pair>
+  </StyleMap>
+  <Style id="icon-1835-0F9D58-normal">
+   <IconStyle><color>ff589d0f</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>0</scale></LabelStyle>
+  </Style>
+  <Style id="icon-1835-0F9D58-highlight">
+   <IconStyle><color>ff589d0f</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>1</scale></LabelStyle>
+  </Style>
+  <StyleMap id="icon-1835-0F9D58">
+   <Pair><key>normal</key><styleUrl>#icon-1835-0F9D58-normal</styleUrl></Pair>
+   <Pair><key>highlight</key><styleUrl>#icon-1835-0F9D58-highlight</styleUrl></Pair>
+  </StyleMap>
+  <Folder>
+   <name>Hotel and airport</name>
+   <Placemark>
+    <name>APA Hotel Asakusa Kaminarimon Minami</name>
+    <description>The hotel, 25 December to 3 January. Check-in closes at midnight and check-out is by 10:00.
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=APA%20Hotel%20Asakusa%20Kaminarimon%20Minami</description>
+    <styleUrl>#icon-1602-A52714</styleUrl>
+    <Point><coordinates>139.79514,35.7096,0</coordinates></Point>
+   </Placemark>
+   <Placemark>
+    <name>Narita Airport Terminal 1</name>
+    <description>Land at 18:30 on 25 December. The flight home leaves at 20:30 on 3 January.
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=Narita%20Airport%20Terminal%201</description>
+    <styleUrl>#icon-1504-A52714</styleUrl>
+    <Point><coordinates>140.38599,35.7654,0</coordinates></Point>
+   </Placemark>
+   <Placemark>
+    <name>Asakusa station (Toei Asakusa line)</name>
+    <description>Direct trains to and from Narita Terminal 1, about an hour.
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=Asakusa%20Station%20Toei%20Asakusa%20Line%2C%20Tokyo</description>
+    <styleUrl>#icon-1716-A52714</styleUrl>
+    <Point><coordinates>139.79657,35.70896,0</coordinates></Point>
+   </Placemark>
+  </Folder>
+  <Folder>
+   <name>Around the hotel (Asakusa)</name>
+   <Placemark>
+    <name>Days 1, 7: Kaminarimon gate</name>
+    <description>The lit-up gate on the first evening. On New Year's Eve the queue for Senso-ji starts here.
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=Kaminarimon%20Gate%2C%20Asakusa%2C%20Tokyo</description>
+    <styleUrl>#icon-1598-0288D1</styleUrl>
+    <Point><coordinates>139.79637,35.71113,0</coordinates></Point>
+   </Placemark>
+   <Placemark>
+    <name>Day 1: Asakusa Gyukatsu</name>
+    <description>Beef cutlet; closes at about 22:00, so it only works on the first night if you are early.
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=Asakusa%20Gyukatsu%2C%20Kaminarimon%2C%20Taito%2C%20Tokyo</description>
+    <styleUrl>#icon-1577-0288D1</styleUrl>
+    <Point><coordinates>139.79602,35.71077,0</coordinates></Point>
+   </Placemark>
+   <Placemark>
+    <name>Days 2, 7, 8: Senso-ji temple</name>
+    <description>Morning visit on day 2, the midnight bell on New Year's Eve, and the first shrine visit and omikuji late on 1 January.
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=Senso-ji%20Temple%2C%20Asakusa%2C%20Tokyo</description>
+    <styleUrl>#icon-1706-0288D1</styleUrl>
+    <Point><coordinates>139.79553,35.7134,0</coordinates></Point>
+   </Placemark>
+   <Placemark>
+    <name>Days 2, 10: Nakamise street</name>
+    <description>Warm sweets on day 2 and gifts on the last day.
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=Nakamise-dori%20Street%2C%20Asakusa%2C%20Tokyo</description>
+    <styleUrl>#icon-1684-0288D1</styleUrl>
+    <Point><coordinates>139.79652,35.71252,0</coordinates></Point>
+   </Placemark>
+   <Placemark>
+    <name>Day 2: Suzukien (matcha gelato)</name>
+    <description>Matcha gelato behind the temple; it closes at about 17:00.
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=Suzukien%20Asakusa%2C%20Tokyo</description>
+    <styleUrl>#icon-1607-0288D1</styleUrl>
+    <Point><coordinates>139.79693,35.71638,0</coordinates></Point>
+   </Placemark>
+   <Placemark>
+    <name>Day 2: Daikokuya Tempura</name>
+    <description>Prawn tempura bowl for lunch. Cash only, no bookings.
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=Daikokuya%20Tempura%2C%20Asakusa%2C%20Tokyo</description>
+    <styleUrl>#icon-1577-0288D1</styleUrl>
+    <Point><coordinates>139.79559,35.71274,0</coordinates></Point>
+   </Placemark>
+   <Placemark>
+    <name>Day 2: Asakusa Imahan, Kokusai Street (sukiyaki)</name>
+    <description>Sukiyaki dinner, if booked. About 14 minutes on foot from the hotel.
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=Asakusa%20Imahan%20Kokusai-dori%2C%20Nishi-Asakusa%2C%20Tokyo</description>
+    <styleUrl>#icon-1577-0288D1</styleUrl>
+    <Point><coordinates>139.79222,35.71392,0</coordinates></Point>
+   </Placemark>
+   <Placemark>
+    <name>Day 8: ENGAWA Asakusa</name>
+    <description>New Year sweets and tea.
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=ENGAWA%20ASAKUSA%2C%202-1-16%20Asakusa%2C%20Taito%2C%20Tokyo</description>
+    <styleUrl>#icon-1577-0288D1</styleUrl>
+    <Point><coordinates>139.79776,35.71298,0</coordinates></Point>
+   </Placemark>
+   <Placemark>
+    <name>Day 10: Don Quijote Asakusa</name>
+    <description>Gifts on the last morning.
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=Don%20Quijote%20Asakusa%2C%20Tokyo</description>
+    <styleUrl>#icon-1684-0288D1</styleUrl>
+    <Point><coordinates>139.79309,35.71386,0</coordinates></Point>
+   </Placemark>
+   <Placemark>
+    <name>Day 10: Halal Wagyu Ramen, Asakusa branch</name>
+    <description>Lunch option on the last day.
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=Halal%20Wagyu%20Ramen%20Shinjuku-tei%20Asakusa%2C%201-10-2%20Asakusa%2C%20Taito%2C%20Tokyo</description>
+    <styleUrl>#icon-1640-0288D1</styleUrl>
+    <Point><coordinates>139.79236,35.71152,0</coordinates></Point>
+   </Placemark>
+   <Placemark>
+    <name>Day 10: Sumida River walk</name>
+    <description>A last walk along the river, with the Skytree across the water.
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=Sumida%20Park%2C%20Taito%2C%20Tokyo</description>
+    <styleUrl>#icon-1731-0288D1</styleUrl>
+    <Point><coordinates>139.80254,35.7143,0</coordinates></Point>
+   </Placemark>
+   <Placemark>
+    <name>UNIQLO Asakusa</name>
+    <description>The closest UNIQLO to the hotel, about 500 m (7 minutes on foot). Floors 1 and 2 of the Tokyo Rakutenchi Asakusa building, next to Don Quijote. Check the opening hours for the New Year days.
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=UNIQLO%20Asakusa%2C%202-6-7%20Asakusa%2C%20Taito%2C%20Tokyo</description>
+    <styleUrl>#icon-1549-0288D1</styleUrl>
+    <Point><coordinates>139.7934,35.71393,0</coordinates></Point>
+   </Placemark>
+   <Placemark>
+    <name>GU Asakusa ROX-3G</name>
+    <description>The closest GU to the hotel, about 400 m (6 minutes on foot). Floor 2 of the ROX-3G building. Usually open 10:30 to 21:00; check the opening hours for the New Year days.
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=GU%20Asakusa%20ROX%203G%2C%201-26-5%20Asakusa%2C%20Taito%2C%20Tokyo</description>
+    <styleUrl>#icon-1549-0288D1</styleUrl>
+    <Point><coordinates>139.79326,35.71266,0</coordinates></Point>
+   </Placemark>
+  </Folder>
+  <Folder>
+   <name>Day 2, Sat 26 Dec: Akihabara and Ueno</name>
+   <Placemark>
+    <name>Day 2: Akihabara Electric Town</name>
+    <description>Anime, manga and figure shops, gachapon and arcades. Ginza line from Asakusa to Suehirocho.
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=Akihabara%20Electric%20Town%2C%20Tokyo</description>
+    <styleUrl>#icon-1684-F57C00</styleUrl>
+    <Point><coordinates>139.77262,35.6984,0</coordinates></Point>
+   </Placemark>
+   <Placemark>
+    <name>Day 2: Ameyoko market, Ueno</name>
+    <description>Seafood and street snacks on the way back from Akihabara.
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=Ameyoko%20Shopping%20Street%2C%20Ueno%2C%20Tokyo</description>
+    <styleUrl>#icon-1684-F57C00</styleUrl>
+    <Point><coordinates>139.77454,35.71002,0</coordinates></Point>
+   </Placemark>
+  </Folder>
+  <Folder>
+   <name>Day 3, Sun 27 Dec: Azabudai Hills and Ginza</name>
+   <Placemark>
+    <name>Day 3: teamLab Borderless, Azabudai Hills</name>
+    <description>Timed ticket. Lunch is in the Azabudai Hills food market downstairs.
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=teamLab%20Borderless%2C%20Azabudai%20Hills%2C%20Tokyo</description>
+    <styleUrl>#icon-1509-0F9D58</styleUrl>
+    <Point><coordinates>139.74342,35.662,0</coordinates></Point>
+   </Placemark>
+   <Placemark>
+    <name>Days 3, 9: Ginza department stores (Mitsukoshi)</name>
+    <description>Basement food halls on day 3. New Year sales and fukubukuro lucky bags from 10:00 on 2 January.
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=Ginza%20Mitsukoshi%2C%20Tokyo</description>
+    <styleUrl>#icon-1684-0F9D58</styleUrl>
+    <Point><coordinates>139.76591,35.67119,0</coordinates></Point>
+   </Placemark>
+   <Placemark>
+    <name>Day 3: Sushi no Midori Ginza</name>
+    <description>Sushi dinner, if booked.
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=Umegaoka%20Sushi%20no%20Midori%20Ginza%2C%20Tokyo</description>
+    <styleUrl>#icon-1835-0F9D58</styleUrl>
+    <Point><coordinates>139.7597,35.67041,0</coordinates></Point>
+   </Placemark>
+  </Folder>
+  <Folder>
+   <name>Day 4, Mon 28 Dec: Harajuku, Shibuya and Shinjuku</name>
+   <Placemark>
+    <name>Day 4: Meiji Jingu shrine</name>
+    <description>Morning walk through the forest to the shrine.
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=Meiji%20Jingu%2C%20Tokyo</description>
+    <styleUrl>#icon-1677-9C27B0</styleUrl>
+    <Point><coordinates>139.69963,35.67484,0</coordinates></Point>
+   </Placemark>
+   <Placemark>
+    <name>Day 4: Takeshita Street</name>
+    <description>After Meiji Jingu.
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=Takeshita%20Street%2C%20Harajuku%2C%20Tokyo</description>
+    <styleUrl>#icon-1684-9C27B0</styleUrl>
+    <Point><coordinates>139.70496,35.67116,0</coordinates></Point>
+   </Placemark>
+   <Placemark>
+    <name>Day 4: AFURI Harajuku (yuzu ramen)</name>
+    <description>Lunch: order the vegan ramen or ask for no chashu. Bring a card.
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=AFURI%20Harajuku%2C%20Tokyo</description>
+    <styleUrl>#icon-1640-9C27B0</styleUrl>
+    <Point><coordinates>139.70381,35.67299,0</coordinates></Point>
+   </Placemark>
+   <Placemark>
+    <name>Day 4: Shibuya Sky</name>
+    <description>Entry slot before 15:00.
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=Shibuya%20Sky%2C%20Tokyo</description>
+    <styleUrl>#icon-1523-9C27B0</styleUrl>
+    <Point><coordinates>139.70226,35.65829,0</coordinates></Point>
+   </Placemark>
+   <Placemark>
+    <name>Day 4: Shibuya Crossing</name>
+    <description>After Shibuya Sky.
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=Shibuya%20Scramble%20Crossing%2C%20Tokyo</description>
+    <styleUrl>#icon-1535-9C27B0</styleUrl>
+    <Point><coordinates>139.7005,35.6595,0</coordinates></Point>
+   </Placemark>
+   <Placemark>
+    <name>Day 4: Halal Wagyu Ramen Shinjuku-tei</name>
+    <description>Dinner, five minutes from Shinjuku-sanchome station; book on TableCheck.
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=Halal%20Wagyu%20Ramen%20Shinjuku-tei%2C%203-11-6%20Shinjuku%2C%20Tokyo</description>
+    <styleUrl>#icon-1640-9C27B0</styleUrl>
+    <Point><coordinates>139.70639,35.69193,0</coordinates></Point>
+   </Placemark>
+   <Placemark>
+    <name>Day 4: Kamakura Great Buddha (alternative day)</name>
+    <description>Alternative for day 4, an hour from Tokyo by train.
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=Kotoku-in%20Great%20Buddha%2C%20Kamakura</description>
+    <styleUrl>#icon-1706-9C27B0</styleUrl>
+    <Point><coordinates>139.53573,35.3165,0</coordinates></Point>
+   </Placemark>
+   <Placemark>
+    <name>Day 4: Hasedera temple, Kamakura (alternative day)</name>
+    <description>Alternative for day 4.
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=Hasedera%20Temple%2C%20Kamakura</description>
+    <styleUrl>#icon-1706-9C27B0</styleUrl>
+    <Point><coordinates>139.53331,35.31227,0</coordinates></Point>
+   </Placemark>
+   <Placemark>
+    <name>Day 4: Komachi street, Kamakura (alternative day)</name>
+    <description>Alternative for day 4.
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=Komachi-dori%20Street%2C%20Kamakura</description>
+    <styleUrl>#icon-1684-9C27B0</styleUrl>
+    <Point><coordinates>139.55196,35.32078,0</coordinates></Point>
+   </Placemark>
+  </Folder>
+  <Folder>
+   <name>Days 5 and 7: Tokyo Disney</name>
+   <Placemark>
+    <name>Day 5: Tokyo DisneySea</name>
+    <description>All day on Tuesday 29 December. Arrive before the 09:00 opening.
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=Tokyo%20DisneySea</description>
+    <styleUrl>#icon-1568-C2185B</styleUrl>
+    <Point><coordinates>139.88441,35.62726,0</coordinates></Point>
+   </Placemark>
+   <Placemark>
+    <name>Day 7: Tokyo Disneyland</name>
+    <description>New Year's Eve by day (09:00 to 21:00); leave by about 18:30.
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=Tokyo%20Disneyland</description>
+    <styleUrl>#icon-1568-C2185B</styleUrl>
+    <Point><coordinates>139.88142,35.63266,0</coordinates></Point>
+   </Placemark>
+  </Folder>
+  <Folder>
+   <name>Day 6, Wed 30 Dec: Toyosu and Comiket</name>
+   <Placemark>
+    <name>Day 6: teamLab Planets</name>
+    <description>09:00 ticket, online only. You walk barefoot through knee-deep water, so bring a small towel.
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=teamLab%20Planets%20TOKYO%2C%20Toyosu</description>
+    <styleUrl>#icon-1509-006064</styleUrl>
+    <Point><coordinates>139.78973,35.64938,0</coordinates></Point>
+   </Placemark>
+   <Placemark>
+    <name>Day 6: Toyosu Senkyaku Banrai food hall</name>
+    <description>Early lunch next to teamLab Planets.
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=Toyosu%20Senkyaku%20Banrai%2C%20Tokyo</description>
+    <styleUrl>#icon-1577-006064</styleUrl>
+    <Point><coordinates>139.78366,35.64546,0</coordinates></Point>
+   </Placemark>
+   <Placemark>
+    <name>Day 6: Tokyo Big Sight (Comiket 109)</name>
+    <description>Be there by about 12:00; afternoon wristbands are sold from 12:30 and the halls close at about 16:00.
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=Tokyo%20Big%20Sight</description>
+    <styleUrl>#icon-1713-006064</styleUrl>
+    <Point><coordinates>139.79398,35.62976,0</coordinates></Point>
+   </Placemark>
+   <Placemark>
+    <name>Day 6: Tokyo Toyosu Manyo Club onsen</name>
+    <description>Evening onsen at Senkyaku Banrai, with a rooftop footbath over Tokyo Bay. No tattoos.
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=Tokyo%20Toyosu%20Manyo%20Club</description>
+    <styleUrl>#icon-1811-006064</styleUrl>
+    <Point><coordinates>139.78311,35.64606,0</coordinates></Point>
+   </Placemark>
+  </Folder>
+  <Folder>
+   <name>Day 8, Fri 1 Jan: New Year's Day</name>
+   <Placemark>
+    <name>Day 8: Tokyo Camii mosque</name>
+    <description>Friday prayer, if you like; about 50 minutes from Asakusa.
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=Tokyo%20Camii%2C%20Shibuya%2C%20Tokyo</description>
+    <styleUrl>#icon-1673-795548</styleUrl>
+    <Point><coordinates>139.67655,35.66817,0</coordinates></Point>
+   </Placemark>
+   <Placemark>
+    <name>Day 8: Tokyo Skytree and Solamachi</name>
+    <description>Ticket for about 16:00 to see the sunset, then dinner downstairs in Tokyo Solamachi.
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=Tokyo%20Skytree</description>
+    <styleUrl>#icon-1715-795548</styleUrl>
+    <Point><coordinates>139.81071,35.71005,0</coordinates></Point>
+   </Placemark>
+  </Folder>
+  <Folder>
+   <name>Day 9, Sat 2 Jan: Imperial Palace, Ginza and Tokyo Tower</name>
+   <Placemark>
+    <name>Day 9: Imperial Palace (New Year greeting)</name>
+    <description>Free, no booking. Enter by the Main Gate (Nijubashi) between 09:30 and 14:10; bags are checked.
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=Imperial%20Palace%20Main%20Gate%20Nijubashi%2C%20Tokyo</description>
+    <styleUrl>#icon-1598-1A237E</styleUrl>
+    <Point><coordinates>139.75623,35.68062,0</coordinates></Point>
+   </Placemark>
+   <Placemark>
+    <name>Day 9: Ginza Kagari (chicken ramen)</name>
+    <description>Lunch option: creamy chicken ramen. Check that it is open.
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=Ginza%20Kagari%20Honten%2C%20Tokyo</description>
+    <styleUrl>#icon-1640-1A237E</styleUrl>
+    <Point><coordinates>139.76151,35.67113,0</coordinates></Point>
+   </Placemark>
+   <Placemark>
+    <name>Day 9: T's Tantan (vegan ramen)</name>
+    <description>Lunch option, inside the ticket gates of Tokyo Station.
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=T%27s%20Tantan%20Tokyo%20Station%20Keiyo%20Street</description>
+    <styleUrl>#icon-1640-1A237E</styleUrl>
+    <Point><coordinates>139.76694,35.67957,0</coordinates></Point>
+   </Placemark>
+   <Placemark>
+    <name>Day 9: Tokyo Tower</name>
+    <description>In the evening, lit up.
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=Tokyo%20Tower</description>
+    <styleUrl>#icon-1715-1A237E</styleUrl>
+    <Point><coordinates>139.74554,35.65845,0</coordinates></Point>
+   </Placemark>
+   <Placemark>
+    <name>Day 9: Zojo-ji temple, Shiba Park</name>
+    <description>The view of Tokyo Tower from beside the temple.
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=Zojoji%20Temple%2C%20Shiba%20Park%2C%20Tokyo</description>
+    <styleUrl>#icon-1706-1A237E</styleUrl>
+    <Point><coordinates>139.74834,35.65728,0</coordinates></Point>
+   </Placemark>
+  </Folder>
+ </Document>
+</kml>

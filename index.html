@@ -179,6 +179,13 @@ body{margin:0;background:#ffffff;color:#1f2328;font-family:var(--font-anthropic-
 .tc-link-shorts{color:#cc0000;border-color:#f3c4c4;background:#fff5f5}
 .tc-link-photos{color:#1e3a8a;border-color:#bfdbfe;background:#eff6ff}
 .tc-link-web{color:#14532d;border-color:#b7e1c4;background:#f0faf3}
+.tc-link-map{color:#9a3412;border-color:#fed7aa;background:#fff7ed}
+.tc-mapbtn{color:#7c2d12;background:#fff7ed;border-color:#fed7aa;margin-right:8px}
+.tc-mapbtn[aria-expanded="true"]{box-shadow:0 0 0 2px #ea580c inset}
+.tc-map{margin:0 0 14px;white-space:normal}
+.tc-map iframe{display:block;width:100%;height:min(70vh,520px);border:1px solid #e5e7eb;border-radius:12px;background:#f6f8fa}
+.tc-map .tc-media{margin:0 0 8px}
+.tc-map-note{margin:8px 0 0;color:#57606a;font-size:var(--cds-font-size-caption);line-height:1.45}
 .tc-link:hover{filter:brightness(.97)}
 .tc-chip-cost{font-weight:600;font-variant-numeric:tabular-nums}
 .tc-leg-costs{flex-wrap:wrap;max-width:100%;row-gap:4px}
@@ -242,15 +249,14 @@ window.d3 = {
   }
 };
 window.dash = (function () {
-  var files = { trips: 'data/trips.json', itinerary: 'data/itinerary.json', activities: 'data/activities.json', hotels: 'data/hotels.json', prices: 'data/prices.json', todos: 'data/todos.json' };
+  var files = { trips: 'data/trips.json', itinerary: 'data/itinerary.json', activities: 'data/activities.json', hotels: 'data/hotels.json', prices: 'data/prices.json', todos: 'data/todos.json', places: 'data/places.json', maps: 'data/maps.json' };
   var store = {}, callbacks = [], params = { moved: [] };
   try {
     var saved = JSON.parse(localStorage.getItem('trip-moved') || '[]');
     if (Array.isArray(saved)) params.moved = saved;
   } catch (e) {}
   function fire() { callbacks.forEach(function (fn) { try { fn(); } catch (e) { console.error(e); } }); }
-  Object.keys(files).forEach(function (id) {
-    store[id] = { status: 'loading', data: [] };
+  function load(id, retry) {
     // Revalidate on every load so edits to the JSON files are never hidden by a cached copy.
     fetch(files[id], { cache: 'no-cache' }).then(function (r) {
       if (!r.ok) throw new Error('HTTP ' + r.status);
@@ -259,9 +265,16 @@ window.dash = (function () {
       store[id] = { status: 'ok', data: rows, columns: rows.length ? Object.keys(rows[0]) : [] };
       fire();
     }).catch(function () {
+      // One more try: a dropped connection (a weak phone signal, or the local preview server when
+      // all the files are requested at once) usually works the second time.
+      if (retry) { setTimeout(function () { load(id, false); }, 400); return; }
       store[id] = { status: 'error', data: [] };
       fire();
     });
+  }
+  Object.keys(files).forEach(function (id) {
+    store[id] = { status: 'loading', data: [] };
+    load(id, true);
   });
   var timer = null, lastW = window.innerWidth;
   window.addEventListener('resize', function () {
@@ -475,6 +488,7 @@ window.dash = (function () {
   var openRows = {};
   // Destinations whose plan notes (behind the (i) button) are open.
   var openNotes = {};
+  var openMaps = {};
   // Below this width the tables are replaced by one card per destination (matches the CSS breakpoint).
   var CARD_QUERY = window.matchMedia('(max-width: 700px)');
   var ASC_KEYS = ['cost_total', 'humidity_pct', 'feels_c', 'rain_level', 'wildlife_level', 'insects_level', 'monkeys_level', 'country', 'route', 'reason'];
@@ -903,6 +917,7 @@ window.dash = (function () {
 
   var openActs = {};
   var LINKICON = {
+    map: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>',
     tiktok: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14 3v10.5a3.5 3.5 0 1 1-3-3.46V7.1A6.5 6.5 0 1 0 17 13.5V8.6a6.9 6.9 0 0 0 4 1.3V6.8A4 4 0 0 1 17 3z"/></svg>',
     shorts: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4" fill="currentColor"/><path d="M10 9l5 3-5 3z" fill="#ffffff"/></svg>',
     photos: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="9" cy="10" r="2" fill="currentColor"/><path d="M4 18l5-5 4 4 3-3 4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>',
@@ -917,7 +932,7 @@ window.dash = (function () {
   var IS_ANDROID = /Android/i.test(UA);
   var IS_IOS = /iPad|iPhone|iPod/.test(UA) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
   var IS_PHONE = IS_ANDROID || IS_IOS;
-  var APP_PACKAGE = { tiktok: 'com.zhiliaoapp.musically', shorts: 'com.google.android.youtube' };
+  var APP_PACKAGE = { tiktok: 'com.zhiliaoapp.musically', shorts: 'com.google.android.youtube', map: 'com.google.android.apps.maps' };
   function tiktokUrl(q) {
     if (!IS_PHONE) return 'https://www.tiktok.com/search?q=' + encodeURIComponent(q);
     // The TikTok app opens /discover/ links; on the web they show or redirect to the search results.
@@ -947,15 +962,21 @@ window.dash = (function () {
     a.appendChild(t);
     return a;
   }
-  function mediaPanel(q) {
+  // Google Maps search link: opens the place in the Google Maps app on a phone, or the website.
+  function mapsUrl(q) {
+    return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q);
+  }
+  // mapQuery is the activity's place in data/places.json; empty when the activity has no place there.
+  function mediaPanel(q, mapQuery) {
     var p = document.createElement('div');
     p.className = 'tc-media';
+    if (mapQuery) p.appendChild(linkBtn(mapsUrl(mapQuery), 'Map', 'map'));
     p.appendChild(linkBtn(tiktokUrl(q), 'TikTok videos', 'tiktok'));
     p.appendChild(linkBtn(youtubeUrl(q + ' shorts'), 'YouTube Shorts', 'shorts'));
     p.appendChild(linkBtn('https://www.google.com/search?tbm=isch&q=' + encodeURIComponent(q), 'Photos', 'photos'));
     return p;
   }
-  function actChips(parent, acts, prefix, romantic) {
+  function actChips(parent, acts, prefix, romantic, placeOf) {
     if (!acts.length) return;
     var box = document.createElement('div');
     box.className = 'tc-acts';
@@ -967,13 +988,15 @@ window.dash = (function () {
       b.setAttribute('data-act', 'media');
       b.setAttribute('data-mkey', key);
       b.setAttribute('data-q', a.query);
+      var place = placeOf[a.country + '|' + a.name];
+      if (place) b.setAttribute('data-map', place.maps_query);
       b.setAttribute('aria-expanded', openActs[key] ? 'true' : 'false');
       b.innerHTML = PLAY;
       var t = document.createElement('span');
       t.textContent = a.name;
       b.appendChild(t);
       box.appendChild(b);
-      if (openActs[key]) box.appendChild(mediaPanel(a.query));
+      if (openActs[key]) box.appendChild(mediaPanel(a.query, place ? place.maps_query : ''));
     });
     parent.appendChild(box);
   }
@@ -1031,6 +1054,7 @@ window.dash = (function () {
     }
     var w = document.createElement('p'); w.className = 'tc-hotel-why'; w.textContent = h.why;
     var links = document.createElement('div'); links.className = 'tc-media tc-media-hotel';
+    links.appendChild(linkBtn(mapsUrl(h.hotel + ', ' + h.city), 'Map', 'map'));
     links.appendChild(linkBtn('https://www.google.com/search?tbm=isch&q=' + encodeURIComponent(h.query + ' ' + h.city), 'Hotel photos', 'photos'));
     links.appendChild(linkBtn(tiktokUrl(h.query), 'Room tour videos', 'tiktok'));
     links.appendChild(linkBtn('https://www.google.com/search?q=' + encodeURIComponent(h.query + ' ' + h.city + ' official site'), 'Website and prices', 'web'));
@@ -1055,6 +1079,26 @@ window.dash = (function () {
   // letter or digit, so "1.5 hours" and "8:30" stay whole.
   function planSteps(text) {
     return text.replace(/([.!?])\s+(?=[A-Z0-9])/g, '$1\n').split('\n');
+  }
+
+  // The Google My Maps map of a trip: a link that opens it in Google Maps, and the map itself.
+  // The frame is only added when the panel is first opened, so a closed plan loads nothing from Google.
+  function fillMap(panel) {
+    if (panel.firstChild) return;
+    var id = encodeURIComponent(panel.getAttribute('data-map-id'));
+    var links = document.createElement('div');
+    links.className = 'tc-media tc-media-hotel';
+    links.appendChild(linkBtn('https://www.google.com/maps/d/viewer?mid=' + id, 'Open in Google Maps', 'map'));
+    var f = document.createElement('iframe');
+    f.title = 'Trip map';
+    f.loading = 'lazy';
+    f.referrerPolicy = 'no-referrer-when-downgrade';
+    f.allowFullscreen = true;
+    f.src = 'https://www.google.com/maps/d/embed?mid=' + id;
+    var note = document.createElement('p');
+    note.className = 'tc-map-note';
+    note.textContent = 'The colour of a pin is its day and the icon is the kind of place. Tap the button at the top left of the map to show or hide a day, and tap a pin for its note.';
+    panel.appendChild(links); panel.appendChild(f); panel.appendChild(note);
   }
 
   function detailBox(d, ctx, width) {
@@ -1101,6 +1145,24 @@ window.dash = (function () {
         panel.hidden = !openNotes[d.country];
         notes.forEach(function (x) { panel.appendChild(x); });
         box.appendChild(panel);
+      }
+      var tripMap = ctx.maps[d.country];
+      if (tripMap) {
+        var mb = document.createElement('button');
+        mb.type = 'button';
+        mb.className = 'tc-info tc-mapbtn';
+        mb.setAttribute('data-act', 'map');
+        mb.setAttribute('data-country', d.country);
+        mb.setAttribute('aria-expanded', openMaps[d.country] ? 'true' : 'false');
+        mb.innerHTML = icon('pin', '#c2410c') + '<span>Trip map</span>';
+        // Before the Plan notes button, which must keep its panel as its next sibling.
+        box.insertBefore(mb, box.firstChild);
+        var mp = document.createElement('div');
+        mp.className = 'tc-map';
+        mp.setAttribute('data-map-id', tripMap.map_id);
+        mp.hidden = !openMaps[d.country];
+        if (openMaps[d.country]) fillMap(mp);
+        box.appendChild(mp);
       }
       var rows = ctx.plans.filter(function (p) { return p.country === d.country; })
         .sort(function (a, b) { return a.day - b.day; });
@@ -1152,11 +1214,11 @@ window.dash = (function () {
           var li = document.createElement('li'); li.textContent = step; l1.appendChild(li);
         });
         card.appendChild(l1);
-        actChips(card, dayActs.filter(function (a) { return a.kind === 'activity'; }), prefix, false);
+        actChips(card, dayActs.filter(function (a) { return a.kind === 'activity'; }), prefix, false, ctx.placeOf);
         var l2 = document.createElement('p'); l2.className = 'tc-line tc-line-rom'; l2.innerHTML = icon('heart', '#be185d');
         var s2 = document.createElement('span'); s2.textContent = p.romantic; l2.appendChild(s2);
         card.appendChild(l2);
-        actChips(card, dayActs.filter(function (a) { return a.kind === 'romantic'; }), prefix, true);
+        actChips(card, dayActs.filter(function (a) { return a.kind === 'romantic'; }), prefix, true, ctx.placeOf);
         var dayCost = cost && cost.days[p.day];
         if (dayCost) {
           var dc = document.createElement('div');
@@ -1280,7 +1342,18 @@ window.dash = (function () {
       return { country: String(p.country), day: Number(p.day) || 0, category: CATS[cat] ? cat : 'other', item: String(p.item),
         usd: Number(p.usd) || 0, source: p.source == null ? '' : String(p.source) };
     }) : [];
-    var ctx = { plans: plans, planStatus: plansRes.status, acts: acts, hotels: hotels,
+    // Places give an activity its Google Maps link; maps give a trip its Google My Maps map. Both are optional.
+    var placeOf = {}, maps = {};
+    var placesRes = dash.data('places'), mapsRes = dash.data('maps');
+    if (placesRes.status === 'ok') (placesRes.data || []).forEach(function (pl) {
+      (pl.activities || []).forEach(function (name) {
+        placeOf[String(pl.country) + '|' + String(name)] = { maps_query: String(pl.maps_query) };
+      });
+    });
+    if (mapsRes.status === 'ok') (mapsRes.data || []).forEach(function (m) {
+      if (m.map_id) maps[String(m.country)] = { map_id: String(m.map_id) };
+    });
+    var ctx = { plans: plans, planStatus: plansRes.status, acts: acts, hotels: hotels, placeOf: placeOf, maps: maps,
       priceStatus: priceRes.status, costs: buildCosts(prices, plans) };
     var planCountries = {};
     plans.forEach(function (p) { planCountries[p.country] = true; });
@@ -1383,10 +1456,16 @@ window.dash = (function () {
       el.setAttribute('aria-expanded', openActs[mk] ? 'true' : 'false');
       var next = el.nextElementSibling;
       if (openActs[mk]) {
-        if (!next || !next.classList.contains('tc-media')) el.insertAdjacentElement('afterend', mediaPanel(el.getAttribute('data-q') || ''));
+        if (!next || !next.classList.contains('tc-media')) el.insertAdjacentElement('afterend', mediaPanel(el.getAttribute('data-q') || '', el.getAttribute('data-map') || ''));
       } else if (next && next.classList.contains('tc-media')) {
         next.remove();
       }
+    } else if (el.getAttribute('data-act') === 'map') {
+      openMaps[country] = !openMaps[country];
+      el.setAttribute('aria-expanded', openMaps[country] ? 'true' : 'false');
+      var mapPanel = el.parentNode.querySelector('.tc-map');
+      mapPanel.hidden = !openMaps[country];
+      if (openMaps[country]) fillMap(mapPanel);
     } else if (el.getAttribute('data-act') === 'notes') {
       openNotes[country] = !openNotes[country];
       el.setAttribute('aria-expanded', openNotes[country] ? 'true' : 'false');
