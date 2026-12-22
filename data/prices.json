@@ -1491,16 +1491,16 @@
   "country": "Japan (booked)",
   "day": 1,
   "category": "transport",
-  "item": "Access Express, Narita to Asakusa, 2 × ¥1,276",
+  "item": "Direct train, Narita to Asakusa, 2 × ¥1,276",
   "usd": 16,
-  "source": ""
+  "source": "https://www.keisei.co.jp/keisei/tetudou/skyliner/us/directions/asakusa.php"
  },
  {
   "country": "Japan (booked)",
   "day": 1,
   "category": "food",
-  "item": "Gyukatsu dinner or a convenience-store supper",
-  "usd": 13,
+  "item": "Convenience-store supper, and drinks at the airport",
+  "usd": 19,
   "source": ""
  },
  {
@@ -1515,7 +1515,7 @@
   "country": "Japan (booked)",
   "day": 2,
   "category": "transport",
-  "item": "Ginza line to Akihabara and back, for two",
+  "item": "Ginza line to Akihabara, Ueno and back, for two",
   "usd": 6,
   "source": ""
  },
@@ -1523,16 +1523,16 @@
   "country": "Japan (booked)",
   "day": 2,
   "category": "food",
-  "item": "Tempura bowls at Daikokuya (from ¥2,300 each), snacks and matcha gelato",
-  "usd": 38,
+  "item": "Tempura bowls at Daikokuya (from ¥2,300 each), street sweets and matcha gelato",
+  "usd": 43,
   "source": ""
  },
  {
   "country": "Japan (booked)",
   "day": 2,
   "category": "food",
-  "item": "Simple dinner in Asakusa (Imahan sukiyaki would be ¥15,000 to ¥25,000 each)",
-  "usd": 31,
+  "item": "Simple dinner in Asakusa (Imahan sukiyaki would be ¥9,680 to ¥29,700 each plus 10% service)",
+  "usd": 40,
   "source": ""
  },
  {
@@ -1547,7 +1547,7 @@
   "country": "Japan (booked)",
   "day": 3,
   "category": "transport",
-  "item": "Metro and Yurikamome to Toyosu and Ginza, for two",
+  "item": "Metro to Azabudai Hills, Ginza and back, for two",
   "usd": 9,
   "source": ""
  },
@@ -1555,24 +1555,24 @@
   "country": "Japan (booked)",
   "day": 3,
   "category": "activity",
-  "item": "teamLab Planets, 2 × from ¥4,600",
+  "item": "teamLab Borderless Azabudai, 2 × about ¥4,600 (the price changes with date and time)",
   "usd": 57,
-  "source": "https://www.teamlab.art/e/planets/"
+  "source": "https://www.teamlab.art/e/borderless-azabudai/"
  },
  {
   "country": "Japan (booked)",
   "day": 3,
   "category": "food",
-  "item": "Seafood lunch at Senkyaku Banrai",
-  "usd": 25,
+  "item": "Lunch in Azabudai Hills and a coffee",
+  "usd": 31,
   "source": ""
  },
  {
   "country": "Japan (booked)",
   "day": 3,
   "category": "food",
-  "item": "Sushi dinner at Sushi no Midori, Ginza (sets from ¥3,600 each)",
-  "usd": 49,
+  "item": "Sushi dinner at Sushi no Midori, Ginza (sets ¥3,600 to ¥5,800 each)",
+  "usd": 62,
   "source": ""
  },
  {
@@ -1603,7 +1603,7 @@
   "country": "Japan (booked)",
   "day": 4,
   "category": "food",
-  "item": "Yuzu ramen lunch at AFURI Harajuku and coffee",
+  "item": "Ramen lunch at AFURI Harajuku and coffee",
   "usd": 37,
   "source": ""
  },
@@ -1611,9 +1611,9 @@
   "country": "Japan (booked)",
   "day": 4,
   "category": "food",
-  "item": "Tsukemen at Fuunji, and snacks",
-  "usd": 37,
-  "source": ""
+  "item": "Halal wagyu ramen dinner in Shinjuku (about ¥3,500 to ¥4,000 each)",
+  "usd": 49,
+  "source": "https://www.tablecheck.com/en/shinjukutei-shinjuku"
  },
  {
   "country": "Japan (booked)",
@@ -1628,7 +1628,7 @@
   "day": 5,
   "category": "transport",
   "item": "Trains Asakusa–Maihama return and Disney Resort Line, for two",
-  "usd": 9,
+  "usd": 12,
   "source": ""
  },
  {
@@ -1642,9 +1642,17 @@
  {
   "country": "Japan (booked)",
   "day": 5,
+  "category": "activity",
+  "item": "Disney Premier Access for one ride, 2 × about ¥2,000",
+  "usd": 25,
+  "source": ""
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 5,
   "category": "food",
   "item": "Lunch, dinner and snacks in the park",
-  "usd": 46,
+  "usd": 87,
   "source": ""
  },
  {
@@ -1659,7 +1667,7 @@
   "country": "Japan (booked)",
   "day": 6,
   "category": "transport",
-  "item": "Toei Asakusa line and Yurikamome, for two",
+  "item": "Metro and Yurikamome to Toyosu, Tokyo Big Sight and back, for two",
   "usd": 17,
   "source": ""
  },
@@ -1667,16 +1675,40 @@
   "country": "Japan (booked)",
   "day": 6,
   "category": "activity",
-  "item": "Comiket 109 wristbands, 2 × about ¥1,300 (the morning price; the afternoon one may be cheaper)",
+  "item": "teamLab Planets, 2 × about ¥4,600 (the price changes with date and time)",
+  "usd": 57,
+  "source": "https://www.teamlab.art/e/planets/"
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 6,
+  "category": "activity",
+  "item": "Comiket 109 wristbands, 2 × about ¥1,300 (this year’s afternoon price is not confirmed)",
   "usd": 16,
   "source": "https://www.comiket.co.jp/info-a/TAFO/C109TAFO/index.html"
  },
  {
   "country": "Japan (booked)",
   "day": 6,
+  "category": "activity",
+  "item": "Tokyo Toyosu Manyo Club onsen, 2 × ¥3,850 plus 2 × ¥150 bathing tax",
+  "usd": 49,
+  "source": "https://tokyo-toyosu.manyo.co.jp/price"
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 6,
   "category": "food",
-  "item": "Lunch, and dinner in DiverCity",
-  "usd": 44,
+  "item": "Early seafood lunch at Senkyaku Banrai",
+  "usd": 31,
+  "source": ""
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 6,
+  "category": "food",
+  "item": "Dinner at Manyo Club or the food hall",
+  "usd": 43,
   "source": ""
  },
  {
@@ -1706,9 +1738,25 @@
  {
   "country": "Japan (booked)",
   "day": 7,
+  "category": "activity",
+  "item": "Disney Premier Access for one ride, 2 × about ¥2,000",
+  "usd": 25,
+  "source": ""
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 7,
   "category": "food",
-  "item": "Lunch and snacks in the park, and toshikoshi soba in Asakusa",
+  "item": "Lunch and snacks in the park",
   "usd": 56,
+  "source": ""
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 7,
+  "category": "food",
+  "item": "Toshikoshi soba in Asakusa",
+  "usd": 22,
   "source": ""
  },
  {
@@ -1724,23 +1772,31 @@
   "day": 8,
   "category": "transport",
   "item": "Metro for the day, for two",
-  "usd": 6,
+  "usd": 9,
   "source": ""
  },
  {
   "country": "Japan (booked)",
   "day": 8,
   "category": "activity",
-  "item": "Tokyo Skytree tickets, 2 × about ¥2,600",
+  "item": "Tokyo Skytree Tembo Deck, 2 × about ¥2,600 (from ¥1,800 online; the price changes with the date)",
   "usd": 32,
+  "source": "https://en.tokyo-skytree.jp/ticket/"
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 8,
+  "category": "food",
+  "item": "New Year sweets at ENGAWA and a light lunch",
+  "usd": 25,
   "source": ""
  },
  {
   "country": "Japan (booked)",
   "day": 8,
   "category": "food",
-  "item": "New Year sweets at ENGAWA and simple meals",
-  "usd": 25,
+  "item": "Dinner in Tokyo Solamachi",
+  "usd": 43,
   "source": ""
  },
  {
@@ -1756,15 +1812,23 @@
   "day": 9,
   "category": "transport",
   "item": "Metro for the day, for two",
-  "usd": 6,
+  "usd": 7,
   "source": ""
  },
  {
   "country": "Japan (booked)",
   "day": 9,
   "category": "food",
-  "item": "Ramen lunch, coffee in Ginza and dinner",
-  "usd": 77,
+  "item": "Ramen lunch and coffee in Ginza",
+  "usd": 34,
+  "source": ""
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 9,
+  "category": "food",
+  "item": "Dinner near Tokyo Tower",
+  "usd": 46,
   "source": ""
  },
  {
@@ -1779,7 +1843,7 @@
   "country": "Japan (booked)",
   "day": 10,
   "category": "transport",
-  "item": "Access Express, Asakusa to Narita, 2 × ¥1,276",
+  "item": "Direct train, Asakusa to Narita, 2 × ¥1,276",
   "usd": 16,
   "source": ""
  },
@@ -1787,8 +1851,16 @@
   "country": "Japan (booked)",
   "day": 10,
   "category": "food",
-  "item": "Light lunch, snacks and an airport dinner",
-  "usd": 37,
+  "item": "Lunch in Asakusa",
+  "usd": 31,
+  "source": ""
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 10,
+  "category": "food",
+  "item": "Light dinner at the airport",
+  "usd": 25,
   "source": ""
  },
  {

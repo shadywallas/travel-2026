@@ -8,7 +8,8 @@ A small static website comparing city and activity trips for 24 Dec to 2 Jan (pl
 - `data/trips.json` - destinations, average humidity, feels-like temperature, ratings (including monkey exposure, 0 to 5) and routes
 - `data/itinerary.json` - day-by-day plans
 - `data/activities.json` - activity names and the search words used for video and photo links
-- `data/hotels.json` - recommended hotel per stop, with its Booking.com listing (`booking_url`) and photo (`image`)
+- `data/hotels.json` - recommended hotel per stop, with its Booking.com listing (`booking_url`) and photo (`image`); `booked` marks a stay that is already booked
+- `data/todos.json` - the to-do list for the booked trip, shown at the top of the page in file order under each `group`; ticks are saved per browser under each task’s `id`, so keep an `id` when you reword a task
 - `data/prices.json` - estimated costs for two people in US dollars, one row per cost line (see below)
 - `data/climate.json` - late-December climate averages per city, used to work out the weather in `trips.json` (see Weather)
 

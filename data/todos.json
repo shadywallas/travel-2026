@@ -1,0 +1,186 @@
+[
+ {
+  "country": "Japan (booked)",
+  "id": "planets-date",
+  "group": "Do first: Tuesday 22 December, in the morning",
+  "task": "Decide: teamLab Planets on 30 December?",
+  "detail": "I moved it from the 27th, because you walk through knee-deep water and the plans allow no pool or onsen until after 28 December. teamLab Borderless, with no water, takes the 27th. If wading is fine for you on the 27th, buy Planets for that day instead and skip Borderless. Decide before the two teamLab tickets below.",
+  "link": ""
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "sushi",
+  "group": "Do first: Tuesday 22 December, in the morning",
+  "task": "Book Sushi no Midori in Ginza for dinner on Sunday 27 December",
+  "detail": "Online on TableCheck, through the restaurant’s site. The 50% cancellation fee starts three days before, so on 24 December.",
+  "link": "https://sushinomidori.co.jp/"
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "imahan",
+  "group": "Do first: Tuesday 22 December, in the morning",
+  "task": "Call Asakusa Imahan for dinner on Saturday 26 December",
+  "detail": "Phone only: +81-3-3841-1114. Tokyo is 7 hours ahead, so call before 13:00 Cairo time. Ask for the Kokusai Street restaurant, for two, at 19:00 at the latest. Ask about pork and cooking alcohol in the sauce.",
+  "link": "https://www.asakusaimahan.co.jp/en/kokusai/"
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "disneysea",
+  "group": "Do first: Tuesday 22 December, in the morning",
+  "task": "Buy Tokyo DisneySea tickets for Tuesday 29 December",
+  "detail": "2 × ¥11,900. If the official site refuses your card, try Klook.",
+  "link": "https://www.tokyodisneyresort.jp/en/ticket/"
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "disneyland",
+  "group": "Do first: Tuesday 22 December, in the morning",
+  "task": "Buy Tokyo Disneyland tickets for Thursday 31 December",
+  "detail": "2 × ¥11,900, on the same site. Check the date and the park before you pay.",
+  "link": "https://www.tokyodisneyresort.jp/en/ticket/"
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "borderless",
+  "group": "Do first: Tuesday 22 December, in the morning",
+  "task": "Buy teamLab Borderless tickets for Sunday 27 December, about 11:00",
+  "detail": "Choose Azabudai Hills. The museum is open 08:30 to 22:00 that day.",
+  "link": "https://www.teamlab.art/e/borderless-azabudai/"
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "planets",
+  "group": "Do first: Tuesday 22 December, in the morning",
+  "task": "Buy teamLab Planets tickets for Wednesday 30 December, 09:00",
+  "detail": "Online only; there is no ticket desk. An early slot leaves time for lunch before Comiket.",
+  "link": "https://www.teamlab.art/e/planets/"
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "shibuya-sky",
+  "group": "Do first: Tuesday 22 December, in the morning",
+  "task": "Buy Shibuya Sky tickets for Monday 28 December, before 15:00",
+  "detail": "2 × ¥2,700. Look for returned sunset slots first. Cancelling is free until the day before.",
+  "link": "https://www.shibuya-scramble-square.com/sky/"
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "skytree",
+  "group": "Do first: Tuesday 22 December, in the morning",
+  "task": "Buy Tokyo Skytree tickets for Friday 1 January, about 16:00",
+  "detail": "Online is ¥500 a ticket cheaper than the counter. The Tembo Deck (350 m) is enough.",
+  "link": "https://en.tokyo-skytree.jp/ticket/"
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "shinjukutei",
+  "group": "Do first: Tuesday 22 December, in the morning",
+  "task": "Book Halal Wagyu Ramen Shinjuku-tei for dinner on Monday 28 December",
+  "detail": "The Shinjuku branch, on TableCheck. This also confirms that it is open that day.",
+  "link": "https://www.tablecheck.com/en/shinjukutei-shinjuku"
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "vjw",
+  "group": "Before the flight: by Thursday 24 December, 20:45",
+  "task": "Fill in Visit Japan Web for both of you",
+  "detail": "Immigration and customs forms, free. Do it at least 6 hours before landing and save screenshots of the QR codes.",
+  "link": "https://services.digital.go.jp/en/visit-japan-web/"
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "card",
+  "group": "Before the flight: by Thursday 24 December, 20:45",
+  "task": "Ask EgyptAir (1717) if you must show the payment card at the airport",
+  "detail": "Ask before travel day.",
+  "link": ""
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "hotel",
+  "group": "Before the flight: by Thursday 24 December, 20:45",
+  "task": "Ask the hotel to keep your bags on Sunday 3 January until about 15:15",
+  "detail": "Not confirmed yet. Check-out is by 10:00 and your train is at 15:41 or 16:23.",
+  "link": ""
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "esim",
+  "group": "Before the flight: by Thursday 24 December, 20:45",
+  "task": "Buy and install a Japan eSIM",
+  "detail": "Install it on Wi-Fi in Cairo and switch it on after landing.",
+  "link": ""
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "suica",
+  "group": "Before the flight: by Thursday 24 December, 20:45",
+  "task": "Add a Suica card in iPhone Wallet",
+  "detail": "If it does not accept your card, set it up at Narita.",
+  "link": ""
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "disney-app",
+  "group": "Before the flight: by Thursday 24 December, 20:45",
+  "task": "Install the Tokyo Disney Resort app and add your tickets",
+  "detail": "You need it for Premier Access.",
+  "link": ""
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "cash",
+  "group": "Before the flight: by Thursday 24 December, 20:45",
+  "task": "Get some yen in cash",
+  "detail": "Daikokuya and the temple stalls are cash only. Convenience-store ATMs work all through New Year.",
+  "link": ""
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "pack",
+  "group": "Before the flight: by Thursday 24 December, 20:45",
+  "task": "Pack for the cold",
+  "detail": "Thermal layers, coat, gloves, hat, thick socks, walking shoes, a small towel for teamLab Planets and a small umbrella in the hand luggage. One 23 kg bag each on the way out.",
+  "link": ""
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "forecast",
+  "group": "Before the flight: by Thursday 24 December, 20:45",
+  "task": "Check the Tokyo forecast again",
+  "detail": "The official one updates several times a day.",
+  "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=130000"
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "airport",
+  "group": "Before the flight: by Thursday 24 December, 20:45",
+  "task": "Be at Cairo airport, Terminal 3, by 20:45 on Thursday 24 December",
+  "detail": "The flight leaves at 23:45. Wear layers and carry the heavy coat.",
+  "link": ""
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "hours",
+  "group": "During the trip",
+  "task": "Check restaurant hours the day before, from 28 December to 3 January",
+  "detail": "I could not confirm New Year hours for Daikokuya, ENGAWA, Ginza Kagari, T’s Tantan or the soba shops.",
+  "link": ""
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "premier",
+  "group": "During the trip",
+  "task": "At both Disney parks, buy Premier Access in the app as soon as you are inside",
+  "detail": "Popular rides sell out in the morning.",
+  "link": ""
+ },
+ {
+  "country": "Japan (booked)",
+  "id": "wristband",
+  "group": "During the trip",
+  "task": "Buy the Comiket afternoon wristband at Tokyo Big Sight on 30 December",
+  "detail": "Sales start at 12:30, with a long queue.",
+  "link": "https://www.comiket.co.jp/info-a/TAFO/C109TAFO/index.html"
+ }
+]

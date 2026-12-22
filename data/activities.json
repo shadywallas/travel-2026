@@ -688,13 +688,6 @@
  {
   "country": "Japan (booked)",
   "day": 1,
-  "kind": "activity",
-  "name": "Asakusa Gyukatsu dinner",
-  "query": "Asakusa Gyukatsu beef cutlet"
- },
- {
-  "country": "Japan (booked)",
-  "day": 1,
   "kind": "romantic",
   "name": "Kaminarimon gate at night",
   "query": "Kaminarimon gate night Asakusa"
@@ -710,6 +703,13 @@
   "country": "Japan (booked)",
   "day": 2,
   "kind": "activity",
+  "name": "Suzukien matcha gelato",
+  "query": "Suzukien matcha gelato Asakusa"
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 2,
+  "kind": "activity",
   "name": "Akihabara anime shops and arcades",
   "query": "Akihabara anime shops arcade"
  },
@@ -717,8 +717,8 @@
   "country": "Japan (booked)",
   "day": 2,
   "kind": "activity",
-  "name": "Suzukien matcha gelato",
-  "query": "Suzukien matcha gelato Asakusa"
+  "name": "Ameyoko market street food",
+  "query": "Ameyoko Ueno street food"
  },
  {
   "country": "Japan (booked)",
@@ -731,15 +731,8 @@
   "country": "Japan (booked)",
   "day": 3,
   "kind": "activity",
-  "name": "teamLab Planets",
-  "query": "teamLab Planets Toyosu"
- },
- {
-  "country": "Japan (booked)",
-  "day": 3,
-  "kind": "activity",
-  "name": "Toyosu Senkyaku Banrai food hall",
-  "query": "Toyosu Senkyaku Banrai food"
+  "name": "teamLab Borderless Azabudai",
+  "query": "teamLab Borderless Azabudai Hills"
  },
  {
   "country": "Japan (booked)",
@@ -751,9 +744,16 @@
  {
   "country": "Japan (booked)",
   "day": 3,
+  "kind": "activity",
+  "name": "Sushi no Midori Ginza",
+  "query": "Sushi no Midori Ginza"
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 3,
   "kind": "romantic",
-  "name": "teamLab Planets light rooms",
-  "query": "teamLab Planets couple"
+  "name": "EN Tea House at teamLab",
+  "query": "teamLab Borderless EN Tea House"
  },
  {
   "country": "Japan (booked)",
@@ -775,6 +775,13 @@
   "kind": "activity",
   "name": "AFURI yuzu ramen",
   "query": "AFURI Harajuku yuzu shio ramen"
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 4,
+  "kind": "activity",
+  "name": "Halal Wagyu Ramen Shinjuku-tei",
+  "query": "Halal Wagyu Ramen Shinjuku-tei"
  },
  {
   "country": "Japan (booked)",
@@ -808,6 +815,20 @@
   "country": "Japan (booked)",
   "day": 6,
   "kind": "activity",
+  "name": "teamLab Planets",
+  "query": "teamLab Planets Toyosu"
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 6,
+  "kind": "activity",
+  "name": "Toyosu Senkyaku Banrai food hall",
+  "query": "Toyosu Senkyaku Banrai food"
+ },
+ {
+  "country": "Japan (booked)",
+  "day": 6,
+  "kind": "activity",
   "name": "Comiket 109 cosplay",
   "query": "Comiket cosplay Tokyo Big Sight"
  },
@@ -815,15 +836,15 @@
   "country": "Japan (booked)",
   "day": 6,
   "kind": "activity",
-  "name": "Odaiba Gundam statue",
-  "query": "Unicorn Gundam statue Odaiba"
+  "name": "Tokyo Toyosu Manyo Club onsen",
+  "query": "Toyosu Senkyaku Banrai Manyo Club"
  },
  {
   "country": "Japan (booked)",
   "day": 6,
   "kind": "romantic",
-  "name": "Rainbow Bridge from Odaiba",
-  "query": "Odaiba Rainbow Bridge night"
+  "name": "Manyo Club rooftop footbath",
+  "query": "Manyo Club rooftop footbath Toyosu"
  },
  {
   "country": "Japan (booked)",
@@ -850,8 +871,8 @@
   "country": "Japan (booked)",
   "day": 8,
   "kind": "activity",
-  "name": "Hatsumode and omikuji at Senso-ji",
-  "query": "Senso-ji hatsumode omikuji"
+  "name": "Tokyo Camii mosque",
+  "query": "Tokyo Camii mosque"
  },
  {
   "country": "Japan (booked)",
@@ -864,15 +885,15 @@
   "country": "Japan (booked)",
   "day": 8,
   "kind": "activity",
-  "name": "Tokyo Camii mosque",
-  "query": "Tokyo Camii mosque"
+  "name": "Hatsumode and omikuji at Senso-ji",
+  "query": "Senso-ji hatsumode omikuji"
  },
  {
   "country": "Japan (booked)",
   "day": 8,
   "kind": "romantic",
-  "name": "Tokyo Skytree view",
-  "query": "Tokyo Skytree observation deck night"
+  "name": "Tokyo Skytree at sunset",
+  "query": "Tokyo Skytree sunset observation deck"
  },
  {
   "country": "Japan (booked)",
@@ -899,8 +920,8 @@
   "country": "Japan (booked)",
   "day": 9,
   "kind": "romantic",
-  "name": "Café de l’Ambre",
-  "query": "Cafe de l'Ambre Ginza"
+  "name": "Tokyo Tower from Shiba Park",
+  "query": "Tokyo Tower night Shiba Park"
  },
  {
   "country": "Japan (booked)",

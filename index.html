@@ -36,6 +36,16 @@ body{margin:0;background:#ffffff;color:#1f2328;font-family:var(--font-anthropic-
 .tc-h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:26px 0 6px;color:#1f2328;display:flex;align-items:center;gap:8px}
 .tc-h2-note{color:#57606a;font-size:var(--cds-font-size-caption);margin:0 0 10px}
 .tc-picks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:12px;margin:0 0 20px}
+.tc-todo{border:1px solid #d0d7de;border-radius:12px;padding:14px 16px;margin:0 0 20px;background:#ffffff}
+.tc-todo .tc-h2{margin:0 0 2px}
+.tc-todo h3{font-size:var(--cds-font-size-body);font-weight:600;margin:14px 0 4px;color:#1f2328}
+.tc-todo ul{list-style:none;margin:0;padding:0}
+.tc-todo li{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px solid #eef0f2}
+.tc-todo input{flex:none;width:20px;height:20px;margin:1px 0 0;accent-color:#15803d}
+.tc-todo label{display:block;font-size:var(--cds-font-size-body);color:#1f2328;cursor:pointer}
+.tc-todo p{margin:2px 0 0;color:#57606a;font-size:var(--cds-font-size-caption);line-height:1.45}
+.tc-todo-done label{text-decoration:line-through;color:#57606a}
+.tc-todo-done p{display:none}
 .tc-pick{background:#f8faf9;border:1px solid #e5e7eb;border-left:4px solid #15803d;border-radius:12px;padding:12px 14px}
 .tc-pick-h{font-weight:600;margin:0 0 4px;color:#1f2328;font-size:var(--cds-font-size-body)}
 .tc-pick-p{margin:0;color:#57606a;font-size:var(--cds-font-size-caption);line-height:1.45}
@@ -228,7 +238,7 @@ window.d3 = {
   }
 };
 window.dash = (function () {
-  var files = { trips: 'data/trips.json', itinerary: 'data/itinerary.json', activities: 'data/activities.json', hotels: 'data/hotels.json', prices: 'data/prices.json' };
+  var files = { trips: 'data/trips.json', itinerary: 'data/itinerary.json', activities: 'data/activities.json', hotels: 'data/hotels.json', prices: 'data/prices.json', todos: 'data/todos.json' };
   var store = {}, callbacks = [], params = { moved: [] };
   try {
     var saved = JSON.parse(localStorage.getItem('trip-moved') || '[]');
@@ -274,13 +284,16 @@ window.dash = (function () {
 
 <div class="tc-page">
   <h1 class="tc-title" id="tc-top">New Year trip comparison: 24 Dec to 2 Jan</h1>
-  <p class="tc-sub">City and activity trips of two or three stops, built around each country’s must-see sights, street food, theme parks and active days, with at most one or two beach days and no swimming from 24 to 28 December. Open the arrow on any row (on a phone, tap a destination card) for the recommended hotels and a day-by-day plan; tap any green or pink activity button to open its videos and photos. Each destination shows an estimated cost for two, with flights and visas, and a total for each city; inside a plan, every day lists its transport, activities, hotel and food costs. Use Demote to move a destination to the bottom section, and Restore to bring it back.</p>
+  <p class="tc-sub">City and activity trips of one to three stops, built around each country’s must-see sights, street food, theme parks and active days, with at most one or two beach days and no swimming from 24 to 28 December. Open the arrow on any row (on a phone, tap a destination card) for the recommended hotels and a day-by-day plan; tap any green or pink activity button to open its videos and photos. Each destination shows an estimated cost for two, with flights and visas, and a total for each city; inside a plan, every day lists its transport, activities, hotel and food costs. Use Demote to move a destination to the bottom section, and Restore to bring it back.</p>
+
+  <section class="tc-todo" id="tc-todo" hidden></section>
 
   <div class="tc-picks" id="tc-picks">
-    <div class="tc-pick"><p class="tc-pick-h">Theme parks: Japan</p><p class="tc-pick-p">DisneySea, two teamLabs and street go-karts in Tokyo, then the Universal Studios countdown party in Osaka. The dearest, and about 12 °C by day; compare it with the same trip in November.</p></div>
+    <div class="tc-pick"><p class="tc-pick-h">Booked: Tokyo, 24 Dec to 4 Jan</p><p class="tc-pick-p">Ten days from one hotel in Asakusa: both Disney parks, two teamLabs, Comiket, the Senso-ji bell on New Year’s Eve and the Emperor’s greeting. It is the row called Japan (booked).</p></div>
+    <div class="tc-pick"><p class="tc-pick-h">Theme parks: Japan</p><p class="tc-pick-p">DisneySea, two teamLabs and street go-karts in Tokyo, then the Universal Studios countdown party in Osaka. The dearest, and about 12 °C by day; compare it with the same trip in November and with the booked Tokyo trip.</p></div>
     <div class="tc-pick"><p class="tc-pick-h">Avatar mountains: China</p><p class="tc-pick-p">Universal Studios and the Great Wall in Beijing, the Zhangjiajie peaks and glass skywalk, then New Year’s Eve at Shanghai Disneyland. Cold, and needs an embassy visa.</p></div>
     <div class="tc-pick"><p class="tc-pick-h">Most energy, warmest: Thailand</p><p class="tc-pick-p">Elephants, a zipline and a cooking class in Chiang Mai, then Muay Thai, Dream World and the river fireworks in Bangkok.</p></div>
-    <div class="tc-pick"><p class="tc-pick-h">Best value: Malaysia</p><p class="tc-pick-p">Visa-free. George Town’s street food and street art, a Genting theme-park day, then the Petronas fireworks. Wettest of the shortlist.</p></div>
+    <div class="tc-pick"><p class="tc-pick-h">Best value: Malaysia</p><p class="tc-pick-p">The cheapest of the trips that are not booked, and visa-free. George Town’s street food and street art, a Genting theme-park day, then the Petronas fireworks. Wettest of the shortlist.</p></div>
   </div>
 
   <div class="tc-legend" id="tc-legend">
@@ -364,13 +377,13 @@ window.dash = (function () {
     <li>Each plan has at most one or two beach days, and no swimming, pool or onsen from 24 to 28 December (days 1 to 4).</li>
     <li>On a phone, the TikTok and YouTube buttons open the apps when they are installed, and the website otherwise. On a computer, video and photo buttons open TikTok, YouTube Shorts or Google Images search results in a new tab.</li>
     <li>Hotel photos come from each hotel’s Booking.com listing; tap a photo to open the listing.</li>
-    <li>Hotel picks are suggestions; check prices and New Year availability on the hotel’s website, as many sell out early or require a minimum stay over New Year’s Eve.</li>
+    <li>Hotel picks are suggestions, except the booked stay in Japan (booked); check prices and New Year availability on the hotel’s website, as many sell out early or require a minimum stay over New Year’s Eve.</li>
     <li>Monkey ratings (0 to 5) are for the places in each plan, not the whole country; open a plan and its Plan notes to see where monkeys are likely. Where they are common, keep food, drinks and plastic bags out of sight and do not feed them.</li>
     <li>Humidity is the average relative humidity in late December. Feels like is the typical afternoon temperature once humidity is taken into account (the heat index): a few degrees above the day temperature in hot, humid places, and about the same in cool ones such as Japan and China.</li>
-    <li>Costs are Claude’s estimates in US dollars for two people, researched in October 2026 for these dates: economy flights from Cairo, visa fees for Egyptian passports, the recommended hotels with their New Year’s Eve rates, food, activities and local transport. Open a cost type on any day to see each item and, where there is one, the page the price came from. New Year prices rise as rooms and seats sell out, so check before booking.</li>
+    <li>Costs are Claude’s estimates in US dollars for two people, researched in October 2026 for these dates: economy flights from Cairo, visa fees for Egyptian passports, the recommended hotels with their New Year’s Eve rates, food, activities and local transport. Japan (booked) is different: its flights and hotel are the amounts paid, and its other costs use December 2026 prices and exchange rates. Open a cost type on any day to see each item and, where there is one, the page the price came from. New Year prices rise as rooms and seats sell out, so check before booking.</li>
     <li>Ratings and plans are Claude’s estimates for late December, based on typical climate averages and well-known activities; prices and opening hours can change over the holidays.</li>
     <li>Visa information comes from third-party visa sites; please confirm with each country’s official embassy or immigration website before booking.</li>
-    <li>Demote and Restore choices are remembered in this browser.</li>
+    <li>Demote and Restore choices, and ticks on the to-do list, are remembered in this browser only.</li>
   </ul>
 </div>
 <script>
@@ -995,7 +1008,7 @@ window.dash = (function () {
     body.className = 'tc-hotel-body';
     var top = document.createElement('div');
     top.className = 'tc-hotel-top';
-    var lab = document.createElement('span'); lab.className = 'tc-hotel-lab'; lab.textContent = 'Recommended stay';
+    var lab = document.createElement('span'); lab.className = 'tc-hotel-lab'; lab.textContent = h.booked ? 'Booked stay' : 'Recommended stay';
     var st = document.createElement('span'); st.className = 'tc-hotel-style'; st.textContent = h.style;
     top.appendChild(lab); top.appendChild(st);
     var n = document.createElement('div'); n.className = 'tc-hotel-name'; n.textContent = h.hotel;
@@ -1253,7 +1266,7 @@ window.dash = (function () {
     }) : [];
     var hotels = hotRes.status === 'ok' ? (hotRes.data || []).map(function (h) {
       return { country: String(h.country), city: String(h.city), order: Number(h.order), hotel: String(h.hotel), style: String(h.style), why: String(h.why), query: String(h.query),
-        image: h.image == null ? '' : String(h.image), booking_url: h.booking_url == null ? '' : String(h.booking_url) };
+        image: h.image == null ? '' : String(h.image), booking_url: h.booking_url == null ? '' : String(h.booking_url), booked: h.booked === true };
     }) : [];
     var priceRes = dash.data('prices');
     var prices = priceRes.status === 'ok' ? (priceRes.data || []).map(function (p) {
@@ -1406,7 +1419,63 @@ window.dash = (function () {
     }
   });
 
+  // The to-do list above the comparison; ticks are kept in this browser under each task's id.
+  var TODO_KEY = 'trip-todo-done';
+  function todoDone() {
+    try { return JSON.parse(localStorage.getItem(TODO_KEY) || '{}') || {}; } catch (e) { return {}; }
+  }
+  function drawTodos() {
+    var box = document.getElementById('tc-todo');
+    var res = dash.data('todos');
+    var rows = res.status === 'ok' ? res.data : [];
+    box.hidden = !rows.length && res.status !== 'error';
+    box.textContent = '';
+    if (res.status === 'error') { box.textContent = 'The to-do list failed to load.'; return; }
+    if (!rows.length) return;
+    var done = todoDone();
+    var h = document.createElement('h2');
+    h.className = 'tc-h2';
+    h.textContent = 'To do: ' + rows[0].country;
+    var left = document.createElement('p');
+    function count() {
+      var n = rows.filter(function (r) { return !done[r.id]; }).length;
+      left.textContent = (n ? n + ' of ' + rows.length + ' left' : 'All done') + '. Flights, hotel and visas are already done.';
+    }
+    box.appendChild(h); box.appendChild(left);
+    var group = null, ul = null;
+    rows.forEach(function (r) {
+      if (r.group !== group) {
+        group = r.group;
+        var g = document.createElement('h3'); g.textContent = group; box.appendChild(g);
+        ul = document.createElement('ul'); box.appendChild(ul);
+      }
+      var li = document.createElement('li');
+      var cb = document.createElement('input');
+      cb.type = 'checkbox'; cb.id = 'todo-' + r.id; cb.checked = !!done[r.id];
+      li.className = cb.checked ? 'tc-todo-done' : '';
+      cb.addEventListener('change', function () {
+        if (cb.checked) done[r.id] = true; else delete done[r.id];
+        li.className = cb.checked ? 'tc-todo-done' : '';
+        try { localStorage.setItem(TODO_KEY, JSON.stringify(done)); } catch (e) {}
+        count();
+      });
+      var body = document.createElement('div');
+      var lab = document.createElement('label'); lab.htmlFor = cb.id; lab.textContent = r.task;
+      var p = document.createElement('p'); p.textContent = r.detail;
+      if (r.link) {
+        var a = document.createElement('a');
+        a.className = 'tc-src'; a.href = r.link; a.target = '_blank'; a.rel = 'noopener noreferrer'; a.textContent = 'Open site';
+        a.setAttribute('aria-label', 'Open site: ' + r.task);
+        p.appendChild(document.createTextNode(' ')); p.appendChild(a);
+      }
+      body.appendChild(lab); body.appendChild(p);
+      li.appendChild(cb); li.appendChild(body); ul.appendChild(li);
+    });
+    count();
+  }
+
   dash.onData(render);
+  dash.onData(drawTodos);
 })();
 </script>
 
