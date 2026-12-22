@@ -70,7 +70,11 @@ body{margin:0;background:#ffffff;color:#1f2328;font-family:var(--font-anthropic-
 .tc-badge{width:18px;height:18px;flex:none}
 .tc-lbl{color:#57606a;font-size:var(--cds-font-size-caption)}
 .tc-num{font-weight:600;min-width:1ch}
-.tc-exp{all:unset;cursor:pointer;width:26px;height:26px;border-radius:6px;display:inline-flex;align-items:center;justify-content:center;border:1px solid #d0d7de;background:#ffffff;flex:none}
+.tc-exp{all:unset;cursor:pointer;padding:5px 9px 5px 6px;border-radius:6px;display:inline-flex;align-items:center;gap:4px;border:1px solid #d0d7de;background:#ffffff;flex:none;font-size:var(--cds-font-size-caption);font-weight:600;color:#15803d;white-space:nowrap}
+.tc-cell-dest{flex-direction:column;align-items:flex-start}
+.tc-open{all:unset;cursor:pointer;display:inline-block;margin:0 0 20px;padding:11px 16px;border-radius:10px;background:#15803d;color:#ffffff;font-weight:600;font-size:var(--cds-font-size-body)}
+.tc-open:hover{background:#116530}
+.tc-open:focus-visible{outline:2px solid #2563eb;outline-offset:2px}
 .tc-exp svg{width:14px;height:14px;transition:transform .2s}
 .tc-exp[aria-expanded="true"]{background:#eef6f0;border-color:#15803d}
 .tc-exp[aria-expanded="true"] svg{transform:rotate(90deg)}
@@ -284,7 +288,9 @@ window.dash = (function () {
 
 <div class="tc-page">
   <h1 class="tc-title" id="tc-top">New Year trip comparison: 24 Dec to 2 Jan</h1>
-  <p class="tc-sub">City and activity trips of one to three stops, built around each country’s must-see sights, street food, theme parks and active days, with at most one or two beach days and no swimming from 24 to 28 December. Open the arrow on any row (on a phone, tap a destination card) for the recommended hotels and a day-by-day plan; tap any green or pink activity button to open its videos and photos. Each destination shows an estimated cost for two, with flights and visas, and a total for each city; inside a plan, every day lists its transport, activities, hotel and food costs. Use Demote to move a destination to the bottom section, and Restore to bring it back.</p>
+  <p class="tc-sub">City and activity trips of one to three stops, built around each country’s must-see sights, street food, theme parks and active days, with at most one or two beach days and no swimming from 24 to 28 December. Press Day-by-day plan on any destination for its hotels and what to do each day; tap any green or pink activity button to open its videos and photos. Each destination shows an estimated cost for two, with flights and visas, and a total for each city; inside a plan, every day lists its transport, activities, hotel and food costs. Use Demote to move a destination to the bottom section, and Restore to bring it back.</p>
+
+  <button type="button" class="tc-open" data-act="open" data-country="Japan (booked)">Open the Tokyo day-by-day plan (25 Dec to 3 Jan)</button>
 
   <section class="tc-todo" id="tc-todo" hidden></section>
 
@@ -834,19 +840,19 @@ window.dash = (function () {
     b.setAttribute('data-act', 'expand');
     b.setAttribute('data-country', d.country);
     b.setAttribute('aria-expanded', openRows[d.country] ? 'true' : 'false');
-    b.setAttribute('aria-label', 'Show day-by-day plan');
-    b.innerHTML = CHEVRON;
+    b.setAttribute('aria-label', 'Day-by-day plan: ' + d.country);
+    b.innerHTML = CHEVRON + '<span>Day-by-day plan</span>';
     return b;
   }
   function firstCell(tr, d, hasPlan) {
     var td = document.createElement('td');
     var wrap = document.createElement('span');
-    wrap.className = 'tc-cell';
-    if (hasPlan) wrap.appendChild(expandBtn(d));
+    wrap.className = 'tc-cell tc-cell-dest';
     var t = document.createElement('span');
     t.className = 'tc-dest';
     t.textContent = (d.flag ? d.flag + ' ' : '') + d.country;
     wrap.appendChild(t);
+    if (hasPlan) wrap.appendChild(expandBtn(d));
     td.appendChild(wrap);
     tr.appendChild(td);
   }
@@ -1385,6 +1391,11 @@ window.dash = (function () {
       openNotes[country] = !openNotes[country];
       el.setAttribute('aria-expanded', openNotes[country] ? 'true' : 'false');
       el.nextElementSibling.hidden = !openNotes[country];
+    } else if (el.getAttribute('data-act') === 'open') {
+      openRows[country] = true;
+      render();
+      var target = Array.prototype.filter.call(document.querySelectorAll('[data-key]'), function (x) { return x.getAttribute('data-key') === country; })[0];
+      if (target) target.scrollIntoView({ block: 'start' });
     } else if (el.getAttribute('data-act') === 'expand') {
       ev.preventDefault();
       openRows[country] = !openRows[country];
