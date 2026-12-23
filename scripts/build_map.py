@@ -36,6 +36,7 @@ ICONS = {
     "sweets": 1607,      # Ice Cream
     "shopping": 1684,    # Shopping
     "clothes": 1549,     # Clothing
+    "convenience": 1685, # shopping-cart (the name in the icon's file; used for convenience stores)
     "temple": 1706,      # Temple
     "shrine": 1677,      # Shinto
     "mosque": 1673,      # Islamic

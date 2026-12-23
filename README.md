@@ -40,7 +40,7 @@ The weather skill (below) works out `day_c`, `night_c`, `feels_c`, `humidity_pct
 
 ## Map
 
-Japan (booked) has a Google map with a pin for the hotel, the airport and every planned place. The colour of a pin shows its day, and the icon inside shows the kind of place (hotel, food, temple, shopping and so on). Places that are not in the day plan can have a pin too, such as the UNIQLO and GU shops closest to the hotel.
+Japan (booked) has a Google map with a pin for the hotel, the airport and every planned place. The colour of a pin shows its day, and the icon inside shows the kind of place (hotel, food, temple, shopping and so on). Places that are not in the day plan can have a pin too, such as the UNIQLO and GU shops and the convenience stores closest to the hotel.
 
 Each row in `data/places.json` is one pin:
 
@@ -64,7 +64,7 @@ python3 scripts/build_map.py
 To put the map on Google (once, and again after a rebuild):
 
 1. Open <https://www.google.com/maps/d/> signed in to your Google account and choose **Create a new map**.
-2. Under the first layer choose **Import**, and upload `maps/japan-booked.kml`. For a rebuild, delete the old layers first.
+2. Under the first layer choose **Import**, and upload `maps/japan-booked.kml`. For a rebuild, delete the old layers first. To replace one layer only, use **Add layer** and import a file that holds just that layer's `<Folder>`, then delete the old layer; the layer menu's **Reimport and merge** does not accept a KML file.
 3. Choose **Share**, turn on **Anyone with this link can view**, and copy the link.
 4. Put the part of the link after `mid=` into `map_id` in `data/maps.json`. The Trip map button then appears at the top of the plan.
 

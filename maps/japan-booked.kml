@@ -266,6 +266,18 @@
    <Pair><key>normal</key><styleUrl>#icon-1684-F57C00-normal</styleUrl></Pair>
    <Pair><key>highlight</key><styleUrl>#icon-1684-F57C00-highlight</styleUrl></Pair>
   </StyleMap>
+  <Style id="icon-1685-0288D1-normal">
+   <IconStyle><color>ffd18802</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>0</scale></LabelStyle>
+  </Style>
+  <Style id="icon-1685-0288D1-highlight">
+   <IconStyle><color>ffd18802</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+   <LabelStyle><scale>1</scale></LabelStyle>
+  </Style>
+  <StyleMap id="icon-1685-0288D1">
+   <Pair><key>normal</key><styleUrl>#icon-1685-0288D1-normal</styleUrl></Pair>
+   <Pair><key>highlight</key><styleUrl>#icon-1685-0288D1-highlight</styleUrl></Pair>
+  </StyleMap>
   <Style id="icon-1706-0288D1-normal">
    <IconStyle><color>ffd18802</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
    <LabelStyle><scale>0</scale></LabelStyle>
@@ -502,6 +514,41 @@ Google Maps: https://www.google.com/maps/search/?api=1&amp;query=UNIQLO%20Asakus
 Google Maps: https://www.google.com/maps/search/?api=1&amp;query=GU%20Asakusa%20ROX%203G%2C%201-26-5%20Asakusa%2C%20Taito%2C%20Tokyo</description>
     <styleUrl>#icon-1549-0288D1</styleUrl>
     <Point><coordinates>139.79326,35.71266,0</coordinates></Point>
+   </Placemark>
+   <Placemark>
+    <name>FamilyMart Komagata 1-chome</name>
+    <description>Convenience store about 130 m south of the hotel (2 minutes on foot). Open 24 hours.
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=FamilyMart%2C%201-12-14%20Komagata%2C%20Taito%2C%20Tokyo</description>
+    <styleUrl>#icon-1685-0288D1</styleUrl>
+    <Point><coordinates>139.79561,35.70851,0</coordinates></Point>
+   </Placemark>
+   <Placemark>
+    <name>Lawson Kotobuki</name>
+    <description>The closest Lawson, about 135 m south-west of the hotel (2 minutes on foot). Open 24 hours.
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=Lawson%2C%204-13-13%20Kotobuki%2C%20Taito%2C%20Tokyo</description>
+    <styleUrl>#icon-1685-0288D1</styleUrl>
+    <Point><coordinates>139.79412,35.7087,0</coordinates></Point>
+   </Placemark>
+   <Placemark>
+    <name>FamilyMart Kaminarimon 2-chome</name>
+    <description>Convenience store about 145 m east of the hotel (2 minutes on foot), towards Kaminarimon gate. Open 24 hours.
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=FamilyMart%2C%202-18-17%20Kaminarimon%2C%20Taito%2C%20Tokyo</description>
+    <styleUrl>#icon-1685-0288D1</styleUrl>
+    <Point><coordinates>139.79663,35.71007,0</coordinates></Point>
+   </Placemark>
+   <Placemark>
+    <name>7-Eleven Taito Kaminarimon 1-chome</name>
+    <description>The closest 7-Eleven, about 145 m west of the hotel (2 minutes on foot). Open 24 hours. 7-Eleven cash machines accept foreign cards.
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=7-Eleven%2C%201-4-2%20Kaminarimon%2C%20Taito%2C%20Tokyo</description>
+    <styleUrl>#icon-1685-0288D1</styleUrl>
+    <Point><coordinates>139.79353,35.7094,0</coordinates></Point>
+   </Placemark>
+   <Placemark>
+    <name>7-Eleven Asakusa Kaminarimon-mae</name>
+    <description>7-Eleven about 160 m north-east of the hotel (2 minutes on foot), on the way to Kaminarimon gate. Open 24 hours. Google Maps lists a currency exchange machine inside.
+Google Maps: https://www.google.com/maps/search/?api=1&amp;query=7-Eleven%20Asakusa%20Kaminarimon%2C%202-18-7%20Kaminarimon%2C%20Taito%2C%20Tokyo</description>
+    <styleUrl>#icon-1685-0288D1</styleUrl>
+    <Point><coordinates>139.79652,35.71053,0</coordinates></Point>
    </Placemark>
   </Folder>
   <Folder>
