@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head><meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>برنامج طوكيو، 24 ديسمبر لـ 4 يناير</title>
+<style>
+/* الأحمر للمشاكل والقرارات بس. ديزني بقى تركواز، وتيم لاب دهبي، والمتصلّح أخضر. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#10131a);--ink:light-dark(#15171c,#eceef2);--mut:light-dark(#5b606b,#a7adb8);--red:light-dark(#d8361f,#ff6a52);--redbg:light-dark(#fdecea,#341814);--ai:light-dark(#1f3a68,#8fb0e6);--aibg:light-dark(#1f3a68,#162746);--line:light-dark(#e4e6ea,#2a2f3a);--soft:light-dark(#f3f5f8,#181c25);--gold:light-dark(#b07a12,#e3b44c);--park:light-dark(#0f7f7c,#5fd0cc);--fix:light-dark(#1d7a46,#6fd39b);--heavy:light-dark(#5a3fa6,#b9a4f5);--or:light-dark(#c95d07,#ff9a3c);--orbg:light-dark(#fff1e3,#33210f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.7 "IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Noto Kufi Arabic","IBM Plex Sans Arabic",sans-serif;line-height:1.2;margin:0;text-wrap:balance}
+.scroll{overflow-x:auto}html{scroll-padding-top:72px}
+a{color:var(--ai)}
+.w{max-width:1240px;margin:0 auto;padding:0 18px}
+header{background:var(--aibg);color:#fff;padding:34px 0 26px}
+header h1{font-size:clamp(32px,6vw,50px);font-weight:800}
+header p{max-width:70ch;margin:12px 0 0;color:#dfe6f3;font-size:17px}
+.lead b{color:#ffe1a0}
+.strip{display:grid;grid-template-columns:repeat(12,minmax(84px,1fr));gap:8px;margin-top:24px}
+.d{position:relative;border-radius:12px;padding:10px 10px 12px;background:#ffffff14;border:1px solid #ffffff22;text-decoration:none;color:#fff;display:block}
+.d small{display:block;color:#c9d3e6;font-size:13px}
+.d strong{display:block;font-size:22px;font-family:"Noto Kufi Arabic",sans-serif}
+.d span{display:block;font-size:13.5px;line-height:1.35;margin-top:4px}
+.d.park{background:#0f7f7c;border-color:#0f7f7c}
+.d.lab{background:#e3b44c;color:#1a1408;border-color:#e3b44c}.d.lab small{color:#3d300f}
+.d.ny{background:#fff;color:#1f3a68}.d.ny small{color:#4a5a78}
+.d.fly{background:transparent;border-style:dashed}
+.d .dot{position:absolute;top:8px;inset-inline-end:8px;min-width:20px;height:20px;padding:0 5px;border-radius:99px;background:#e8402a;color:#fff;font-size:12px;font-weight:600;line-height:20px;text-align:center;margin:0;box-shadow:0 0 0 2px #ffffffcc}
+.key{display:flex;flex-wrap:wrap;gap:14px;margin-top:14px;font-size:13.5px;color:#c9d3e6}
+.key i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-inline-end:6px;vertical-align:-1px}
+nav{position:static;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+@media(min-width:900px){nav{position:sticky;top:0}}
+nav .scroll{display:flex;gap:4px;padding:8px 0}
+nav a{flex:none;padding:8px 12px;border-radius:8px;text-decoration:none;color:var(--ink);font-size:15px}
+nav a.rv{color:var(--red);font-weight:600}
+nav a:hover,nav a:focus-visible{background:var(--soft)}
+section{padding:36px 0;border-bottom:1px solid var(--line)}
+section>.w>h2{font-size:clamp(24px,3.6vw,34px);margin-bottom:6px}
+.sub{color:var(--mut);margin:0 0 20px;max-width:75ch}
+.days{display:grid;gap:14px}
+.day{display:grid;grid-template-columns:120px minmax(0,1fr);gap:18px;padding:18px;border:1px solid var(--line);border-radius:14px;background:var(--bg)}
+.day .dt{font-family:"Noto Kufi Arabic",sans-serif}
+.day .dt strong{display:block;font-size:34px;color:var(--ai);line-height:1}
+.day .dt small{color:var(--mut);font-size:14px}
+.day.park .dt strong{color:var(--park)}.day.lab .dt strong{color:var(--gold)}
+.day h3{font-size:21px;margin-bottom:6px}
+.day ul{margin:6px 0 0;padding-inline-start:20px}
+.day li{margin:3px 0}
+.wx{display:inline-block;font-size:14px;padding:3px 10px;border-radius:99px;background:var(--soft);color:var(--ai);margin:2px 0 4px}.wx.bad{color:var(--gold);font-weight:600}
+.tag{display:inline-block;font-size:13px;padding:1px 8px;border-radius:99px;margin-inline-start:6px;vertical-align:2px;border:1px solid currentColor}
+.ok{color:var(--fix)}.est{color:var(--mut)}.tag.fix{color:var(--fix)}.tag.red{color:var(--red);font-weight:600}
+.sch ol{list-style:none;padding:0;margin:8px 0 4px}.sch li{display:grid;grid-template-columns:120px minmax(0,1fr);column-gap:18px;align-items:start;padding:6px 0;border-bottom:1px dashed var(--line);margin:0;margin-inline-start:-138px}.tc{display:flex;flex-direction:column;align-items:flex-start;line-height:1.35}.tc .tm{min-width:0}.tt{color:var(--ai);font-size:14px;font-variant-numeric:tabular-nums}.tc .si{width:22px;height:22px;margin-top:4px}.si{width:1em;height:1em;vertical-align:-.14em;fill:currentColor;flex:none}.ic{margin-inline-end:2px}.rtbox{margin-top:8px;border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--soft);font-size:14.5px}.rtg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:8px;margin-top:6px}.rtc{border:1px solid var(--line);border-radius:8px;padding:6px 9px;background:var(--bg)}
+.sch li.h{background:var(--orbg);border-inline-start:4px solid var(--or);border-radius:6px;padding:6px 10px;border-bottom-color:transparent;margin-block:3px;grid-template-columns:106px minmax(0,1fr)}.mn{color:var(--or)}.mtag{display:inline-block;font-size:12.5px;padding:0 8px;border-radius:99px;background:var(--or);color:#fff;font-weight:600;margin-inline-start:4px}.lvl{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:4px 0 6px}.lvl .ef{font-size:14px;padding:2px 10px;margin:0}
+.sch li.r{background:var(--redbg);border-inline-start:4px solid var(--red);border-radius:6px;padding:6px 10px;border-bottom-color:transparent;margin-block:3px;grid-template-columns:106px minmax(0,1fr)}
+.rn{display:block;color:var(--red);font-weight:600;font-size:14.5px;margin-top:2px}
+.fn{display:block;color:var(--mut);font-size:13.5px}
+.alert{background:var(--redbg);border:1.5px solid var(--red);border-radius:10px;padding:8px 12px;margin:8px 0;font-size:15px}
+.alert b{color:var(--red)}
+.sumd{font-weight:600;font-size:15px;color:var(--mut);margin:4px 0 2px}.tm{display:inline-block;min-width:122px;color:var(--ai);font-variant-numeric:tabular-nums}.ef{display:inline-block;font-size:12.5px;padding:0 8px;border-radius:99px;margin-inline-start:4px;font-weight:600}.e1{background:light-dark(#e3f4ea,#16301f);color:var(--fix)}.e2{background:light-dark(#fdf1dc,#33280f);color:var(--gold)}.e3{background:light-dark(#ece7fa,#27203f);color:var(--heavy)}details summary{cursor:pointer;color:var(--mut);font-size:15px;margin-top:6px}
+.note{background:var(--soft);border-radius:10px;padding:10px 14px;margin-top:10px;font-size:15px}
+.warm{color:var(--gold);font-weight:600}
+@media(max-width:600px){.day{grid-template-columns:1fr;gap:6px}.day .dt strong{display:inline;font-size:26px;margin-inline-end:8px}.sch li{margin-inline-start:0;grid-template-columns:78px minmax(0,1fr);column-gap:10px}.sch li.h,.sch li.r{grid-template-columns:64px minmax(0,1fr)}}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.card{border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.card h3{font-size:19px;margin-bottom:6px}
+.card ul,.card ol{margin:0;padding-inline-start:20px}
+.card li{margin:4px 0}
+.card.r{border:1.5px solid var(--red);background:var(--redbg)}
+.card.r h3{color:var(--red)}
+.card.r li::marker{color:var(--red);font-weight:600}
+.bars{display:grid;gap:8px;margin-top:8px}
+.bar{display:grid;grid-template-columns:190px minmax(0,1fr) 150px;gap:12px;align-items:center;font-size:15px}
+.bar .t{height:16px;border-radius:5px;background:var(--soft);overflow:hidden}
+.bar .t i{display:block;height:100%;background:var(--ai);border-radius:5px}
+.bar.park .t i{background:var(--park)}.bar.lab .t i{background:var(--gold)}
+.bar .v{text-align:end;font-variant-numeric:tabular-nums}
+@media(max-width:600px){.bar{grid-template-columns:1fr auto}.bar .t{grid-column:1/-1;order:3}}
+.big{display:flex;flex-wrap:wrap;gap:28px;margin:18px 0 6px}
+.big div strong{display:block;font-size:clamp(28px,5vw,42px);font-family:"Noto Kufi Arabic",sans-serif;color:var(--ai);line-height:1.1}
+.big div span{color:var(--mut);font-size:14px}
+.small{font-size:14px;color:var(--mut)}
+footer{padding:28px 0 40px;font-size:14px;color:var(--mut)}
+footer ul{padding-inline-start:20px}
+.nopr .pr{display:none!important}.chips{display:flex;flex-wrap:wrap;gap:5px;margin-top:5px}.tc .chips{margin-top:4px;gap:3px}.chip{display:inline-flex;align-items:baseline;gap:4px;padding:1px 9px;border-radius:99px;font-size:13.5px;font-weight:700;line-height:1.5;border:1.5px solid var(--line);background:var(--soft);color:var(--ink);font-variant-numeric:tabular-nums}.chip small{font-weight:400;font-size:11.5px;color:var(--mut)}.c-f{color:var(--fix);border-color:currentColor;background:transparent}.c-e{border-style:dashed}.c-p,.c-b{color:var(--mut);font-weight:600}.c-u{color:var(--red);border-color:currentColor;background:transparent}.chips .chip{background:#c2410c;color:#fff;border-color:#c2410c;font-weight:700}.chips .chip.c-e{border-style:dashed;border-color:#ffffffaa}.ck{display:inline-block;margin:4px 0 0;padding:3px 16px;border-radius:99px;background:#d8361f;color:#fff!important;font-weight:700;font-size:14px;line-height:1.5;text-decoration:none;border:3px dotted #14532d}#prbtn{position:fixed;bottom:14px;inset-inline-start:14px;z-index:30;padding:10px 16px;border-radius:99px;border:1px solid #ffffff55;background:var(--aibg);color:#fff;font:inherit;font-size:15px;font-weight:600;cursor:pointer;box-shadow:0 2px 12px #0005}
+</style>
+</head>
+<body><div role="navigation" aria-label="الصفحات" style="display:flex;flex-wrap:wrap;gap:2px 18px;padding:6px 16px;background:#14161b;font:600 15px/1.5 system-ui,sans-serif"><a href="index.html" style="display:inline-flex;align-items:center;min-height:40px;text-decoration:none;color:#ffd98a" aria-current=page>البرنامج</a><a href="food.html" style="display:inline-flex;align-items:center;min-height:40px;text-decoration:none;color:#fff">الأكل</a><a href="shopping.html" style="display:inline-flex;align-items:center;min-height:40px;text-decoration:none;color:#fff">التسوّق</a><a href="disney.html" style="display:inline-flex;align-items:center;min-height:40px;text-decoration:none;color:#fff">أكل ديزني سي</a></div>
+<header>
+<div class="w">
+<h1>طوكيو على مهلنا، 24 ديسمبر لـ 4 يناير</h1>
+<p class="lead">الطيران والفندق اتحجزوا: <b>السفر يوم 24 ديسمبر، والرجوع 3 يناير، وفندق APA في أساكوسا جنب بوابة كاميناريمون</b>. البرنامج اتراجع يوم 23 ديسمبر بسبع مراجعين: مواعيد الصحيان اتأخرت، والمواصلات والمواعيد اتصلّحت، و<b>اللي بالأحمر لسه مستني قرارك أو لسه ما اتعملش</b>.</p>
+<div class="scroll"><div class="strip" id="strip"></div></div>
+<div class="key"><span><i style="background:#ffffff33"></i>حي وتمشية</span><span><i style="background:#0f7f7c"></i>ديزني سي</span><span><i style="background:#e3b44c"></i>تيم لاب</span><span><i style="background:#fff"></i>رأس السنة</span><span><i style="background:#e8402a;border-radius:99px"></i>عدد الحاجات الحمرا في اليوم</span><span><span data-ic="bag"></span> تسوّق</span><span><span data-ic="f"></span> حريمي</span><span><span data-ic="m"></span> رجالي</span><span><span data-ic="tr"></span> مواصلات</span><span><span data-ic="ok"></span> محجوز</span><span><span data-ic="no"></span> مش محجوز</span><span><span data-ic="e1"></span> مجهود خفيف</span><span><span data-ic="e2"></span> مجهود متوسط</span><span><span data-ic="e3"></span> مجهود تقيل</span></div>
+</div>
+</header>
+<nav><div class="w scroll">
+<a class="rv" href="#review">نتيجة المراجعة</a><a href="#tobook">اللي لازم يتعمل</a><a href="#days">الأيام</a><a href="#booked">الطيارة والفندق</a><a href="#newyear">رأس السنة</a><a href="#drinks">الأكل</a><a href="#cold">البرد واللبس</a><a href="#money">الميزانية</a><a href="#checked">اتشيك ولا تقدير</a>
+</div></nav>
+<button id="prbtn" type="button" aria-pressed="true">إخفاء الأسعار</button>
+
+<section id="review"><div class="w">
+<h2>نتيجة المراجعة: الأحمر مستنيك، والباقي اتصلّح</h2>
+<p class="sub">سبع مراجعين مستقلين راجعوا البرنامج يوم 23 ديسمبر، كل واحد من زاوية: الإيقاع والنوم، المواصلات، المواعيد وقفل رأس السنة، الزحمة والحجوزات والتكاليف، الأكل الحلال والحجاب، والمطار والشنط. أهم الملاحظات اتأكدت من المواقع الرسمية. ما اتحجزش ولا اتدفع ولا اتلغى أي حاجة.</p>
+<div class="cols">
+<div class="card r"><h3>قرارات مستنياك</h3><ol>
+<li><a href="#jan2"><b>عشا الوداع:</b></a> PANGA في أساكوسا، ولسه ما اتحجزش.</li>
+<li><b>تأمين السفر:</b> مش موجود في البرنامج خالص.</li>
+</ol></div>
+</div>
+</div></section>
+
+<section id="tobook"><div class="w">
+<h2>اللي لازم يتعمل، بالترتيب</h2>
+<p class="sub">الأسعار والمواعيد من المواقع الرسمية يوم 21 لـ 23 ديسمبر. الأحمر يعني لسه ما اتعملش.</p>
+<div class="cols">
+<template id="pre24"><div style="margin:10px 0"><b>قبل ما تركبوا الطيارة يوم الخميس</b><ol style="margin:4px 0;padding-inline-start:20px">
+<li><b>البنك والكاش:</b> اسألوا البنك النهارده عن حد الشراء والسحب برّه وفعّلوا السفر. وخدوا دولار أو يورو كاش يغطي حوالي 150 لـ 170 ألف ين للاتنين، لو الكروت ما اشتغلتش. ده مصروف الأيام ناقص التذاكر اللي بتتدفع أونلاين، ومعاه الشنط. <span class="tag est">تقدير</span> الخطة كاملة في <a href="#money">الميزانية</a>.</li>
+<li><b>ديزني سي 28:</b> نزّلوا أبلكيشن Tokyo Disney Resort واربطوا التذكرتين على تليفون واحد.</li>
+<li><b>سكاي تري 1 يناير:</b> معاد 3:30 أو 4:00 أونلاين. تذكرة نفس اليوم أغلى 500 ين.</li>
+
+<li><b>Visit Japan Web</b> لكل واحد، وسكرين شوت للـ QR. و<b>eSIM</b> على التليفونين.</li>
+<li><b>ممنوع في الشنط:</b> أي لحوم (بسطرمة، لانشون، سجق)، وفاكهة وخضار، وأدوية برد أو كحة فيها سودوإيفيدرين أو كودايين.</li>
+<li><b>باور بانك:</b> في شنطة الإيد بس، واتنين بالكتير لكل واحد، وممنوع استعماله في الطيارة حسب قاعدة اليابان من أبريل 2026.</li>
+<li><b>خدوا معاكم:</b> محوّل فيشة Type A، وميزان شنط، وشنطتين قماش بيتطبقوا لو عندكم.</li>
+</ol></div></template>
+<template id="todo-dec30"><div style="margin:10px 0"><b>اللي لازم يتعمل اليوم ده</b><ul style="margin:4px 0;padding-inline-start:20px"><li><b>30 ديسمبر، كاش:</b> اسحبوا اللي يكفي لحد 3 يناير. البنوك قافلة من 31، وماكينات البريد واقفة ليلة 31. ماكينات 7-Eleven شغالة.</li><li><b>30 ديسمبر، السوبا:</b> اسألوا محل السوبا اللي عاجبكم عن مواعيد يوم 31.</li></ul></div></template>
+<template id="rt28"><div class="rtbox"><b>طريقين لديزني سي</b><div class="rtg"><div class="rtc"><b>الطريق اللي في البرنامج، 7:05 لـ 8:10</b><br>خط توإي أساكوسا لـ Ningyocho، خط هيبيا لـ Hatchobori، JR كيّو لمايهاما، ومونوريل ديزني. حوالي ساعة و5 دقايق. <b>839 ين للفرد بالسويكا</b> (850 بتذكرة ورق)، منهم 300 للمونوريل.</div><div class="rtc"><b>الطريق التاني، عن طريق محطة طوكيو، 7:05 لـ 8:20 تقريبًا</b><br>خط جينزا لـ Kanda، وJR يامانوته لمحطة طوكيو، وJR كيّو لمايهاما، ومونوريل ديزني. حوالي ساعة وربع، يعني أبطأ بحوالي 10 دقايق، ورصيف كيّو جوّه محطة طوكيو بعيد، حوالي 10 دقايق مشي. <b>731 ين للفرد بالسويكا</b> (740 بتذكرة ورق)، يعني أرخص بـ 108 ين للفرد. <span class="tag est">تقدير</span></div></div></div></template>
+<template id="shop-dec26"><div style="margin:10px 0"><b>{bag} من ليستة المشتريات، وقت تسوّق جينزا</b><ul style="margin:4px 0;padding-inline-start:20px"><li><b>باور بانك MagSafe، أول حاجة في الليستة:</b> Anker MagGo 10000mAh Slim بـ 6,990 ين، من Bic Camera أو Yodobashi. أقرب فرع Bic Camera يوراكوتشو، حوالي 10 دقايق مشي من جينزا (تقدير).</li><li><b>Uniqlo:</b> HEATTECH وUltra Light Down ليكم الاتنين.</li><li><b>Onitsuka Tiger:</b> Mexico 66 حريمي بـ 16,500 ين، والرجالي بعد القياس، والمقاسات فوق 30 سم مش مؤكدة.</li><li><b>DIANA:</b> لوفر جلد حريمي، حوالي 16,500 ين.</li><li><b>Mitsukoshi:</b> Shiseido وSK-II وDecorté.</li><li><b>Itoya:</b> أقلام Frixion بـ 600 ين، وواشي تيب من 200 لـ 400.</li><li><b>Muji جينزا:</b> الفرع الكبير فيه حاجات بتتباع في اليابان بس.</li><li class="small">ده كتير على ساعتين، فابدأوا بالباور بانك ويونيكلو. أوكازيون Mitsukoshi يوم 2 يناير فرصة تانية.</li></ul></div></template>
+<template id="shop-dec29"><div style="margin:10px 0"><b>{bag} من ليستة المشتريات</b><ul style="margin:4px 0;padding-inline-start:20px"><li><b>@cosme، سكين كير:</b> Biore UV Aqua Rich (968 ين)، وAnessa Perfect UV (3,058)، وHada Labo Gokujyun (حوالي 1,100)، وMelano CC (1,240)، وغسول Curél (1,760)، وماسكات LuLuLun (1,760)، وCure Aqua Gel (2,750)، وSuisai (1,100)، وزيت Cow Brand (968)، ومكياج Canmake أو KATE. اللي مش موجود هنا موجود في الصيدليات يوم 31 ويوم 2.</li><li><b>باركو، Pokémon Center:</b> هدايا Pokémon وSanrio، وكبسولات جاتشا من 300 لـ 500 ين.</li></ul></div></template>
+<template id="shop-dec31"><div style="margin:10px 0"><b>{bag} من ليستة المشتريات</b><ul style="margin:4px 0;padding-inline-start:20px"><li><b>Yodobashi أكيهابارا:</b> ساعة G-Shock GA-2100 بـ 14,850 ين، والباور بانك لو ما اتشراش يوم 26.</li><li><b>OS Drug، كاش ومن غير تاكس فري:</b> شامبو &amp;honey Deep Moist (حوالي 1,540 ين)، وماسك شعر Fino (700 لـ 970)، وماسكات بخار للعين MegRhythm (1,000 لـ 1,200 للـ 12)، ولزقات رجل Kyusoku Jikan، والناقص من سكين كير.</li></ul></div></template>
+<template id="shop-jan2"><div style="margin:10px 0"><b>{bag} من ليستة المشتريات، وده آخر يوم شراء</b><ul style="margin:4px 0;padding-inline-start:20px"><li><b>محطة طوكيو وقت الغدا:</b> Tokyo Banana، 1,200 ين للـ 8.</li><li><b>Mitsukoshi جينزا:</b> اللي فاضل من يوم 26، والأوكازيون.</li><li><b>شارع ناكاميسي، كاش:</b> نينجيو ياكي من Kimuraya Honten (800 ين للـ 8، يستحمل 7 أيام)، وكاميناري أوكوشي من Tokiwado (1,944)، وكيك بطاطا من Mangando (1,296 للـ 6)، وشيشيمي من Yagenbori (540)، ومراوح وعيدان أكل وفوانيس صغيرة، وتينوجوي من 1,000 لـ 2,000.</li><li><b>Matsumoto Kiyoshi:</b> الناقص من الصيدلية وسكين كير.</li><li><b>Don Quijote:</b> KitKat ماتشا أو هوجيتشا (حوالي 900 ين العلبة)، وPocky وPretz. KitKat الساكي فيه كحول.</li></ul></div></template>
+<div class="card"><h3>من ليستة المشتريات، ومالهاش مكان في الأيام</h3><ul>
+<li><b>جزمة رجالي 49 أو 50 من Big-B أوينو:</b> فاتح من 11 لـ 7:30، وقافل الخميس ومن 31 لـ 2 يناير، ومفيش وقت فاضي في البرنامج وهو فاتح.</li>
+<li><b>كاباباشي جنب الفندق:</b> سكينة ياباني من 15,000 ين (في الشنطة اللي بتتوزن)، وأطباق وعيدان ملوّنة، وميداليات أكل بلاستيك. أغلب المحلات قافلة الحدد والإجازات.</li>
+<li><b>Asakusa ROX جنب الفندق:</b> GU من 990 ين، وMuji، وDaiso. أي ليلة.</li>
+<li><b>محلات مش في طريق البرنامج:</b> شنطة Porter Tanker (29,150)، وBao Bao، وSeven Twelve Thirty، وShoes Like Pottery، وOriental Traffic، ولبس Sakazen في شينجوكو.</li>
+<li><b>Loft أو Hands أو K's Denki:</b> مضرب لبن HARIO (1,298)، وكوباية حرارية Zojirushi أو Tiger (حوالي 2,800)، وشنطة ضهر Anello.</li>
+<li><b>مالهاش محل محدد:</b> فوط Imabari، وإزاز Edo Kiriko، وماتشا أوجي.</li>
+</ul></div>
+<div class="card r"><h3>في طوكيو، بمواعيد</h3><ul>
+<li><b>أي مشتريات تاكس فري:</b> بتدفعوا السعر كامل، والفلوس بترجع بعد ما الجمارك في المطار تشوف المشتريات. خلّوا الوصولات والحاجات مع بعض وما تفتحوهاش.</li>
+</ul></div>
+</div>
+</div></section>
+
+<section id="days"><div class="w">
+<h2>اليوم بيومه</h2>
+<p class="sub">كل يوم بالساعة من الصحيان لحد الفندق، ومع كل حاجة المجهود. السطر الأحمر يعني لسه محتاج قرار أو لسه ما اتعملش. القاعدة الجديدة: مفيش صحيان قبل 9 غير يوم ديزني، واليوم اللي بعد سهرة بيبدأ متأخر. الشمس بتغيب حوالي 4:35 العصر. فوق كل يوم مجهود اليوم والزحمة (الزحمة تقدير)، والسطر <span class="mn"><b>البرتقالي</b></span> هو الحدث الأساسي في اليوم.</p>
+<div class="pr chips" style="margin:0 0 12px;align-items:center"><span class="chip">كل الأسعار للاتنين</span><span class="chip c-e">~¥1,000</span><span class="small">يعني تقريبًا</span></div>
+<div class="days" id="daylist"></div>
+<div class="note"><b>كاماكورا: محطوطة يوم 27 ديسمبر، علشان 26 مطر.</b> أهم حاجة فيها غابة البامبو في معبد هوكوكوجي.<ul><li><b>هوكوكوجي:</b> من 9 الصبح لـ 4 العصر، الدخول 400 ين، وشاي ماتشا وسط البامبو 600 ين (آخر طلب 3:30). <span class="tag ok">اتشيك</span></li><li><b class="warm">قافل من 29 ديسمبر لـ 3 يناير</b>، وبيقفل كمان لو الجو وحش. الأيام اللي تنفع: 26 أو 27 بس، لأن 28 ديزني. <span class="tag ok">اتشيك</span></li></ul></div>
+<div class="note"><b>أوبشن: جنينة حيوانات أوينو.</b> قافلة من 29 ديسمبر لـ 1 يناير وكل يوم اثنين. اليوم الوحيد اللي ينفع دلوقتي 3 يناير الصبح، في الوقت الفاضي: من 9:30، والتذكرة 600 ين للفرد. <span class="tag est">تقدير</span></div>
+<div class="note"><b>أوبشنز من خطتكم القديمة، عشان ما تتنسيش:</b><ul>
+<li><b>عرض الإضاءة على مبنى حكومة طوكيو في شينجوكو:</b> العرض شغال بالليل، بس المرصد قافل من 29 ديسمبر لـ 3 يناير ما عدا يوم 1. اتشال من يوم 29.</li>
+<li><b>رحلة فوجي، وكيوتو، وأوساكا ويونيفرسال:</b> كل واحدة يوم كامل أو أكتر، ومفيش لها مكان في البرنامج ده.</li>
+</ul></div>
+</div></section>
+
+<section id="booked"><div class="w">
+<h2>الطيارة والفندق: اللي هتحتاجوه في الرحلة</h2>
+<div class="cols">
+<div class="card"><h3>الطيارة</h3><ul>
+<li><b>رايح:</b> الخميس 24 ديسمبر 11:45 بالليل من مبنى 3 في القاهرة، يوصل ناريتا مبنى 1 الجمعة 25 الساعة 6:30 بالليل.</li>
+<li><b>راجع:</b> الأحد 3 يناير 8:30 بالليل من ناريتا مبنى 1، يوصل القاهرة الاثنين 4 يناير 3:20 الفجر.</li>
+<li><b>الشنط:</b> رايح شنطة واحدة 23 كيلو لكل واحد، راجع شنطتين 23 كيلو لكل واحد، وشنطة يد لكل واحد.</li>
+<li>التذكرة فيها رسوم لو اتغيّرت، والتغيير لازم قبل الطيارة بـ 24 ساعة على الأقل.</li>
+</ul></div>
+<div class="card"><h3>الفندق، APA Asakusa Kaminarimon Minami</h3><ul>
+<li><b>العنوان:</b> Kaminarimon 2-9-1، أساكوسا، دقيقتين من محطة توإي أساكوسا و3 من خط جينزا.</li>
+<li><b>المدة:</b> 9 ليالي، دخول الجمعة 25 ديسمبر (من 3 العصر لـ 12 بالليل)، وخروج الأحد 3 يناير لحد 10 الصبح. غرفة Standard Double لفردين، حوالي 11 متر، فالشنط الأربعة هتزحمها.</li>
+<li><b>معاد الوصول:</b> الفندق مستنيكم حوالي 9:30 بالليل. لو هتتأخروا أكتر من ساعتين كلّموهم.</li>
+<li><b>التنضيف:</b> كامل كل 3 ليالي، إلا لو حطيتوا مغناطيس التنضيف على الباب قبل 9 الصبح.</li>
+</ul></div>
+<div class="card"><h3>الباسبورات</h3><ul>
+<li>الباسبور لازم يبقى معاكم كل يوم: القانون بيطلبه، والتاكس فري محتاجه.</li>
+<li>اطبعوا الفيزا وتذكرة الرجوع وحجز الفندق، واعرفوا عنوان الفندق.</li>
+</ul></div>
+</div>
+</div></section>
+
+<section id="newyear"><div class="w">
+<h2>رأس السنة في طوكيو: إيه اللي بيقفل</h2>
+<p class="sub">من 31 ديسمبر لـ 3 يناير هي أكبر إجازة عند اليابانيين، والبلد بتهدى بدل ما تحتفل في الشارع.</p>
+<div class="cols">
+<div class="card"><h3>اللي بيقفل</h3><ul>
+<li>مطاعم صغيرة كتير بتقفل 31، وفيه منها قافل لحد 3 يناير. <span class="tag ok">اتشيك</span></li>
+<li>في جينزا: Mitsukoshi بيفتح 2 يناير من 10 لـ 6، بس Matsuya أول يوم بيع عنده 3 يناير، وGINZA SIX قافل 1 و2. <span class="tag ok">اتشيك</span></li>
+<li>مرصد مبنى حكومة طوكيو قافل من 29 ديسمبر لـ 3 يناير ما عدا يوم 1. <span class="tag ok">اتشيك</span></li>
+<li>حديقة شينجوكو جيوين ومعبد هوكوكوجي قافلين من 29 ديسمبر لـ 3 يناير. <span class="tag ok">اتشيك</span></li>
+<li>سوق تسوكيجي بيطلب من السياح يتجنبوا آخر السنة، فهو برّه البرنامج.</li>
+<li>بنوك قافلة من 31، وماكينات البريد واقفة من 9 بالليل يوم 31 لـ 7 الصبح. ماكينات الكونبيني شغالة. <span class="tag ok">اتشيك</span></li>
+</ul></div>
+<div class="card"><h3>اللي شغال</h3><ul>
+<li>الكونبيني (7-Eleven وفاميلي مارت ولوسون) طول الوقت. <span class="tag ok">اتشيك</span></li>
+<li>ديزني سي مفتوح كل يوم. <span class="tag ok">اتشيك</span></li>
+<li>تيم لاب بوردرليس يوم 31 من 8:30 الصبح لـ 9 بالليل. <span class="tag ok">اتشيك</span></li>
+<li>سكاي تري يوم 1 يناير من 8 الصبح لـ 10 بالليل. <span class="tag ok">اتشيك</span></li>
+<li>ENGAWA Asakusa: يوم 31 من 10 لـ 6، ومن 1 لـ 3 يناير من 10 لـ 7:30. <span class="tag ok">اتشيك</span></li>
+</ul></div>
+<div class="card"><h3>ليلة 31</h3><ul>
+<li>العد في تقاطع شيبويا <span class="warm">اتلغى السنة دي</span>. <span class="tag ok">اتشيك</span></li>
+<li>جرس سينسوجي بيدق 108 مرة من الساعة 12، وبياخد حوالي 40 دقيقة. بيدقه أعضاء جمعية المعبد، والناس بتسمع. <span class="tag ok">اتشيك</span></li>
+<li>شوارع كاميناريمون مقفولة للعربيات من 9:30 بالليل لـ 4 الفجر، ومن 9:30 الصبح لـ 7 بالليل أيام 1 و2 و3 يناير. ده نظام السنة اللي فاتت. <span class="tag est">تقدير</span></li>
+<li>المترو مش شغال طول الليل السنة دي، وJR يامانوته شغال. الفندق جنب المعبد فمش فارقة. <span class="tag est">مصدر واحد</span></li>
+</ul></div>
+</div>
+</div></section>
+
+<section id="drinks"><div class="w">
+<h2>ناكل فين</h2>
+<p class="sub">أكل حلو وترندي من غير خنزير. المطاعم اليابانية العادية بتستعمل ميرين وساكي في الصوصات (السوبا، السوكي ياكي، السوشي)، فده مكتوب جنب كل مكان وانتو تقرروا. الاختيارات الحلال جاية من مواقع الأكل الحلال ودليل طوكيو للمسلمين، وما اتأكدش إنها فاتحة في أيام العيد.</p>
+<div class="cols">
+<div class="card"><h3>اختيار حلال قريب من كل يوم</h3><ul>
+<li><b>واجيو حلال مستوي ومن غير بيض:</b> PANGA في أساكوسا، ياكينيكو بتشووه بنفسكم، كل يوم من 5 لـ 10:30 بالليل، والكورس من 12,000 ين للفرد. اختاروا الياكينيكو مش السوكي ياكي، لأن كورس السوكي ياكي فيه موس بيض. أو Gyumon في شيبويا يوم 29، من 5 لـ 11 بالليل، حوالي 6,500 ين للفرد. مواعيد العيد ما اتأكدتش في الاتنين.</li>
+<li><b>أساكوسا (أي يوم):</b> Asakusa Sushi Ken سوشي، وShunpudou لحمة بانيه ورامن واجيو، وPANGA ياكينيكو وسوكي ياكي واجيو، وKebab Factory.</li>
+<li><b>27، كاماكورا:</b> Kamakura Cafeteria في شارع كوماتشي.</li>
+<li><b>28، ديزني سي:</b> مفيش حلال رسمي. الغدا في Restaurant Sakura والعشا في Casbah، وكل المطاعم في <a href="disney.html">صفحة الأكل والحمامات</a>.</li>
+<li><b>29، شيبويا:</b> Gyumon ياكينيكو. اختيار تاني: Wagyu Steak &amp; Hamburger في دوجنزاكا، ستيك وبرجر واجيو حلال، من 11 لـ 11، وبيقدّم كحول.</li>
+<li><b>30، أوديبا:</b> Sojibo سوبا في DiverCity الدور السادس.</li>
+<li><b>31، أكيهابارا:</b> CoCo Ichibanya الحلال جنب مخرج Showa-dori، كاري بكاتسو فراخ ومن غير خنزير. الفروع التانية فيها خنزير، ومواعيد يوم 31 ما اتأكدتش.</li>
+<li><b>31، قريب من أكيهابارا:</b> Chicken Man وOskar Kebab في سوق أميوكو في أوينو، محطتين من أكيهابارا، والسوق زحمة جدًا اليوم ده.</li>
+<li><b>1 يناير:</b> بالليل PANGA في أساكوسا.</li>
+<li class="small">Naritaya في أساكوسا قفل نهائي، فما تدوّروش عليه.</li>
+</ul></div>
+<div class="card"><h3>جنب الفندق في أساكوسا</h3><ul>
+
+<li><b>Asakusa Gyukatsu:</b> لحمة بانيه بزيت نباتي، حوالي 2,000 ين. من 11 لـ 10 بالليل وآخر طلب 9:30. اللحمة مش مذبوحة حلال.</li>
+<li><b>Daikokuya:</b> تندون جمبري، من 2,300 ين. من غير حجز، وكاش بس.</li>
+<li><b>ENGAWA Asakusa:</b> كافيه شاي وحلويات رأس السنة.</li>
+<li><b>Suzukien:</b> جيلاتو ماتشا بـ 7 درجات.</li>
+</ul></div>
+<div class="card"><h3>في باقي الأحياء</h3><ul>
+<li><b>AFURI هاراجوكو:</b> رامن يوزو، الشوربة فراخ وسمك. اللحمة العادية خنزير، فاطلبوا فراخ أو الرامن النباتي.</li>
+<li><b>Fuunji شينجوكو:</b> اتشال، لأن التسوكيمن فيه قطع خنزير في الشوربة. <span class="tag fix">اتعدّل</span></li>
+<li><b>Sakura Tei هاراجوكو:</b> أوكونومياكي على صاج مشترك مع الخنزير. فيه نوع نباتي.</li>
+<li><b>Senkyaku Banrai تويوسو:</b> صالة أكل بحري جنب تيم لاب، مطاعمها من 10 لـ 10.</li>
+<li><b>Sushi no Midori جينزا:</b> الأحد من 11 لـ 9. قافل 31 و1 يناير.</li>
+<li><b>T's Tantan:</b> رامن نباتي جوّه بوابات JR في محطة طوكيو.</li>
+<li><b>يوكوهاما تشاينا تاون (27):</b> رجعت للعشا. أغلب الأكل هناك خنزير. Koukien التايواني عنده منيو نباتي كبير ومش حلال معتمد، ومنيو Heichinro الحلال محتاج حجز قبلها بـ 5 أيام. <span class="tag fix">اتعدّل</span></li>
+</ul></div>
+<div class="card"><h3>مشاريب وقهاوي</h3><ul>
+<li><b>ماكينات المشروبات:</b> الصف اللي سعره بالأحمر سخن. جرّبوا قهوة BOSS وشاي باللبن Royal Milk Tea.</li>
+<li><b>هوجيتشا لاتيه:</b> شاي أخضر محمّص، طعمه زي الكراميل.</li>
+<li><b>ماتشا:</b> اطلبوها في محل شاي، مش في كافيه عادي. ويوزو وكالبيس ورامونيه مشاريب باردة مشهورة في الكونبيني.</li>
+<li><b>أمازاكي:</b> اختاروا اللي مكتوب عليه 米麹، لأن النوع التاني فيه نسبة كحول.</li>
+<li><b>قهاوي:</b> أساكوسا Coffee Counter Nishiya وCamera. هاراجوكو وشيبويا Higuma Doughnuts وFuglen. جينزا Café de l'Ambre وGlitch Coffee. يويوجي أويهارا Paddlers Coffee.</li>
+<li class="small">كلمات على الملصقات: 豚 وポーク خنزير، ラード دهن خنزير، ゼラチン جيلاتين، みりん ميرين، 酒 و洋酒 كحول.</li>
+</ul></div>
+</div>
+</div></section>
+
+<section id="cold"><div class="w">
+<h2>البرد: هيبقى أبرد من القاهرة بكتير</h2>
+<div class="big"><div><strong>8° لـ 12°</strong><span>العظمى بالنهار</span></div><div><strong>0° لـ 2°</strong><span>بالليل والصبح بدري</span></div><div><strong>4:35</strong><span>المغرب تقريبًا</span></div></div>
+<p class="note">التوقع يوم 23 ديسمبر من هيئة الأرصاد اليابانية وtenki.jp: مطر يوم الوصول 25، ومطر خفيف وهوا يوم 26، وبعدها شمس لحد 3 يناير. التلج اللي كان متوقع يوم 27 اتشال من التوقع. الليالي من 30 ديسمبر أبرد من المكتوب قبل كده، حوالي 0 لـ 2.</p>
+<div class="cols">
+<div class="card"><h3>نلبس إيه</h3><ul>
+<li>طبقات: هيت تك من يونيكلو تحت، وبلوفر، وجاكت بافر.</li>
+<li>كوفية وجوانتي وطاقية، وشراب تقيل وجزمة مريحة سهلة تتقلع، علشان تيم لاب والمعابد.</li>
+<li><b>كايرو:</b> لزقات بتسخن لوحدها 10 ساعات من أي كونبيني. مهمة يوم ديزني وليلة 31.</li>
+<li>لتيم لاب: فوطة صغيرة وشراب ناشف.</li>
+</ul></div>
+<div class="card"><h3>نتدفّى فين</h3><ul>
+<li>أي كونبيني، فيه أكل ومشاريب سخنة.</li>
+<li>الدور الأرضي للمولات الكبيرة (ديباتشيكا).</li>
+<li>القهاوي، كل ساعة ونص راحة.</li>
+<li>القطارات والمحطات كلها مدفّية.</li>
+</ul></div>
+<div class="card"><h3>لو حصلت حاجة</h3><ul>
+<li>البوليس 110، والإسعاف 119.</li>
+<li>خط Japan Visitor Hotline شغال 24 ساعة بالإنجليزي، ورقمه على موقع هيئة السياحة اليابانية.</li>
+<li>لو الباسبور ضاع: بلاغ في أقرب نقطة بوليس، وبعدها سفارة مصر في طوكيو.</li>
+<li>أبلكيشن Safety Tips لتنبيهات الزلازل.</li>
+</ul></div>
+</div>
+</div></section>
+
+<section id="money"><div class="w">
+<h2>الرحلة كلها حوالي 220 ألف جنيه لاتنين: الطيارة والفندق مدفوعين، والأيام حوالي 67 ألف</h2>
+<p class="sub">المراجعة لقت إن رقم الأيام القديم (170 ألف ين) كان أقل من مجموع الأيام نفسها، وكان ناقصه تيم لاب بالسعر الحقيقي وPremier Access وبوردرليس وسكاي تري وعشا الوداع. الرقم الجديد <span id="daysum"></span>، بسعر الين 0.333 جنيه يوم 23 ديسمبر. الأكل تقدير، والتذاكر من المواقع الرسمية.</p>
+<div class="bars" id="bars"></div>
+<div class="big"><div><strong>99,232 ج</strong><span>الطيارة، مدفوعة</span></div><div><strong>¥161,568</strong><span>الفندق، حوالي 53,800 ج، مدفوع</span></div><div><strong id="daysbig"></strong><span id="daysegp"></span></div></div>
+<div class="cols" style="margin-top:14px">
+<div class="card"><h3>برّه الأرقام دي</h3><ul>
+<li>شنطتين سفر للرجوع: حوالي 20,000 ين. <span class="tag est">تقدير</span></li>
+<li>eSIM لتليفونين: حوالي 5,000 ين. <span class="tag est">تقدير</span></li>
+<li>تأمين السفر، والهدايا، ومشتريات الأوكازيون وأكيهابارا.</li>
+
+<li>ضريبة الإقامة، لو اتطلبت، بتتدفع في الفندق وهي مبلغ صغير. والفطار مش داخل في الحجز.</li>
+</ul></div>
+<div class="card"><h3>نوفّر منين</h3><ul>
+<li>فطار من الكونبيني بدل الأوتيل (2,000 ين للفرد).</li>
+<li>تذكرة مترو اليوم الكامل مش هتوفّر، مصروف المترو اليومي أقل منها.</li>
+<li>Premier Access يوم 28: 7 حجوزات بـ 28,000 ين للاتنين. كل حجز بتشيلوه بيوفّر من 3,000 لـ 5,000 ين.</li>
+</ul></div>
+<div class="card"><h3>الكاش والسويكا، خطوة بخطوة</h3><ol>
+<li><b>قبل السفر:</b> كاش دولار أو يورو يغطي حوالي 150 لـ 170 ألف ين للاتنين، لو الكروت المصرية ما اشتغلتش. <span class="tag est">تقدير</span></li>
+<li><b>ناريتا يوم 25:</b> غيّروا حوالي 40,000 ين في صرافة مبنى 1، فاتحة لحد 10 أو 11 بالليل. ده يكفي لحد 27 تقريبًا. <span class="tag est">اقتراح</span></li>
+<li><b>كارتين Welcome Suica:</b> كارت لكل واحد، لأن الكارت بيعدّي واحد بس. من ماكينات Welcome Suica أو مكتب JR East Travel Service Center في محطة ناريتا مبنى 1. الكارت بـ 1,000 أو 2,000 أو 3,000 أو 4,000 أو 5,000 أو 10,000 ين، والمبلغ كله رصيد ومفيش تأمين. اقتراحي 5,000 لكل واحد. <span class="tag ok">اتشيك</span></li>
+<li><b>المواصلات طول الرحلة:</b> حوالي 12,000 ين للفرد، ومنها حوالي 3,100 يوم كاماكورا. يعني هتشحنوا كمان حوالي 7,000 لكل واحد على مرتين. <span class="tag est">تقدير</span></li>
+<li><b>الشحن:</b> بكاش ين بس، لحد 20,000 مرة واحدة، من ماكينات التذاكر اللي عليها علامة Welcome Suica، أو ماكينة Seven Bank في 7-Eleven. اشحنوا 3,000 أو 5,000 لما الرصيد يقل عن 1,500. <span class="tag ok">اتشيك</span></li>
+<li><b>آخر الرحلة:</b> الكارت صالح 28 يوم، والرصيد اللي فاضل ما بيرجعش. فما تشحنوش كتير آخر يومين، واصرفوا الباقي في أكل أو مشروب في المطار. <span class="tag ok">اتشيك</span></li>
+<li><b>30 ديسمبر:</b> غيّروا أو اسحبوا كاش يكفي لحد 3 يناير، علشان البنوك بتقفل من 31.</li>
+<li><b>لو عندكم آيفون:</b> Suica ممكن تتضاف في Wallet بدل الكارت، بس شحنها بيبقى بكارت بنك، والكروت المصرية ممكن ما تشتغلش. <span class="tag est">ما اتشيكش</span></li>
+</ol></div>
+</div>
+</div></section>
+
+<section id="checked"><div class="w">
+<h2>إيه اللي اتشيك وإيه اللي تقدير</h2>
+<div class="cols">
+<div class="card"><h3>اتشيك يوم 23 ديسمبر من المصدر</h3><ul>
+<li>مواعيد قطارات Keisei المباشرة بين ناريتا وأساكوسا، رايح وجاي.</li>
+
+<li>GINZA SIX قافل 1 و2 يناير، وMatsuya أول يوم بيع 3 يناير.</li>
+<li>تمثال الجاندام في أوديبا اتشال يوم 31 أغسطس 2026.</li>
+<li>الباس المجاني في ديزني اتلغى يوم 31 أغسطس 2026.</li>
+<li>هوكوكوجي 9 لـ 4.</li>
+<li>استوديو هاري بوتر: دقيقتين مشي من محطة Toshimaen، و17 دقيقة بخط Seibu من إيكيبوكورو. التذاكر بمعاد، ومن غير تغيير ولا استرجاع.</li>
+<li>ديزني سي يوم 28: من 9 لـ 9، وعرض Believe الساعة 7:30.</li>
+<li>بوردرليس يوم 31: 8:30 لـ 9، ومن 26 لـ 30 لحد 10 بالليل. بلانتس يوم 26 و27: 8 الصبح لـ 10 بالليل.</li>
+<li>الجو يوم 23 من AccuWeather وtemperatures.com كمان: 26 مطر خفيف بعد الضهر، و27 شمس وبرد.</li>
+<li>الجو من هيئة الأرصاد اليابانية وtenki.jp.</li>
+<li>إيميلات Klook: ديزني سي 28، وتيم لاب بلانتس 26 الساعة 12:00، وهاري بوتر 29 الساعة 1:30، وتيم لاب بوردرليس 31 الساعة 11:30، اتأكدوا. وإيميلات Booking: تاكسي ناريتا يوم 25 اتأكد، وحجز هانيدا اتلغى.</li>
+</ul></div>
+<div class="card"><h3>تقدير أو لسه مش متأكد</h3><ul>
+<li>قفل شوارع كاميناريمون ومواعيد محلات أكيهابارا: من السنة اللي فاتت.</li>
+<li>مواعيد شيبويا باركو وسولاماتشي وT's Tantan وAFURI في أيام العيد.</li>
+<li>محلات السوبا في أساكوسا يوم 31.</li>
+<li>الاختيارات الحلال وإنها فاتحة في العيد.</li>
+<li>معاد فتح كاونتر الطيارة في ناريتا (غالبًا 3 ساعات قبل الإقلاع).</li>
+<li>مدد المشي والخطوات وأسعار الأكل.</li>
+<li>لو 4 يناير يوم شغل، هتوصلوا القاهرة 3:20 الفجر.</li>
+</ul></div>
+</div>
+</div></section>
+
+<footer><div class="w">
+<p>المصادر:</p>
+<ul>
+<li><a href="https://www.timeout.com/tokyo/news/shibuyas-new-years-eve-countdown-party-is-cancelled-again-121426">Time Out: إلغاء عدّ شيبويا</a></li>
+<li><a href="https://www.env.go.jp/garden/shinjukugyoen/page_00038.html">شينجوكو جيوين: قفل آخر السنة</a></li>
+<li><a href="https://magic-tips.app/en/crowd-calendar/tokyo-disney-resort/2026/december">توقع زحمة ديزني</a></li>
+<li><a href="https://tabimaniajapan.com/culture/season-japanese-culture/winter/japan-new-year-holiday-closures-2026-27">قفل رأس السنة 2026-27</a></li>
+<li><a href="https://timeout.com/tokyo/restaurants/the-best-tokyo-cafes">Time Out: أحسن قهاوي</a></li>
+<li><a href="https://www.shibuya-scramble-square.com/sky/">شيبويا سكاي</a> و<a href="https://www.teamlab.art/e/planets/">تيم لاب بلانتس</a></li>
+<li><a href="https://www.vjw.digital.go.jp/">Visit Japan Web</a></li>
+<li><a href="https://www.gotokyo.org/en/story/guide/january/">Go Tokyo: يناير والجو</a></li>
+</ul>
+<p>مراجعة 23 ديسمبر اعتمدت كمان على المواقع الرسمية لـ: Keisei وتوإي للمترو، وكالة القصر الإمبراطوري، Tokyo Disney Resort، تيم لاب، Asakusa Imahan، GINZA SIX وMatsuya وMitsukoshi، هيئة الأرصاد اليابانية، وهيئة السياحة اليابانية عن نظام التاكس فري الجديد.</p>
+<p>الطيارة والفندق انتو حجزتوهم. باقي البرنامج للتخطيط بس، وما اتحجزش ولا اتشرى أي حاجة تانية.</p>
+</div></footer>
+
+<script>
+{
+/* صف الجدول: [من، لـ، إيه، المجهود 1-3، ملاحظة، علامة r أحمر أو f اتعدّل، نص العلامة] */
+const R=0.333;
+const D=[
+{d:24,w:"الخميس",m:"ديسمبر",pre:1,e:"اليوم من 6 المغرب لحد الطيارة بالليل، مجهود خفيف",
+p:[["6:00 م","7:30 م","آخر تجهيز للشنط، وعشا خفيف في البيت",1,""],["8:00 م","8:45 م","المشوار لمطار القاهرة مبنى 3",1,"المدة حسب الزحمة (تقدير)"],["8:45 م","11:00 م","تشيك إن، والأمن، والجوازات",2,"وقفة في طوابير بالشنط"],["11:00 م","11:45 م","استنوا عند البوابة",1,""],["11:45 م","","إقلاع الطيارة لناريتا",1,"حوالي 12 ساعة طيران، وطوكيو قدامنا بـ 7 ساعات"]],
+ef:1,cr:2,cn:"طوابير مطار القاهرة بس",h:[4],k:"fly",s:"السفر",t:"نطلع من القاهرة",
+b:["الطيارة الساعة 11:45 بالليل من مبنى 3. تكونوا في المطار حوالي 8:45.","املوا Visit Japan Web قبلها، وخدوا سكرين شوت للـ QR.","لبس الطيارة طبقات، والجاكت التقيل في إيدكم مش في الشنطة.","الباور بانك في شنطة الإيد بس."],c:0},
+
+{d:25,w:"الجمعة",m:"ديسمبر",e:"اليوم من الإقلاع لحد النوم حوالي 11 بالليل بتوقيت طوكيو، مجهود متوسط",
+p:[["أول 6 ساعات","","ناموا في أول نص الطيارة",1,"ده ليل القاهرة. وآخر 4 ساعات خليكم صاحيين علشان تناموا بالليل في طوكيو","f","كان: ناموا على قد ما تقدروا"],
+["6:30 م","7:50 م","نوصل ناريتا مبنى 1: جوازات وشنط وجمارك بالـ QR",2,"الواقعي من ساعة وثلث لساعتين إلا عشرة","f","كان محسوب ساعة واحدة"],
+["7:50 م","8:05 م","نغيّر حوالي 40,000 ين كاش في الصرافة، ونشتري كارتين Welcome Suica، كل كارت بـ 5,000 ين، من ماكينة JR في محطة المطار",1,"الكارتين 10,000 ين، وكل المبلغ رصيد، من غير تأمين. كارت لكل واحد. الكارت صالح 28 يوم والباقي ما بيرجعش. قطر الفندق بيتدفع من الكارت. المبالغ اقتراح (تقدير)","f","كان مكتوب كاش وكارت من غير مبالغ"],
+["8:05 م","9:20 م","تاكسي Booking المحجوز من ناريتا للفندق",1,"ببلاش. السواق مستني في صالة الوصول بيافطة باسمك، ومتابع رقم الرحلة. الانتظار ببلاش 45 دقيقة من الهبوط، والجوازات غالبًا أطول، فابعتوا للسواق أول ما تفتحوا التليفون. بياناته بتوصل في رسالة وإيميل قبل المعاد بحوالي ساعتين. الطريق حوالي ساعة وربع (تقدير)","f","كان قطر Access Express ومشي بالشنط من المحطة"],
+["9:20 م","9:45 م","تشيك إن في الفندق",1,""],
+["9:45 م","10:15 م","عشا من الكونبيني جنب الفندق",1,"","f","كان Asakusa Gyukatsu، بس آخر طلب عنده 9:30. اتنقل ليوم 26"],
+["11:00 م","","نوم",1,""]],
+ef:2,cr:2,cn:"طوابير الجوازات في ناريتا، والمطر في الشارع",h:[1],k:"fly",s:"الوصول",t:"نوصل ناريتا ونروح أساكوسا",x:{t:"مطر بيهدى لغيم",h:12,l:6,p:70,bad:1},
+b:["التاكسي محجوز من Booking ببلاش، والتأكيد في الإيميل. لو حصلت مشكلة مع السواق، الاحتياطي قطر Access Express المباشر لأساكوسا، آخر واحد 9:09، وبعده سكاي لاينر لأوينو لحد 11 بالليل.","صرافة المطار في مبنى 1 فاتحة لحد 10 أو 11 بالليل.","شمسية صغيرة في شنطة الإيد."],c:2100},
+
+{d:27,w:"الأحد",m:"ديسمبر",e:"اليوم من 9 الصبح لـ 9:30 بالليل في الفندق، مجهود تقيل، حوالي 20 ألف خطوة (تقدير). كاماكورا الصبح ويوكوهاما بالليل، والنوم 10 علشان ديزني",
+p:[["9:00 ص","9:40 ص","صحيان وفطار من الكونبيني",1,"","f","اتنقل من 26 لـ 27 علشان الشمس"],
+["9:45 ص","11:15 ص","قطر لكاماكورا: خط توإي أساكوسا لشيمباشي، وبعدين JR يوكوسوكا",1,"77 دقيقة في القطر، و1,130 ين للفرد"],
+["11:25 ص","11:40 ص","أتوبيس من الموقف 4 قدام المخرج الشرقي لمحطة Jomyoji",1,"حوالي 10 دقايق"],
+["11:40 ص","12:40 م","هوكوكوجي: غابة البامبو وشاي ماتشا",1,"مفتوح من 9 لـ 4"],
+["12:40 م","1:00 م","أتوبيس رجوع لمحطة كاماكورا",1,""],
+["1:00 م","2:00 م","غدا في شارع كوماتشي",1,"الأكل وانت ماشي مش مستحب في الشارع ده"],
+["2:10 م","2:25 م","قطر إينودين 3 محطات لـ Hase، ومشي",1,""],
+["2:30 م","3:05 م","بوذا الكبير",1,"بيقفل 5، وآخر دخول 4:45"],
+["3:15 م","4:20 م","معبد هاسيديرا والمنظر على البحر قبل الغروب",2,"سلالم. ادخلوا قبل 3:45 لأن آخر دخول 4 أو 4:30 حسب المصدر"],
+["4:25 م","4:50 م","قطر إينودين من Hase لمحطة كاماكورا",1,"5 دقايق قطر، والباقي مشي وانتظار","f","كان رجوع أساكوسا من هنا ووصول 6:20. يوكوهاما رجعت بطلبكم"],
+["4:55 م","5:30 م","قطر ليوكوهاما: JR يوكوسوكا لمحطة Yokohama، وبعدين خط Negishi محطة واحدة لـ Sakuragicho",1,"33 دقيقة و440 ين للفرد","f","اتضاف بطلبك"],
+["5:35 م","5:50 م","تلفريك Yokohama Air Cabin من Sakuragicho لـ Unga Park فوق الميناء",1,"1,000 ين للفرد اتجاه واحد. يوم الأحد شغال من 10 الصبح لـ 10 بالليل حسب دليل يوكوهاما الرسمي، وممكن يقفل من غير معاد ثابت","f","اتضاف بطلبك"],
+["5:50 م","6:50 م","ميناتو ميراي بالليل: Red Brick Warehouse والعجلة الكبيرة والميناء منوّرين",2,"مشي برّه في البرد","f","اتضاف بطلبك"],
+["6:50 م","7:05 م","مترو Minatomirai من Bashamichi لـ Motomachi-Chukagai",1,"محطتين (تقدير)"],
+["7:05 م","8:10 م","عشا في الحي الصيني في يوكوهاما",1,"أغلب الأكل هناك خنزير. Koukien التايواني عنده منيو نباتي كبير، من 11 لـ 10، ومش حلال معتمد (من مقال 2022). منيو Heichinro الحلال محتاج حجز قبلها بـ 5 أيام، فما بقاش ينفع","f","كان عشا لحمة بانيه في Asakusa Gyukatsu"],
+["8:15 م","9:25 م","رجوع أساكوسا: مترو Minatomirai لمحطة Yokohama، وبعدين Keikyu لخط توإي أساكوسا",1,"حوالي ساعة وحوالي 650 ين للفرد. مش كل قطر مباشر، فممكن تغيّروا في Sengakuji (تقدير)"],
+["9:30 م","","الفندق",1,"دقيقتين مشي من محطة توإي أساكوسا"],
+["10:00 م","","نوم، بكرة صحيان 6:30 لديزني",1,""]],
+ef:3,cr:3,cn:"يوم أحد، وكاماكورا وشارع كوماتشي زحمة. هوكوكوجي أهدى قبل الضهر",h:[3,7,12],k:"",s:"كاماكورا ويوكوهاما",t:"كاماكورا: غابة البامبو وبوذا الكبير، وبالليل يوكوهاما",x:{t:"شمس وبرد",h:8,l:0,p:20},
+b:["يوكوهاما رجعت بطلبكم بعد كاماكورا: التلفريك فوق الميناء، وميناتو ميراي منوّرة، وعشا في الحي الصيني. الرجوع للفندق حوالي 9:30 بدل 6:20. الشط ما رجعش.","كاماكورا لازم 26 أو 27، لأن هوكوكوجي قافل من 29 ديسمبر لـ 3 يناير و28 ديزني سي. اخترنا 27 علشان 26 مطر. الأحد كاماكورا أزحم شوية، وبكرة ديزني من 6:30 الصبح.","القطر مش محتاج حجز: قطارات عادية بالـ Suica، ومفيش قطر مباشر من أساكوسا. من الباب للباب ساعة ونص.","تذكرة Kamakura Free Kankyo Tegata بـ 900 ين موجودة، بس مش هتوفّر في البرنامج ده.","هوكوكوجي: الدخول 400 ين، وشاي الماتشا 600 ين وآخر طلب 3:30."],c:20000},
+
+{d:26,w:"السبت",m:"ديسمبر",e:"اليوم من 9 الصبح لـ 7:45 بالليل، مجهود متوسط، حوالي 11 ألف خطوة (تقدير). تيم لاب الضهر وتسوّق جينزا بعده، وأغلبه جوّه علشان المطر",
+p:[["9:00 ص","10:30 ص","صحيان وفطار على مهلكم",1,"9 الصبح هنا يعني 2 الفجر بتوقيت جسمكم"],
+["10:45 ص","11:30 ص","مترو لـ Shin-Toyosu: خط جينزا لجينزا، مشي لـ Ginza-itchome، خط يوراكوتشو لتويوسو، ويوريكاموميه محطة واحدة",1,"44 دقيقة و400 ين. أغلب الطريق تحت الأرض"],
+["11:40 ص","2:00 م","تيم لاب بلانتس",2,"حافيين. المعاد 12:00 وما يتغيرش، وممكن طابور نص ساعة قبله","f","اتحجز على Klook لمعاد 12:00، والحجز اتعمل يوم 24 الساعة 12:18 بعد نص الليل بتوقيت القاهرة. والتسوّق بقى بعده"],
+["2:15 م","3:15 م","غدا سمك في Senkyaku Banrai",1,"لو المطر شديد، كلوا في جينزا بدل كده"],
+["3:15 م","3:45 م","قطر لجينزا: يوريكاموميه لتويوسو، وبعدين خط يوراكوتشو",1,""],
+["3:45 م","3:55 م","ناخد رقم انتظار من Sushi no Midori لو عايزين",1,"","r","الحجز ومواعيد السبت ما اتشيكوش بعد التبديل. الرقم انتظاره ممكن ساعة ونص. لو طويل: سوشي من الديباتشيكا أو عشا في أساكوسا"],
+["4:00 م","6:00 م","تسوّق في جينزا: Mitsukoshi والدور الأرضي بتاعه، وUniqlo، وItoya",2,"Mitsukoshi فاتح لحد 8، ومتوصل بالمحطة من تحت الأرض. Uniqlo وItoya حوالي 5 دقايق مشي في الشارع (تقدير)","f","كانت ديباتشيكا Mitsukoshi بس، وقهوة في Café de l'Ambre"],
+["6:00 م","7:15 م","عشا سوشي لو الرقم جه، أو البديل",1,"مواعيد السبت ما اتأكدتش"],
+["7:15 م","7:45 م","خط جينزا مباشر لأساكوسا، والشنط على الفندق",1,"بكرة كاماكورا"]],
+ef:2,cr:2,cn:"تيم لاب ممكن طابور نص ساعة، وجينزا يوم سبت. الباقي جوّه وهادي",h:[2],k:"lab",s:"تيم لاب وجينزا",t:"تيم لاب بلانتس وجينزا",x:{t:"غيم وهوا، ومطر خفيف بعد الضهر",h:9,l:2,p:55,bad:1},
+b:["تيم لاب كله جوّه. خدوا فوطة صغيرة وشراب ناشف.","اللي مش عايز ينزل المية، فيه طريق جانبي بيوصل لباقي القاعات."],sw:[["ميلون بان من Asakusa Kagetsudo وقت الفطار: عيش حلو مقرمش سخن بـ 300 ين، أو 700 ين بالآيس كريم. في Asakusa 2-7-13 دقايق من الفندق، وبيفتح 10 الصبح لحد ما يخلص (حسب Time Out)",""],["بان كيك سوفليه في A Happy Pancake جينزا وقت التسوّق، دقيقة من محطة جينزا. السبت من 10 لـ 8:30 وآخر طلب 7:40، والانتظار ممكن يوصل ساعتين بطابور على النت (حسب Gurunavi)",""]],c:29400},
+
+{d:28,w:"الاثنين",m:"ديسمبر",e:"اليوم من 6:30 الصبح لـ 9:30 بالليل، مجهود تقيل، حوالي 25 ألف خطوة (تقدير)",
+p:[["6:30 ص","7:00 ص","صحيان وفطار سريع من الكونبيني",1,"ده اليوم الوحيد اللي الصحيان البدري فيه له لازمة"],
+["7:05 ص","8:10 ص","مواصلات: خط توإي أساكوسا لـ Ningyocho، خط هيبيا لـ Hatchobori، JR كيّو لمايهاما، ومونوريل ديزني",1,"35 دقيقة قطر و9 مونوريل","f","الطريق القديم كان عن طريق محطة طوكيو، أبطأ بحوالي 10 دقايق وأرخص بـ 108 ين للفرد، وفيه مشي 10 دقايق جوّه المحطة","rt28"],
+["8:10 ص","9:00 ص","طابور البوابة",2,"وقفة في برد حوالي 2 درجة. البوابة ساعات بتفتح قبل 9"],
+["9:00 ص","9:10 ص","أول ما تدخلوا: Premier Access لـ Frozen من الأبلكيشن",1,"الكارت بيتضاف في الأبلكيشن بعد الدخول بس. لو الكارت اترفض، بيتباع في Guest Relations. معاد الركوب هو اللي يطلع في الأبلكيشن","f","اليوم كله اتبنى من جديد على الـ 11 لعبة اللي اخترتوها يوم 23"],
+["9:10 ص","10:15 ص","مشي لـ Lost River Delta، وRaging Spirits من الطابور العادي",3,"الطابور الصبح أقصر، حوالي 45 لـ 55 دقيقة (تقدير). فيها لفة كاملة، فلو خايف من الدوخة اشطبوها وخدوا الوقت راحة"],
+["10:15 ص","10:55 ص","Premier Access لـ Rapunzel من الأبلكيشن، ومشي لـ Arabian Coast وSindbad's Storybook Voyage",2,"الحجز التاني بيتفتح بعد 60 دقيقة من الأول. طابور Sindbad حوالي 25 دقيقة (تقدير)"],
+["10:55 ص","11:50 ص","Fantasy Springs: Frozen وRapunzel بالحجز المدفوع",1,"في المعاد اللي طلع في الأبلكيشن، فممكن الترتيب يتبدّل. حوالي 15 لـ 20 دقيقة لكل لعبة (تقدير). اشتروا Premier Access لـ Indiana Jones حوالي 11:15"],
+["11:50 ص","12:35 م","Indiana Jones بالحجز، وبعدها قطر Electric Railway من Port Discovery لـ American Waterfront",2,"اشتروا Premier Access لـ Toy Story Mania حوالي 12:15. القطر لو طابوره قصير، غير كده المشي حوالي 20 دقيقة (تقدير)"],
+["12:35 م","1:30 م","غدا في Restaurant Sakura",1,"ياباني. أرز بالتمبورا الخضار حوالي 2,900 ين للفرد، والصوصات اليابانية غالبًا فيها ميرين. ترابيزة نفس اليوم بتتحجز من الأبلكيشن من 9 الصبح لو فيه مكان. اشتروا Premier Access لـ Tower of Terror حوالي 1:15"],
+["1:30 م","2:30 م","قعدة في مكان دافي",1,"اشتروا Premier Access لـ Soaring حوالي 2:15","f","راحة اتضافت في نص اليوم"],
+["2:30 م","3:10 م","Toy Story Mania وبعدها Tower of Terror، الاتنين بالحجز",2,"حوالي 20 دقيقة لكل لعبة (تقدير). اشتروا Premier Access لـ Journey حوالي 3:15"],
+["3:10 م","3:45 م","مشي لـ Mediterranean Harbor، وSoaring بالحجز",1,"حوالي 15 دقيقة مشي و15 دقيقة لعبة (تقدير)"],
+["3:45 م","4:55 م","Mysterious Island: 20,000 Leagues من الطابور العادي، وبعدها Journey to the Center of the Earth بالحجز",2,"طابور 20,000 Leagues حوالي 35 دقيقة (تقدير). Journey آخر حجز، فهو الأقرب إنه يخلص في يوم زحمة، ولو خلص طابوره العادي حوالي 75 دقيقة"],
+["5:00 م","6:00 م","عشا بدري في Casbah Food Court في Arabian Coast",1,"كاري بالنان، فراخ أو لحمة أو خضار، حوالي 1,700 لـ 2,000 ين للفرد بالمشروب. اسألوا لو صوص الكاري فيه خنزير. الطلب من الأبلكيشن (Mobile Order)"],
+["6:00 م","7:05 م","مشي للميناء، وVenetian Gondolas من الطابور العادي",1,"طابور حوالي 50 دقيقة (تقدير)"],
+["7:05 م","7:30 م","ناخد مكان على الميناء للعرض",1,"وقفة في برد"],
+["7:30 م","8:00 م","عرض Believe! Sea of Dreams على المية",1,"وقفة في برد. الألعاب النارية ومسرح Mermaid Lagoon قافلين النهارده"],
+["8:10 م","9:30 م","نطلع بعد العرض على طول ونرجع أساكوسا",1,"","f","كان الخروج مع زحمة القفل والرجوع 10:15"]],
+ef:3,cr:3,cn:"زحمة متوقعة 90%، أزحم يوم في الرحلة",h:[6,16],k:"park",s:"ديزني سي",t:"ديزني سي",x:{t:"شمس، وصبح وليل ساقعين",h:10,l:0,p:15},
+b:["التذكرتين اتحجزوا على Klook يوم 23 الساعة 8:14 بالليل بتوقيت القاهرة، والتأكيد في الإيميل.","قبل السفر: نزّلوا الأبلكيشن، واعملوا الحساب، واربطوا التذكرتين على تليفون واحد.","أسعار Premier Access: Frozen وSoaring 2,500 ين، Rapunzel وPeter Pan وToy Story Mania وJourney 2,000، Tower of Terror وRaging Spirits وIndiana Jones 1,500. من غير استرجاع، وبتخلص.","منطقة Fantasy Springs مفتوحة للكل من غير باس، وألعابها بطابور عادي أو Premier Access.","كايرو في الجيوب، وجوانتي وكوفية للطابور وللعرض.","اليوم اتبنى على الـ 11 لعبة اللي اخترتوها يوم 23: 7 بالحجز المدفوع و4 بالطابور العادي. مدد الطوابير والمشي ومواعيد الحجز تقدير ليوم زحمته 90%، والمعاد الحقيقي هو اللي يطلع في الأبلكيشن.","Premier Access حجز واحد في المرة، واللي بعده بيتفتح بعد 60 دقيقة من الشراء أو بعد ما تستعملوه. الـ 7 حجوزات بـ 28,000 ين للاتنين. في يوم زحمة ممكن حجز أو اتنين يخلصوا، وJourney آخرهم فهو الأقرب. لو حجز خلص، اركبوا من الطابور العادي أو شيلوه.","قطر Electric Railway محطوط مواصلة بس، من Port Discovery لـ American Waterfront بعد Indiana Jones. Peter Pan وTinker Bell وNemo وTurtle Talk وFortress وTransit Steamer ما اتختاروش.","الأكل والقهوة والحمامات في صفحة الأكل والحمامات بتاعة ديزني سي.","وصف كل الألعاب اللي مش للأطفال، اتشيّكت من موقع ديزني يوم 23:","Fantasy Springs: Frozen مركب مع أغاني الفيلم (Premier Access بـ 2,500)، وRapunzel مركب لمهرجان الفوانيس (2,000)، وPeter Pan مغامرة بمركب وطيران (2,000)، وTinker Bell عربية صغيرة هادية (من غير حجز).","Mediterranean Harbor عند المدخل: Soaring طيران فوق معالم العالم (2,500)، وVenetian Gondolas مراكب هادية في القنوات، وTransit Steamer Line مركب بخار بين المناطق، وFortress Explorations قلعة تستكشفوها مشي.","American Waterfront: Tower of Terror أسانسير بيقع (1,500)، وToy Story Mania لعبة تنشين 3D (2,000)، وElectric Railway قطر فوق لـ Port Discovery، وTurtle Talk عرض قصير بتكلموا فيه السلحفاة Crush.","Port Discovery: Nemo & Friends SeaRider غواصة محاكاة هادية. Aquatopia قفلت نهائي.","Lost River Delta: Indiana Jones عربية سريعة في معبد (1,500)، وRaging Spirits رولر كوستر بلفة كاملة (1,500).","Mysterious Island: Journey to the Center of the Earth عربية جوّه بركان وآخرها سريع (2,000)، و20,000 Leagues غواصة هادية تحت المية.","Arabian Coast: Sindbad's Storybook Voyage مركب هادي بأغاني، وMagic Lamp Theater عرض 3D مع الجني.","اتشالوا من القايمة لأنهم للأطفال: Mermaid Lagoon كلها (ومسرحها قافل)، وCaravan Carousel، وJasmine's Flying Carpets، وBig City Vehicles."],c:61700},
+
+{d:29,w:"الثلاثاء",m:"ديسمبر",e:"اليوم من 11 الصبح لـ 10:35 بالليل، مجهود متوسط، حوالي 13 ألف خطوة (تقدير)",
+p:[["11:00 ص","11:50 ص","صحيان وفطار جنب الفندق",1,"","f","كان 10 علشان معاد 12:30، والمعاد اللي اتحجز 1:30"],
+["12:00 م","1:05 م","مواصلات لـ Toshimaen: خط جينزا لأوينو، وJR يامانوته لإيكيبوكورو، وخط Seibu لـ Toshimaen",1,"حوالي ساعة من الباب للباب (تقدير). Seibu من إيكيبوكورو 17 دقيقة"],
+["1:05 م","1:30 م","مشي دقيقتين للاستوديو، وتوصلوا قبل المعاد بشوية",1,"الفاوتشر في إيميل Klook وفي الأبلكيشن"],
+["1:30 م","5:00 م","استوديو هاري بوتر (Warner Bros. Studio Tour Tokyo)",2,"مشي ووقفة جوّه. فيه أماكن أكل وButterbeer، فالغدا هناك. ومعاكم كوبون مشتريات 1,000 ين من نفس الحجز","f","اتحجز على Klook لمعاد 1:30 لاتنين، يوم 24 الساعة 12:40 بعد نص الليل بتوقيت القاهرة. التأكيد في الإيميل"],
+["5:00 م","5:45 م","مواصلات لهاراجوكو: خط Oedo لشينجوكو، وJR يامانوته محطتين",1,"Oedo لشينجوكو 20 دقيقة. الكل حوالي 40 دقيقة (تقدير)"],
+["5:45 م","6:30 م","@cosme TOKYO: محل مكياج وسكين كير كبير على أول شارع تاكيشيتا قدام محطة Harajuku",2,"مهم. من 11 الصبح لـ 9 بالليل حسب موقعهم، ومفيش مواعيد مختلفة مكتوبة يوم 29","f","اتضاف بطلبك"],
+["6:30 م","7:15 م","شارع تاكيشيتا",2,"زحمة ومشي، وأغلب المحلات بتقفل حوالي 8 (تقدير)","f","كان 5:45 لـ 6:30، واتأخر علشان @cosme. ميجي جينجو وغدا AFURI اتشالوا من اليوم"],
+["7:15 م","7:35 م","JR محطة واحدة لشيبويا، أو مشي ربع ساعة",1,""],
+["7:35 م","7:50 م","تقاطع شيبويا وتمثال هاتشيكو بالليل",1,"التقاطع أحلى وهو منوّر"],
+["7:50 م","8:45 م","شيبويا باركو: Nintendo وPokémon Center",1,"فاتح لحد 9. في الزحمة دخول Nintendo برقم بيتوزع في الدور السادس. مواعيد آخر السنة ما اتأكدتش","f","كان ساعة من 7:10، واتقصّر علشان @cosme"],
+["8:50 م","9:50 م","عشا في شيبويا",1,"اختيار حلال: Gyumon ياكينيكو. اختيار تاني: Wagyu Steak & Hamburger، ستيك وبرجر واجيو حلال في دوجنزاكا، الدور الأرضي في Hotel Indigo، من 11 لـ 11 كل يوم، وبيقدّم كحول، ومواعيد آخر السنة ما اتشيكتش. أو مطاعم باركو","f","كان تسوكيمن Fuunji في شينجوكو، وفيه خنزير في الشوربة. شينجوكو كلها اتشالت من اليوم"],
+["9:55 م","10:35 م","خط جينزا مباشر من شيبويا لأساكوسا",1,"أول الخط، فهتقعدوا"]],
+ef:2,cr:3,cn:"الاستوديو بمعاد، والزحمة في شارع تاكيشيتا وتقاطع شيبويا بالليل، ودي جزء من الفرجة",h:[3,5,8],k:"",s:"هاري بوتر وشيبويا",t:"استوديو هاري بوتر، وبعده هاراجوكو وشيبويا بالليل",x:{t:"شمس",h:12,l:1,p:15},
+b:["@cosme TOKYO اتضاف بطلبك قبل تاكيشيتا. العنوان من موقعهم: Jingumae 1-14-27. يوم 30 بيقفل 6، ويوم 31 قافل، فالنهارده أحسن يوم ليه. باركو اتقصّر شوية علشانه.","ميجي جينجو اتشال بطلبكم، ومكانه استوديو هاري بوتر الساعة 1:30، واتحجز. فالصحيان 11 زي القاعدة بعد ديزني.","رامن AFURI اتشال مع الغدا. لو عايزينه، ينفع عشا في هاراجوكو بدل شيبويا، ومواعيده آخر السنة ما اتشيكتش.","مرصد مبنى حكومة طوكيو اتشال كمان، لأنه قافل من 29 ديسمبر لـ 3 يناير ما عدا يوم 1.","باركو: اقتراح. فيه محلات موضة يابانية، وفي الدور السادس Nintendo Tokyo وPokémon Center."],sw:[["كريب Santa Monica Crepes في أول شارع تاكيشيتا من ناحية محطة Harajuku، العنوان Jingumae 1-16-8. يوم التلات من 10 الصبح لـ 9:30 بالليل حسب Tokyo Cheapo وWanderlog، يعني فاتح وانتو هناك 6:30. كريم كتير، ومفيش كريدت كارد، كاش أو كارت Suica (حسب Tabelog). والطابور ممكن يطول","مواعيد آخر السنة ما اتأكدتش"],["دوناتس Higuma في هاراجوكو، من قايمة القهاوي في الصفحة","مواعيده ما اتشيكتش"]],c:26600},
+
+{d:30,w:"الأربعاء",m:"ديسمبر",e:"اليوم من 9:30 الصبح لـ 7:45 بالليل، ومن 11:55 لـ 4:10 وقت حر",
+p:[["9:30 ص","10:30 ص","صحيان وفطار تقيل شوية، علشان الغدا هيتأخر",1,"","f","كان 8:30"],
+["11:05 ص","11:55 ص","مترو لأوديبا: خط توإي أساكوسا لشيمباشي، وبعدين يوريكاموميه لمحطة Daiba",1,"حوالي 50 دقيقة من الباب للباب، وحوالي 550 ين للفرد","f","كان المركب الفضائي، واتلغى بطلبك. ما كانش محجوز"],
+["11:55 ص","4:10 م","وقت حر",1,""],
+["4:10 م","4:45 م","غروب على Rainbow Bridge من شط أوديبا",1,"الشمس بتغيب 4:37"],
+["4:45 م","5:30 م","DiverCity: محل Gundam Base في الدور السابع",1,"","f","كان تمثال الجاندام الكبير، وده اتشال من 31 أغسطس 2026"],
+["5:30 م","7:00 م","عشا جوّه DiverCity",1,"Sojibo سوبا في الدور السادس، وموقع المول كاتب إنه حلال. تنفع تبقى سوبا رأس السنة بدري يوم"],
+["7:00 م","7:45 م","رجوع: يوريكاموميه لشيمباشي وخط توإي أساكوسا",1,"حوالي 45 دقيقة"]],
+ef:2,cr:2,cn:"كوميكيت لسه شغال في Big Sight جنب أوديبا، فيوريكاموميه ممكن يبقى زحمة",h:[3],k:"",s:"أوديبا",t:"أوديبا: وقت حر، والغروب على Rainbow Bridge",x:{t:"شمس",h:10,l:2,p:15},
+b:["كوميكيت اتلغى بطلبك يوم 24 ديسمبر، ومكانه وقت حر من 11:55 لـ 4:10. ما كانش فيه حاجة اتشرت.","المركب الفضائي اتلغى بطلبك يوم 24 ديسمبر، والرايح بقى بالمترو. ما كانش محجوز، فمفيش حجز اتلغى.","اسحبوا النهارده كاش يكفي لحد 3 يناير، واسألوا محل السوبا عن مواعيد بكرة."],c:11500},
+
+{d:31,w:"الخميس",m:"ديسمبر",e:"اليوم من 9 الصبح لـ 12:30 بعد نص الليل، مجهود متوسط، وفيه راحة 3 ساعات قبل السهرة",
+p:[["9:00 ص","10:00 ص","صحيان وفطار",1,"","f","كان 9:45 علشان معاد 12:00"],
+["10:20 ص","11:05 ص","مترو لبوردرليس: خط توإي أساكوسا لـ Higashi-Ginza، وخط هيبيا لـ Kamiyacho مخرج 5، ومنه تحت الأرض",1,"25 دقيقة قطر و290 ين، ودقيقتين مشي من المخرج"],
+["11:05 ص","11:30 ص","نوصل بدري ونقف في طابور الدخول",1,"لازم تكونوا في الطابور في معاد التذكرة، وفي الزحمة ممكن تستنوا شوية. الفاوتشر في إيميل Klook وفي الأبلكيشن"],
+["11:30 ص","3:15 م","تيم لاب بوردرليس في Azabudai Hills",2,"حوالي 3 ساعات و45 دقيقة جوّه. أرضيات مرايات فالبنطلون أحسن، ومن غير رجوع بعد الخروج. فيه EN Tea House جوّه لو جعتوا","f","اتحجز على Klook لمعاد 11:30 لاتنين، يوم 24 الساعة 12:57 بعد نص الليل بتوقيت القاهرة. كان 12:00 لـ 2:15"],
+["3:15 م","4:00 م","غدا متأخر في Azabudai Hills",1,""],
+["4:05 م","4:30 م","خط هيبيا مباشر من Kamiyacho لأكيهابارا",1,"حوالي 20 دقيقة (تقدير)"],
+["4:30 م","5:45 م","أكيهابارا: محلات الأنيمي والمانجا والأركيد",2,"Yodobashi فاتح لحد 9. الباقي بيقفل 7 أو 8 حسب مواعيد السنة اللي فاتت","f","كانت ساعة ونص من 3:45، واتقصّرت ربع ساعة علشان بوردرليس"],
+["أوبشن إضافي","","كاري باللحمة البانيه في CoCo Ichibanya الحلال، جنب مخرج Showa-dori في محطة أكيهابارا",1,"لو جعتوا وانتو في أكيهابارا، ومش بدل حاجة. 3 دقايق مشي من البوابة الوسطانية لـ JR. الفرع ده حلال من غير خنزير ولا كحول، والكاتسو فراخ بحوالي 1,000 ين. الفروع العادية الكاتسو فيها خنزير. دليل تشيودا السياحي كاتب من 10 الصبح لـ 11:30 بالليل ومفيش أجازات","c","https://www.instagram.com/cocoichi_official/"],
+["5:45 م","6:00 م","مشي من أكيهابارا لسوق أميوكو في أوينو",1,"حوالي 15 دقيقة (تقدير)"],
+["6:00 م","6:35 م","OS Drug أوينو: سكين كير وأدوية",2,"من 10 لـ 7:45، كاش بس ومن غير تاكس فري. السوق النهارده في أزحم يوم في السنة. مواعيد آخر السنة ما اتشيّكتش"],
+["6:35 م","6:55 م","رجوع أساكوسا بخط جينزا من محطة Ueno",1,"5 دقايق قطر"],
+["7:00 م","8:00 م","سوبا توشيكوشي في أساكوسا",1,"شوربة السوبا في العادة فيها ميرين","r","خطر: مفيش محل سوبا في أساكوسا مواعيده يوم 31 متأكدة، وبيقفلوا بدري لما الأكل يخلص. كلوا بدري، والكونبيني بيبيع سوبا جاهزة"],
+["8:15 م","11:15 م","راحة ونوم خفيف في الفندق",1,"","f","كانت 3 ساعات ونص من 7:45، وقبلها ساعتين بس"],
+["11:30 م","12:15 ص","نقف عند كاميناريمون ونسمع الجرس",2,"الجرس بيدقه أعضاء جمعية المعبد 108 مرة من 12، والناس بتسمع بس","f","كان مكتوب طابور وجرس مع بعض، ودول حاجتين في مكانين"],
+["12:30 ص","","الفندق",1,"دقيقتين مشي. الشوارع حوالين البوابة مقفولة للعربيات"]],
+ef:2,cr:3,cn:"بوردرليس وأكيهابارا وأميوكو زحمة آخر السنة، وكاميناريمون بالليل زحمة جدًا",h:[3,13],k:"lab",s:"بوردرليس وليلة رأس السنة",t:"تيم لاب بوردرليس وأكيهابارا، وليلة رأس السنة جنب سينسوجي",x:{t:"شمس وشوية غيم، وليل ساقع",h:9,l:1,p:15},
+b:["بوردرليس اتحجز لمعاد 11:30، والتذكرة صالحة في يومها ومعادها بس. الزيارة حوالي 3 ساعات و45 دقيقة. لو عايزين 4 ساعات ونص، أكيهابارا تبقى 45 دقيقة بس.","بوردرليس وبلانتس متشابهين في الفكرة ومختلفين في القاعات. الاتنين مع بعض 22,800 ين.","نص الليل اتقرر: فرجة من عند كاميناريمون والرجوع 12:30. طابور القاعة الرئيسية بياخد من ساعة لـ 3 ساعات في برد 1 لـ 3 درجات، ومش في البرنامج.","الطابور والجرس والدعاء في المعبد كلها اختيارية، وانتو أدرى باللي يناسبكم.","OS Drug هنا لأنه جنب أكيهابارا، ومفيش شراء يوم السفر. خدوا كاش. جزم Big-B في أوينو مش النهارده: قافل الخميس ومن 31 لـ 2 يناير.","البسوا أتقل حاجة عندكم بالليل، ومعاها كايرو."],c:21000},
+
+{d:1,w:"الجمعة",m:"يناير",e:"اليوم من 12 الضهر لـ 8 بالليل، مجهود خفيف",
+p:[["12:00 م","1:00 م","صحيان وفطار خفيف، علشان الغدا 2:30",1,"","f","كان 10:15"],
+["1:00 م","2:00 م","راحة في الفندق",1,""],
+["2:00 م","2:25 م","خط توإي أساكوسا محطة واحدة من Asakusa لـ Oshiage، أو مشي 20 دقيقة",1,"3 دقايق قطر. محطة أساكوسا زحمة النهارده","f","كان مترو لمشوار الصبح، وبعدها مترو 38 دقيقة لسكاي تري"],
+["2:30 م","3:30 م","غدا في سولاماتشي تحت سكاي تري",1,"","f","كان غدا في منطقة تانية، ومطاعمها أغلبها قافل يوم 1"],
+["3:45 م","5:15 م","سكاي تري وقت الغروب",1,"مفتوح من 8 الصبح لـ 10 بالليل. الشمس بتغيب 4:38","r","التذكرة لسه ما اتشرتش. معاد 3:30 أو 4:00 أونلاين، ونفس اليوم أغلى 500 ين"],
+["5:15 م","7:00 م","سولاماتشي وعشا",1,"المطاعم غالبًا من 11 لـ 11، ومواعيد يوم 1 الرسمية ما اتأكدتش"],
+["7:00 م","7:30 م","مشي أو قطر لأساكوسا",1,"20 دقيقة مشي، أو 3 دقايق قطر"],
+["7:30 م","8:00 م","أوبشن: لفة في سينسوجي بعد ما الزحمة تخف",1,"","f","كانت زيارة 11 الصبح في عز الزحمة (طابور ساعة لساعتين)، ومعاها ENGAWA. بالليل الطابور ربع ساعة لنص ساعة"]],
+ef:1,cr:3,cn:"أول يوم زيارات المعابد، ومحطة أساكوسا زحمة. سكاي تري بالمعاد أهدى",h:[4],k:"ny",s:"أول السنة",t:"أول يوم في السنة: صحيان متأخر وسكاي تري وقت الغروب",x:{t:"شمس",h:10,l:0,p:20},
+b:["الصحيان 12 والنزول لسولاماتشي الساعة 2.","شيبويا سكاي قافل النهارده."],sw:[["كافيه ENGAWA في أساكوسا لما ترجعوا: يوم 1 يناير فاتح من 10 لـ 7:30، وعنده شاي وحلويات رأس السنة (اتشيكت في قسم رأس السنة)",""]],c:17400},
+
+{d:2,w:"السبت",m:"يناير",e:"اليوم من 9 الصبح لـ 10:30 بالليل، مجهود متوسط، والصبح وقت حر لحد الغدا. ده يوم الهدايا والشنط",
+
+p:[["9:00 ص","9:45 ص","صحيان وفطار",1,"","f","كان 7:30. الظهور بيتكرر 5 مرات فمفيش داعي"],
+["9:45 ص","12:15 م","وقت حر",1,"","f","كانت تحية الإمبراطور، واتشالت بطلبك"],
+["12:15 م","12:45 م","مترو لمحطة طوكيو: خط جينزا لـ Kanda، وJR يامانوته محطة واحدة",1,"حوالي 25 دقيقة (تقدير)"],
+["12:45 م","1:45 م","غدا رامن نباتي في T's Tantan",1,"جوّه بوابات JR، فمحتاج تذكرة رصيف","f","Ginza Kagari اتشال كاختيار، مواعيده يوم 2 مش متأكدة"],
+["1:45 م","2:15 م","مشي لجينزا",1,""],
+["2:15 م","4:00 م","أوكازيون Ginza Mitsukoshi، وItoya، وUniqlo",2,"Mitsukoshi وItoya بيقفلوا 6. أكياس الحظ بتتباع من 10 الصبح، فممكن تكون خلصت. فيه قهوة جوّه لو تعبتوا. Matsuya وGINZA SIX قافلين يوم 2","f","كان لحد 4:45، واتقصّر علشان الهدايا تتشرى النهارده"],
+["4:00 م","4:25 م","خط جينزا لأساكوسا",1,""],
+["4:30 م","5:45 م","هدايا من شارع ناكاميسي، وسكين كير وصيدلية من Matsumoto Kiyoshi في كاميناريمون جنب الفندق",2,"زحمة زيارات رأس السنة. محلات ناكاميسي في العادة بتقفل حوالي 7 (تقدير). Matsumoto Kiyoshi من 10 لـ 7، ومواعيد العيد ما اتشيّكتش","f","الهدايا كانت يوم 3، يوم السفر. Matsumoto Kiyoshi اتضاف بطلبك"],
+["5:45 م","6:00 م","نحط الهدايا في الفندق",1,""],
+["6:00 م","7:45 م","عشا الوداع في PANGA: ياكينيكو واجيو حلال في أساكوسا",1,"لسه ما اتحجزش. موقعهم كاتب كل يوم من 5 لـ 10:30 بالليل، ومفيش كلام عن يوم 2 بالذات. اختاروا الياكينيكو مش السوكي ياكي، لأن كورس السوكي ياكي فيه موس بيض. الكورس من 12,000 لـ 17,000 ين للفرد، والخدمة برّه السعر"],
+["7:45 م","9:00 م","Don Quijote أساكوسا: شنطتين سفر وباقي الهدايا",2,"فاتح 24 ساعة. المقاس المسموح 158 سم و23 كيلو","f","الهدايا كانت يوم 3، والشنط كانت من سوق أوينو يوم 31"],
+["9:00 م","10:30 م","تجهيز الشنط وقفلها، والهدايا كلها جوّه",1,"مشتريات التاكس فري ووصولاتها في شنطة واحدة، علشان جمارك المطار"]],
+ef:2,cr:3,cn:"أوكازيونات جينزا، وزحمة زيارات رأس السنة في ناكاميسي",h:[5],k:"ny",s:"الأوكازيون والهدايا",t:"أوكازيون أول السنة والهدايا",x:{t:"شمس",h:11,l:1,p:25},
+b:["تحية الإمبراطور اتشالت بطلبك يوم 24 ديسمبر، والصبح بقى وقت حر لحد الغدا.","الهدايا كلها النهارده، علشان يوم السفر ما فيهوش شراء ولا شنط مفتوحة.","Matsuya أساكوسا جنب الفندق بيفتح يوم 2 من 10 الصبح، لو عايزين أوكازيون أو هدايا من غير مشوار."],sw:[["نينجيو ياكي (كيك صغير محشي فول أحمر)، وتاياكي (سمكة محشية كاسترد أو فول أحمر)، ودانجو (كور أرز على سيخ) في شارع ناكاميسي وانتو بتجيبوا الهدايا","مواعيد المحلات في العيد ما اتشيكتش"],["جيلاتو ماتشا في Suzukien، Asakusa 3-4-3، حوالي 10 دقايق مشي من ناكاميسي (تقدير): 7 درجات ماتشا من 390 ين، وكاش بس. بيقفل 5 (حسب Tokyo Cheapo)، فروحوا أول ما توصلوا 4:30","مواعيد العيد ما اتأكدتش"],["دايفوكو بالفراولة من قسم الحلويات اليابانية في الدور الأرضي لـ Mitsukoshi جينزا وانتو في الأوكازيون. Mitsukoshi فاتح يوم 2 من 10 لـ 6 (اتشيك)، وإن الدايفوكو بالفراولة موجود تقدير",""]],c:27100},
+
+{d:3,w:"الأحد",m:"يناير",e:"اليوم من 8:30 الصبح لحد الطيارة 8:30 بالليل، الصبح خفيف والمجهود مع الشنط متوسط، ومفيش شراء",
+a:[["خطر","4 شنط 23 كيلو في قطر عادي من غير رفوف شنط. وشوارع كاميناريمون السنة اللي فاتت كانت مقفولة للعربيات من 9:30 الصبح لـ 7 بالليل، فالتاكسي مش هيوصل لباب الفندق. المشي للمحطة دقيقتين، والأسانسير في مخرج A2b."]],
+p:[["8:30 ص","9:30 ص","صحيان وفطار",1,"الشنط مقفولة من امبارح"],
+["9:30 ص","10:00 ص","تشيك أوت ونسيب الشنط في الريسبشن",1,"حفظ الشنط لنفس اليوم سياسة APA","f","كان مكتوب إنه مش متأكد"],
+["10:00 ص","12:45 م","وقت فاضي: ساعتين و45 دقيقة، ومفيش حاجة متحطوطة فيه",1,"لو حسبتوا الغدا والقهوة اللي بعده، الوقت كله بتاعكم لحد 2:50 لما تاخدوا الشنط، يعني حوالي 4 ساعات و50 دقيقة. مفيش شراء النهارده","f","كان متحف طوكيو الوطني والمترو بتاعه من 10:05 لـ 12:45، واتشال بطلبك"],
+["12:45 م","1:45 م","غدا جنب الفندق",1,""],
+["1:45 م","2:45 م","قهوة وراحة",1,""],
+["2:50 م","3:25 م","ناخد الشنط ونمشي لمحطة توإي أساكوسا",2,""],
+["3:41 م","4:40 م","قطر المطار المباشر لناريتا مبنى 1",1,"المباشر في جدول الإجازة: 3:03 و3:41 و4:23 و5:01","f","كان قطر 4:00، وده مش موجود"],
+["4:45 م","5:30 م","جمارك التاكس فري قبل وزن الشنط",2,"بتمسحوا الباسبور والمشتريات في إيدكم، والفلوس بترجع بعدين","f","خطوة جديدة من نوفمبر 2026 وما كانتش في البرنامج"],
+["5:30 م","7:30 م","تشيك إن، وأمن، وجوازات، وأكل",2,"الكاونتر بيقفل 7:30. المطاعم بعد الجوازات بتقفل من 8:30"],
+["8:30 م","","إقلاع الطيارة، ونوصل القاهرة 4 يناير 3:20 الفجر",1,""]],
+ef:2,cr:2,cn:"الصبح فاضي، والمطار عادي",h:[9],k:"fly",s:"الرجوع",t:"صبح فاضي، وبعدين المطار",x:{t:"شمس",h:12,l:2,p:15},
+b:["مفيش شراء النهارده ولا مكان فاضي في الشنط. الهدايا كلها اتشرت يوم 2.","لو فاتكم قطر 3:41، اللي بعده 4:23 ويوصل حوالي 5:20، وده لسه آمن.","لو المشتريات التاكس فري في شنطة اتوزنت قبل ما الجمارك تشوفها، الاسترجاع بيروح."],c:9000}
+];
+D.sort((a,b)=>(a.m==="ديسمبر"?a.d:a.d+31)-(b.m==="ديسمبر"?b.d:b.d+31));
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const anc=x=>(x.m==="ديسمبر"?"dec":"jan")+x.d;
+const reds=x=>(x.a?x.a.length:0)+x.p.filter(r=>r[5]==="r").length;
+const yen=n=>"¥"+n.toLocaleString("en");
+const egp=n=>Math.round(n*R).toLocaleString("en");
+const SHOP=[["تسوّق في جينزا","fm"],["Gundam Base","m"],["أكيهابارا: محلات","m"],["OS Drug","f"],["@cosme","f"],["شارع تاكيشيتا","f"],["شيبويا باركو","fm"],["أوكازيون Ginza Mitsukoshi","fm"],["هدايا من شارع ناكاميسي","fm"],["Don Quijote","fm"]];
+const isTr=t=>/^(مترو|قطر|خط |مواصلات|تاكسي|أتوبيس|JR|يوريكاموميه|المشوار|رجوع)/.test(t)||/إينودين|ونرجع أساكوسا/.test(t);
+const SV=b=>`<svg class="si" viewBox="0 0 16 16" aria-hidden="true">${b}</svg>`;
+const I={bag:SV('<path fill-rule="evenodd" d="M5 5V4a3 3 0 0 1 6 0v1h3l-1 10.5H3L2 5zM6.5 5h3V4a1.5 1.5 0 0 0-3 0z"/>'),
+f:SV('<g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="8" cy="5.5" r="4"/><path d="M8 9.5V15.5M5.5 12.8h5"/></g>'),
+m:SV('<g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="9.8" r="4.2"/><path d="M9.2 6.8 14.5 1.5M10.2 1.5h4.3v4.3"/></g>'),
+tr:SV('<path fill-rule="evenodd" d="M4 1h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2zM4 3v4h8V3zM5 9.5a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm6 0a1 1 0 1 0 0 2 1 1 0 0 0 0-2zM4 13h1.8L4 16H2.2zm6.2 0H12l1.8 3H12z"/>'),
+ok:SV('<path fill-rule="evenodd" d="M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0zM4.5 8.2l1.1-1.1L7 8.5l3.4-3.4 1.1 1.1L7 10.7z"/>'),
+no:SV('<path fill-rule="evenodd" d="M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0zM5.2 4.1 8 6.9l2.8-2.8 1.1 1.1L9.1 8l2.8 2.8-1.1 1.1L8 9.1l-2.8 2.8-1.1-1.1L6.9 8 4.1 5.2z"/>'),
+sw:SV('<rect x="7.4" y="0" width="1.2" height="16"/><circle cx="8" cy="3.2" r="2.6"/><circle cx="8" cy="7.9" r="2.6"/><circle cx="8" cy="12.6" r="2.6"/>')};
+const EW=["","خفيف","متوسط","تقيل"],EC=["","var(--fix)","var(--gold)","var(--red)"];
+const EF=n=>`<span class="efi" role="img" title="مجهود ${EW[n]}" aria-label="مجهود ${EW[n]}"><svg class="si" viewBox="0 0 16 16" aria-hidden="true" style="width:1.15em;height:1.15em">${[[1,10,5],[6.2,6,9],[11.4,2,13]].map((b,k)=>`<rect x="${b[0]}" y="${b[1]}" width="3.6" height="${b[2]}" rx="1" style="fill:${k<n?EC[n]:"var(--mut)"};opacity:${k<n?1:.3}"/>`).join("")}</svg></span>`;
+I.e1=EF(1);I.e2=EF(2);I.e3=EF(3);
+document.querySelectorAll("[data-ic]").forEach(e=>e.innerHTML=I[e.dataset.ic]);
+const icons=t=>{let s="";const m=SHOP.find(a=>t.includes(a[0]));if(m){s+=`<span class="ic" title="تسوّق">${I.bag}</span>`;if(m[1].includes("f"))s+=`<span class="ic" title="حريمي">${I.f}</span>`;if(m[1].includes("m"))s+=`<span class="ic" title="رجالي">${I.m}</span>`;}return s?s+" ":"";};
+const BK=["إقلاع الطيارة","تاكسي Booking المحجوز","تشيك إن في الفندق","تيم لاب بلانتس","طابور البوابة","استوديو هاري بوتر","تيم لاب بوردرليس في","إقلاع الطيارة"],NB=["سكاي تري وقت الغروب","عشا الوداع"];
+const pill=(c,t)=>`<span style="display:inline-block;border:1px solid ${c};color:${c};border-radius:99px;padding:0 7px;font-size:.78em;font-weight:700;vertical-align:middle">${t}</span>`;
+const BKB=pill("var(--mut)",I.ok+" محجوز"),NBB=pill("var(--mut)",I.no+" مش محجوز");
+const isBk=t=>BK.some(k=>t.includes(k));
+const bkTag=t=>isBk(t)?BKB+" ":NB.some(k=>t.includes(k))?NBB+" ":"";
+document.getElementById("strip").innerHTML=D.map(x=>`<a class="d ${x.k}" href="#${anc(x)}"><small>${esc(x.w)}</small><strong>${x.d}</strong><span>${esc(x.s)}</span>${reds(x)?`<span class="dot" title="حاجات حمرا">${reds(x)}</span>`:""}</a>`).join("")+`<a class="d fly" href="#checked"><small>الاثنين</small><strong>4</strong><span>القاهرة الفجر</span></a>`;
+const CO={
+dec24:[["آخر تجهيز","f"],["المشوار لمطار","u:مش محسوب"],["تشيك إن، والأمن","f"],["استنوا عند البوابة","f"],["إقلاع الطيارة","p"]],
+dec25:[["نوصل ناريتا","f"],["نغيّر حوالي","f"],["تاكسي Booking","f"],["تشيك إن في الفندق","p"],["عشا من الكونبيني","e:¥2,000"],["ناموا","f"],["نوم","f"]],
+dec26:[["صحيان وفطار","e:¥1,500"],["مترو لـ Shin-Toyosu","n:¥800"],["تيم لاب بلانتس","p"],["غدا سمك","e:¥4,000"],["قطر لجينزا","e:¥800"],["ناخد رقم انتظار","f"],["تسوّق في جينزا","b"],["عشا سوشي","e:¥8,000"],["خط جينزا مباشر","e:¥420"]],
+dec27:[["صحيان وفطار","e:¥1,000"],["قطر لكاماكورا","n:¥2,260"],["أتوبيس من الموقف","e:¥400"],["هوكوكوجي",["n:دخول ¥800","n:شاي ¥1,200"]],["أتوبيس رجوع","e:¥400"],["غدا في شارع كوماتشي","e:¥3,000"],["قطر إينودين 3 محطات","e:¥400"],["بوذا الكبير","e:¥600"],["معبد هاسيديرا","e:¥800"],["قطر إينودين من Hase","e:¥400"],["قطر ليوكوهاما","n:¥880"],["تلفريك","n:¥2,000"],["ميناتو ميراي","f"],["رجوع أساكوسا","e:¥1,300"],["مترو Minatomirai","e:¥400"],["عشا في الحي الصيني","e:¥5,000"],["الفندق","f"],["نوم","f"]],
+dec28:[["صحيان وفطار سريع","e:¥1,000"],["مواصلات: خط توإي","n:¥1,678"],["طابور البوابة","p:التذاكر مدفوعة"],["أول ما تدخلوا","n:Frozen ¥5,000"],["Raging Spirits","f"],["Premier Access لـ Rapunzel",["n:Rapunzel ¥4,000","f:Sindbad ببلاش"]],["Fantasy Springs",["p:اتدفع","n:Indiana Jones ¥3,000"]],["Indiana Jones بالحجز",["n:Toy Story ¥4,000","f:القطر ببلاش"]],["غدا في Restaurant Sakura",["e:غدا ¥5,800","n:Tower of Terror ¥3,000"]],["قعدة في مكان دافي","n:Soaring ¥5,000"],["Toy Story Mania وبعدها",["p:اتدفع","n:Journey ¥4,000"]],["Soaring بالحجز","p:اتدفع"],["20,000 Leagues",["f:ببلاش","p:Journey اتدفع"]],["عشا بدري في Casbah","e:¥3,400 لـ ¥4,000"],["Venetian Gondolas","f"],["ناخد مكان","f"],["عرض Believe","f"],["نطلع بعد العرض","n:¥1,678"]],
+dec29:[["صحيان وفطار","e:¥1,500"],["مواصلات لـ Toshimaen","e:¥1,300"],["مشي دقيقتين","f"],["استوديو هاري بوتر","p"],["مواصلات لهاراجوكو","e:¥900"],["@cosme","b"],["شارع تاكيشيتا","b"],["JR محطة واحدة",["e:¥300","f:أو مشي ببلاش"]],["تقاطع شيبويا","f"],["شيبويا باركو","b"],["عشا في شيبويا","e:¥8,000"],["خط جينزا مباشر","e:¥520"]],
+dec30:[["صحيان وفطار","e:¥1,500"],["مترو لأوديبا","e:¥1,100"],["وقت حر","f"],["غروب على Rainbow","f"],["DiverCity: محل","b"],["عشا جوّه DiverCity","e:¥3,000"],["رجوع: يوريكاموميه","e:¥1,100"]],
+dec31:[["صحيان وفطار","e:¥1,500"],["مترو لبوردرليس","n:¥580"],["نوصل بدري","f"],["تيم لاب بوردرليس","p"],["غدا متأخر","e:¥4,000"],["خط هيبيا مباشر","e:¥420"],["أكيهابارا: محلات","b"],["كاري باللحمة البانيه","e:¥2,000"],["مشي من أكيهابارا","f"],["OS Drug","b"],["رجوع أساكوسا بخط جينزا","e:¥360"],["سوبا توشيكوشي","e:¥3,000"],["راحة ونوم","f"],["نقف عند كاميناريمون","f"],["الفندق","f"]],
+jan1:[["صحيان وفطار","e:¥1,500"],["راحة في الفندق","f"],["خط توإي أساكوسا محطة",["e:¥360","f:أو مشي ببلاش"]],["غدا في سولاماتشي","e:¥4,000"],["سكاي تري وقت","u"],["سولاماتشي وعشا","e:¥5,000"],["مشي أو قطر",["f:مشي ببلاش","e:قطر ¥360"]],["أوبشن: لفة في سينسوجي","f"]],
+jan2:[["صحيان وفطار","e:¥1,500"],["وقت حر","f"],["مترو لمحطة طوكيو","e:¥420"],["غدا رامن نباتي","e:¥2,600"],["مشي لجينزا","f"],["أوكازيون Ginza Mitsukoshi","b"],["خط جينزا لأساكوسا","e:¥420"],["هدايا من شارع ناكاميسي","b"],["نحط الهدايا","f"],["عشا الوداع","e:¥24,000 لـ ¥34,000"],["Don Quijote أساكوسا",["e:الشنطتين ¥20,000","b:الهدايا حسب المشتريات"]],["تجهيز الشنط","f"]],
+jan3:[["صحيان وفطار","e:¥1,500"],["تشيك أوت","f"],["وقت فاضي","f"],["غدا جنب الفندق","e:¥3,000"],["قهوة وراحة","e:¥1,500"],["ناخد الشنط","f"],["قطر المطار المباشر",["u:السعر مش معروف","p:من رصيد السويكا"]],["جمارك التاكس فري","f"],["تشيك إن، وأمن","e:أكل ¥3,000"],["إقلاع الطيارة","p"]]};
+const CD={f:"f:ببلاش",b:"b:حسب المشتريات",p:"p:مدفوع"};
+const chip=s=>{s=CD[s]||s;const t=s[0],v=s.slice(2);if(t!=="n"&&t!=="e")return "";const m=v.match(/¥[\d,]+(\s*لـ\s*¥[\d,]+)?/);return m?`<span class="chip c-${t}">${t==="e"?"~":""}${esc(m[0])}</span>`:"";};
+const costT=(a,t)=>{const c=(CO[a]||[]).find(k=>t.includes(k[0]));const mm=ml(t);const h=c?[].concat(c[1]).filter(v=>!(typeof v==="string"&&v[0]==="e"&&(mm||v.includes("أكل")))).map(chip).join(""):"";return h?`<span class="pr chips">${h}</span>`:"";};
+
+const FOOD="food.html";
+const MLS=[["عشا من الكونبيني جنب الفندق","وجبة",""],["صحيان وفطار على مهلكم","وجبة","",0,["صحيان","",null]],["غدا سمك في Senkyaku Banrai","وجبة",""],["عشا سوشي لو الرقم جه","وجبة",""],["صحيان وفطار من الكونبيني","وجبة","",0,["صحيان","",null]],["غدا في شارع كوماتشي","وجبة",""],["عشا في الحي الصيني","وجبة",""],["صحيان وفطار سريع من الكونبيني","وجبة","سريعة",0,["صحيان","",null]],["غدا في Restaurant Sakura","وجبة","اشتروا Premier Access لـ Tower of Terror حوالي 1:15"],["قعدة في مكان دافي","بريك قهوة",null],["عشا بدري في Casbah","وجبة",""],["صحيان وفطار جنب الفندق","وجبة","",0,["صحيان","",null]],["عشا في شيبويا","وجبة",""],["صحيان وفطار تقيل شوية","وجبة","تقيلة شوية، علشان الغدا هيتأخر",0,["صحيان","",null]],["غدا خفيف جوّه Big Sight","وجبة",""],["عشا جوّه DiverCity","وجبة",""],["غدا متأخر في Azabudai Hills","وجبة",""],["سوبا توشيكوشي في أساكوسا","وجبة",""],["صحيان وفطار خفيف","وجبة","خفيفة، علشان الغدا 2:30",0,["صحيان","",null]],["غدا في سولاماتشي","وجبة",""],["سولاماتشي وعشا","وجبة","",0,["سولاماتشي","6:00 م",""]],["غدا رامن نباتي في T's Tantan","وجبة",""],["غدا جنب الفندق","وجبة",""],["قهوة وراحة","بريك قهوة",""],["صحيان وفطار","وجبة","",1,["صحيان","",null]]];
+const ml=t=>{const m=MLS.find(k=>k[3]?t===k[0]:t.includes(k[0]));return m?[m[1],m[2],m[4]]:null;};
+const row=(r,h,a)=>{const M=ml(r[2]);if(M&&M[2]){const S=M[2];return rowX([r[0],S[1],S[0],r[3],S[2]===null?r[4]:S[2]],h,a,null)+rowX([S[1]||r[0],r[1],r[2],1,M[1]===null?"":M[1],r[5],r[6]],false,a,[M[0],null]);}return rowX(r,h,a,M);};
+const rowX=(r,h,a,M)=>{const nt=M&&M[1]!==null?M[1]:r[4];return `<li class="${r[5]==="r"?"r":""}${h?" h":""}"><div class="tc"><b class="tm">${esc(r[0])}</b>${r[1]?`<span class="tt">– ${esc(r[1])}</span>`:""}${isTr(r[2])?`<span title="مواصلات">${I.tr}</span>`:""}${costT(a,r[2])}</div><div class="rc">${icons(r[2])}${M?`<a href="${FOOD}#${a}" style="font-weight:700;color:#c2410c;text-decoration:underline">${esc(M[0])}</a>`:h?`<b class="mn">${esc(r[2])}</b><span class="mtag">الحدث الأساسي</span>`:esc(r[2])} ${bkTag(r[2])}${EF(r[3])}${nt?` <span class="small">${esc(nt)}</span>`:""}${r[5]==="r"?`<span class="rn">${esc(r[6])}</span>`:""}${r[5]==="c"?` <a class="ck" href="${esc(r[6])}" target="_blank" rel="noopener noreferrer">Check</a>`:""}${r[7]?document.getElementById(r[7]).innerHTML:""}</div></li>`;};
+document.getElementById("daylist").innerHTML=D.map(x=>`<article class="day ${x.k}" id="${anc(x)}"><div class="dt"><strong>${x.d}</strong><small>${esc(x.w)}، ${esc(x.m)}</small></div><div><h3>${esc(x.t)}${x.p.some(r=>isBk(r[2]))?" "+BKB:""}</h3>${x.ef?`<div class="lvl"><span class="ef e${x.ef}">مجهود اليوم ${["","خفيف","متوسط","تقيل"][x.ef]}</span><span class="ef e${x.cr}">الزحمة ${["","خفيفة","متوسطة","عالية"][x.cr]}</span><span class="small">${esc(x.cn)}</span></div>`:""}${x.x?`<div class="wx${x.x.bad?" bad":""}">${esc(x.x.t)} · ${x.x.h}° / ${x.x.l}° · احتمال المطر ${x.x.p}%</div>`:""}${(x.a||[]).map(a=>`<div class="alert"><b>${esc(a[0])}:</b> ${esc(a[1])}</div>`).join("")}${x.pre?document.getElementById("pre24").innerHTML:""}${(e=>e?e.innerHTML:"")(document.getElementById("todo-"+anc(x)))}${(e=>e?e.innerHTML.replace("{bag}",I.bag):"")(document.getElementById("shop-"+anc(x)))}<div class="sch"><div class="sumd">${esc(x.e)}</div><ol>${x.p.map((r,i)=>row(r,(x.h||[]).includes(i),anc(x))).join("")}</ol></div>${x.sw?`<div class="small" style="margin-top:8px"><b>${I.sw} حلو في الطريق، اختياري ومن غير ما يغيّر المواعيد:</b><ul>${x.sw.map(s=>`<li>${esc(s[0])}${s[1]?` <span style="color:#d0453a;font-weight:700">${esc(s[1])}</span>`:""}</li>`).join("")}<li>الحلويات اللي فيها جيلي أو موس ممكن يبقى فيها جيلاتين خنزير، والكلمة على الملصق ゼラチン.</li></ul></div>`:""}<details><summary>تفاصيل وملاحظات اليوم</summary><ul>${x.b.map(b=>`<li>${esc(b)}</li>`).join("")}</ul></details>${x.c?`<div class="pr chips" style="margin-top:10px"><span class="chip">مصروف اليوم ${yen(x.c)}</span><span class="chip">${egp(x.c)} جنيه</span></div>`:""}</div></article>`).join("");
+const mx=Math.max(...D.map(x=>x.c)),tot=D.reduce((s,x)=>s+x.c,0);
+document.getElementById("bars").innerHTML=D.filter(x=>x.c).map(x=>`<div class="bar ${x.k}"><span>${x.d} ${esc(x.m)}، ${esc(x.s)}</span><div class="t"><i style="width:${(x.c/mx*100).toFixed(1)}%"></i></div><span class="v">${yen(x.c)} · ${egp(x.c)} ج</span></div>`).join("");
+document.getElementById("daysum").textContent="حوالي "+yen(tot)+"، يعني "+egp(tot)+" جنيه";
+document.getElementById("daysbig").textContent=yen(tot);
+document.getElementById("daysegp").textContent="الأيام، حوالي "+egp(tot)+" ج";
+const pb=document.getElementById("prbtn");pb.onclick=()=>{const off=document.body.classList.toggle("nopr");pb.textContent=off?"إظهار الأسعار":"إخفاء الأسعار";pb.setAttribute("aria-pressed",String(!off));};
+}
+</script>
+<script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{})</script></body>
+</html>

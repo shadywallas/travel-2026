@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head><meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أكل طوكيو يوم بيوم</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#10131a);--ink:light-dark(#15171c,#eceef2);--mut:light-dark(#5b606b,#a7adb8);--red:light-dark(#d8361f,#ff6a52);--ai:light-dark(#1f3a68,#8fb0e6);--aibg:light-dark(#1f3a68,#162746);--line:light-dark(#e4e6ea,#2a2f3a);--soft:light-dark(#f3f5f8,#181c25);--fix:light-dark(#1d7a46,#6fd39b);--gold:light-dark(#b07a12,#e3b44c);--or:#c2410c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans Arabic",system-ui,sans-serif}
+h1,h2,h3{font-family:"Noto Kufi Arabic","IBM Plex Sans Arabic",sans-serif;line-height:1.25;margin:0}
+.w{max-width:1100px;margin:0 auto;padding:0 16px}
+header{background:var(--aibg);color:#fff;padding:26px 0 18px}
+header h1{font-size:clamp(28px,6vw,42px)}
+header p{margin:8px 0 0;color:#dfe6f3}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 0}
+.row{display:flex;gap:6px;overflow-x:auto;padding:2px 0}
+.row+.row{margin-top:6px}
+.btn{flex:none;padding:7px 14px;border-radius:99px;border:1.5px solid var(--line);background:var(--soft);color:var(--ink);font:inherit;font-size:15px;font-weight:600;cursor:pointer;text-decoration:none}
+.btn[aria-pressed=true]{background:var(--ai);border-color:var(--ai);color:#fff}
+.dl{flex:none;padding:5px 11px;border-radius:10px;border:1px solid var(--line);text-decoration:none;color:var(--ink);font-size:14px;text-align:center;line-height:1.2}
+.dl b{display:block;font-size:19px;font-family:"Noto Kufi Arabic",sans-serif}
+.dh{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px;margin-bottom:6px}
+.dh h2{font-size:26px;color:var(--ai)}
+.slots{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 12px}
+.slot{font-size:14px;padding:3px 10px;border-radius:8px;background:var(--soft);border:1px solid var(--line)}
+.slot b{color:var(--or)}
+.area{margin:18px 0 4px;font-size:17px;font-weight:700;display:flex;gap:8px;align-items:center}
+.area small{font-weight:400;color:var(--mut);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:10px}
+.card{border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:var(--bg);display:flex;flex-direction:column;gap:6px}
+.card.pick{border:2px solid var(--or)}
+.card h3{font-size:17px}
+.labs{display:flex;flex-wrap:wrap;gap:5px}
+.l{display:inline-block;font-size:13px;font-weight:700;padding:1px 9px;border-radius:99px;border:1.5px solid var(--line);color:var(--mut);line-height:1.6}
+.l.meal{background:var(--or);border-color:var(--or);color:#fff}
+.l.coffee{background:#6b4423;border-color:#6b4423;color:#fff}
+.l.sweet{background:#a3376b;border-color:#a3376b;color:#fff}
+.l.halal{color:var(--fix);border-color:currentColor}
+.l.ask{color:var(--gold);border-color:currentColor}
+.l.no{color:var(--red);border-color:currentColor}
+.l.pr{background:#c2410c;border-color:#c2410c;color:#fff}
+.l.ok{color:var(--fix);border-color:currentColor}
+.l.unk{color:var(--mut);border-style:dashed}
+.l.chosen{background:var(--ai);border-color:var(--ai);color:#fff}
+.n{font-size:14px;color:var(--mut)}
+.ck{align-self:flex-start;display:inline-block;padding:3px 16px;border-radius:99px;background:#d8361f;color:#fff;font-weight:700;font-size:14px;text-decoration:none;border:3px dotted #14532d}
+.hide{display:none!important}
+details.day{border-bottom:1px solid var(--line)}
+details.day{scroll-margin-top:110px}
+details.day>summary{list-style:none;cursor:pointer;padding:14px 0;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+details.day>summary::-webkit-details-marker{display:none}
+details.day>summary h2{font-size:22px;color:var(--ai)}
+details.day>summary .ars{display:flex;flex-wrap:wrap;gap:5px}
+details.day>summary .ars span{font-size:13px;padding:1px 9px;border-radius:99px;background:var(--soft);border:1px solid var(--line)}
+details.day>summary::after{content:"＋";margin-inline-start:auto;font-size:20px;color:var(--mut)}
+details.day[open]>summary::after{content:"－"}
+details.day .body{padding:0 0 18px}
+.empty{color:var(--mut);font-size:14px}
+footer{padding:20px 0 40px;font-size:14px;color:var(--mut)}
+</style>
+</head>
+<body><div role="navigation" aria-label="الصفحات" style="display:flex;flex-wrap:wrap;gap:2px 18px;padding:6px 16px;background:#14161b;font:600 15px/1.5 system-ui,sans-serif"><a href="index.html" style="display:inline-flex;align-items:center;min-height:40px;text-decoration:none;color:#fff">البرنامج</a><a href="food.html" style="display:inline-flex;align-items:center;min-height:40px;text-decoration:none;color:#ffd98a" aria-current=page>الأكل</a><a href="shopping.html" style="display:inline-flex;align-items:center;min-height:40px;text-decoration:none;color:#fff">التسوّق</a><a href="disney.html" style="display:inline-flex;align-items:center;min-height:40px;text-decoration:none;color:#fff">أكل ديزني سي</a></div>
+<header><div class="w">
+<h1>أكل طوكيو يوم بيوم</h1>
+<p>لكل يوم: المناطق اللي البرنامج بيوديكم فيها، والأكل والقهوة اللي فيها. كل الأماكن من غير خنزير أو فيها اختيار من غيره، ومفيش حاجة نيّة في الاختيارات اللي هنا.</p>
+</div></header>
+<div class="bar"><div class="w">
+<div class="row" id="days"></div>
+<div class="row" id="filters">
+<button class="btn" data-f="all" aria-pressed="true">الكل</button>
+<button class="btn" data-f="meal" aria-pressed="false">وجبات</button>
+<button class="btn" data-f="coffee" aria-pressed="false">قهوة وحلو</button>
+<button class="btn" id="hal" aria-pressed="false">حلال بس</button>
+</div>
+</div></div>
+<main class="w" id="list"></main>
+<footer><div class="w">
+<p>الأماكن والمواعيد من البحث يوم 21 لـ 24 ديسمبر. الحلال جاي من مواقع الأكل الحلال ومواقع المطاعم، ومين اللي مدّي الشهادة مش مكتوب في أغلبها. مواعيد أيام العيد من 31 ديسمبر لـ 3 يناير مش متأكدة غير لو مكتوب "اتشيك". ما اتحجزش ولا اتكلم أي مطعم.</p>
+</div></footer>
+<script>
+{
+/* نوع: meal وجبة، coffee قهوة، sweet حلو. h: حلال 1، اسألوا 2. */
+const V={
+asakusa:{n:"أساكوسا",s:"جنب الفندق",v:[
+{t:"PANGA",k:"meal",h:1,p:"¥12,000 لـ ¥17,000 للفرد",o:"كل يوم 5 لـ 10:30 بالليل",x:"ياكينيكو واجيو A5 بتشووه بنفسكم. اختاروا الياكينيكو مش السوكي ياكي، لأن كورسه فيه موس بيض. الخدمة برّه السعر."},
+{t:"Asakusa Imahan",k:"meal",h:0,p:"",o:"",ck:"https://www.instagram.com/asakusaimahan/",x:"سوكي ياكي وشابو شابو واجيو. مش حلال. السوكي ياكي بيتغمس في بيض ني، فاطلبوه من غير بيض أو خدوا الشابو شابو."},
+{t:"Kebab Factory",k:"meal",h:1,p:"",o:"",x:"كباب حلال حسب دليل طوكيو للمسلمين."},
+{t:"Shinjuku-tei Asakusa",k:"meal",h:1,p:"حوالي ¥3,500 للفرد",o:"12 الضهر لـ 9 بالليل كل يوم (من بحث نوفمبر)",x:"رامن واجيو حلال، من غير خنزير ولا كحول."},
+{t:"Asakusa Sushiken",k:"meal",h:1,p:"غدا ¥1,200 لـ ¥2,200",o:"قافل الأربع، يعني 30 ديسمبر (من بحث نوفمبر)",x:"تندون حلال: جمبري وخضار مقلي على رز. السوشي هناك ني، فبلاش منه."},
+{t:"Shunpudou",k:"meal",h:1,p:"حوالي ¥3,500 للفرد",o:"11 الصبح لـ 10 بالليل كل يوم (من بحث نوفمبر)",x:"رامن واجيو ولحمة بانيه حلال، وفيه رامن فراخ أخف. اللحمة البانيه بتيجي في العادة جوّاها حمرا، فاطلبوها مستوية أو خدوا الرامن."},
+{t:"Daikokuya",k:"meal",h:0,p:"من ¥2,300 للفرد",o:"",x:"تندون جمبري مقلي. مش حلال، وكاش بس ومن غير حجز."},
+{t:"كونبيني (7-Eleven وفاميلي مارت ولوسون)",bf:1,k:"meal",h:2,p:"حوالي ¥1,000 للفرد",o:"طول الوقت",ok:1,x:"فطار أو عشا سريع. شوفوا الملصق: 豚 وポーク يعني خنزير."},
+{t:"Coffee Counter Nishiya",bf:1,k:"coffee",p:"",o:"",x:"قهوة في أساكوسا من قايمة القهاوي."},
+{t:"Camera",bf:1,k:"coffee",p:"",o:"",x:"كافيه صغير في أساكوسا من قايمة القهاوي."},
+{t:"ENGAWA Asakusa",k:"coffee",p:"",o:"31: 10 لـ 6. من 1 لـ 3 يناير: 10 لـ 7:30",ok:1,x:"شاي وحلويات رأس السنة."},
+{t:"Suzukien",k:"sweet",p:"من ¥390",o:"بيقفل 5 العصر",x:"جيلاتو ماتشا بـ 7 درجات. كاش بس."},
+{t:"Asakusa Kagetsudo",bf:1,k:"sweet",p:"¥300، أو ¥700 بالآيس كريم",o:"من 10 الصبح لحد ما يخلص",x:"ميلون بان سخن."},
+{t:"Asakusa Umegen",k:"sweet",p:"",o:"",x:"حلويات يابانية حلال بالفول الأحمر والماتشا."}]},
+toyosu:{n:"تويوسو",s:"جنب تيم لاب بلانتس",v:[
+{t:"Senkyaku Banrai",k:"meal",h:2,p:"حوالي ¥2,000 للفرد",o:"المطاعم 10 لـ 10",x:"صالة أكل بحري. فيها سوشي ني، بس فيه تمبورا وسمك مشوي وأرز بالسمك المطبوخ."},
+{t:"Vegan Ramen UZU",k:"meal",h:2,p:"حوالي ¥2,200",o:"",x:"رامن نباتي جوّه أرض تيم لاب بلانتس، لأصحاب التذاكر بس. مش حلال معتمد، والكحول مش معروف."}]},
+ginza:{n:"جينزا",s:"",v:[
+{t:"Saray Ginza",k:"meal",h:1,p:"عشا ¥4,000 لـ ¥5,000 للفرد",o:"5 لـ 11:30 بالليل، والإجازات مش ثابتة (من بحث نوفمبر)",x:"تركي، وصاحبه مسلم، ولحمة حلال بمطبخ حلال لوحده."},
+{t:"Gyumon Halal Ramen Ginza",k:"meal",h:1,p:"حوالي ¥3,000",o:"",x:"رامن واجيو A5 حلال. الكحول مش متأكد."},
+{t:"الدور الأرضي في Mitsukoshi (ديباتشيكا)",k:"meal",h:2,p:"",o:"Mitsukoshi لحد 8 بالليل، ويوم 2 يناير من 10 لـ 6",x:"أكل جاهز سخن وحلويات. السوشي هناك ني، فاختاروا المطبوخ."},
+{t:"A Happy Pancake",k:"sweet",p:"",o:"السبت 10 لـ 8:30، وآخر طلب 7:40",x:"بان كيك سوفليه، والانتظار ممكن ساعتين بطابور على النت."},
+{t:"Café de l'Ambre",k:"coffee",p:"",o:"",x:"قهوة قديمة ومشهورة في جينزا."},
+{t:"Glitch Coffee",k:"coffee",p:"",o:"",x:"قهوة مختصة."}]},
+kamakura:{n:"كاماكورا",s:"شارع كوماتشي",v:[
+{t:"Kamakura Cafeteria",k:"meal",h:1,p:"",o:"",x:"حلال في شارع كوماتشي، حسب مواقع الأكل الحلال."}]},
+yokohama:{n:"يوكوهاما",s:"الحي الصيني",v:[
+{t:"Koukien",k:"meal",h:2,p:"",o:"11 لـ 10 بالليل (من مقال 2022)",x:"تايواني بمنيو نباتي كبير. مش حلال معتمد، وأغلب الحي الصيني خنزير."}]},
+disney:{n:"ديزني سي",s:"مفيش حلال رسمي",v:[
+{t:"Restaurant Sakura",k:"meal",h:2,p:"حوالي ¥2,900 للفرد",o:"",x:"أرز بتمبورا الخضار. الصوصات اليابانية غالبًا فيها ميرين. ترابيزة نفس اليوم من الأبلكيشن."},
+{t:"Casbah Food Court",k:"meal",h:2,p:"¥1,700 لـ ¥2,000 للفرد",o:"",x:"كاري بالنان، فراخ أو لحمة أو خضار. اسألوا لو الصوص فيه خنزير. الطلب من الأبلكيشن."},
+{t:"Zambini Brothers",k:"meal",h:2,p:"بيتزا ¥750، سباجيتي خضار ¥1,200، بيتزا سي فود ¥1,400",o:"",x:"المنيو فيه بروشوتو، فاختاروا من غيره."},
+{t:"Ristorante di Canaletto",k:"meal",h:2,p:"باستا جمبري وكابوريا ¥2,200، بيتزا خضار ¥2,800",o:"",x:"فيه حجز Priority Seating. المنيو فيه بانشيتا ونبيذ."},
+{t:"Horizon Bay",k:"meal",h:2,p:"سي فود مقلي ¥1,480، أو خضار بالرز ¥980",o:"",x:"اسألوا لو الخضار فيها لحمة."}]},
+toshimaen:{n:"استوديو هاري بوتر",s:"Toshimaen",v:[
+{t:"أكل الاستوديو",k:"meal",h:2,p:"",o:"",x:"أماكن أكل جوّه الاستوديو وButterbeer."}]},
+harajuku:{n:"هاراجوكو",s:"",v:[
+{t:"AFURI",k:"meal",h:2,p:"",o:"",x:"رامن يوزو بشوربة فراخ وسمك. اللحمة العادية خنزير، فاطلبوا فراخ أو الرامن النباتي."},
+{t:"Santa Monica Crepes",k:"sweet",p:"",o:"التلات 10 لـ 9:30 بالليل",x:"كريب بكريم كتير. كاش أو Suica."},
+{t:"Higuma Doughnuts",k:"sweet",p:"",o:"",x:"دوناتس من قايمة القهاوي."}]},
+shibuya:{n:"شيبويا",s:"",v:[
+{t:"Gyumon",k:"meal",h:1,p:"حوالي ¥6,500 للفرد",o:"5 لـ 11 بالليل، ومفيش يوم إجازة مكتوب",x:"ياكينيكو بلحمة حلال بتشووها بنفسكم. ده من موقع حجوزات."},
+{t:"Wagyu Steak & Hamburger",k:"meal",h:1,p:"",o:"11 لـ 11 كل يوم",x:"ستيك وبرجر واجيو حلال في دوجنزاكا، الدور الأرضي في Hotel Indigo. بيقدّم كحول."},
+{t:"Ankara",k:"meal",h:2,p:"حوالي ¥4,000 للفرد",o:"",x:"تركي في دوجنزاكا. أصحابه قالوا لموقع Zabihah إن كل الأكل حلال، بس مفيش شهادة، وغالبًا بيقدّم كحول."},
+{t:"Shinjuku-tei Shibuya",k:"meal",h:1,p:"حوالي ¥3,500 للفرد",o:"12 الضهر لـ 9 بالليل كل يوم (من بحث نوفمبر)",x:"رامن واجيو حلال."},
+{t:"Fuglen",k:"coffee",p:"",o:"",x:"قهوة نرويجي من قايمة القهاوي."}]},
+odaiba:{n:"أوديبا",s:"DiverCity وDecks",v:[
+{t:"Sojibo في DiverCity",k:"meal",h:1,p:"حوالي ¥1,500 للفرد",o:"11 الصبح لـ 10 بالليل (من بحث نوفمبر)",x:"سوبا في الدور السادس. عنده شهادة Muslim Friendly من جمعية الحلال اليابانية، والكحول بيتقدّم في كاسات لوحدها."},
+{t:"Trattoria LOGIC في Decks",k:"meal",h:2,p:"حوالي ¥2,000 للفرد",o:"",x:"بيتزا فرن حطب وباستا. مش حلال، فاطلبوا مارجريتا أو سي فود."}]},
+azabudai:{n:"Azabudai Hills",s:"بعد بوردرليس",v:[
+{t:"EN Tea House",k:"coffee",p:"",o:"",x:"شاي جوّه تيم لاب بوردرليس."},
+{t:"مطاعم Azabudai Hills",k:"meal",h:2,p:"",o:"",x:"مطاعم كتير في المبنى. مواعيد يوم 31 ما اتشيكتش."}]},
+akiba:{n:"أكيهابارا",s:"",v:[
+{t:"CoCo Ichibanya الحلال",k:"meal",h:1,p:"حوالي ¥1,000 للفرد",o:"10 الصبح لـ 11:30 بالليل حسب دليل تشيودا",ck:"https://www.instagram.com/cocoichi_official/",x:"كاري بكاتسو فراخ، جنب مخرج Showa-dori. الفرع ده من غير خنزير، والفروع التانية فيها خنزير."}]},
+ueno:{n:"أوينو",s:"سوق أميوكو",v:[
+{t:"Chicken Man",k:"meal",h:1,p:"",o:"",x:"حلال في سوق أميوكو. السوق يوم 31 زحمة جدًا."},
+{t:"Oskar Kebab",k:"meal",h:1,p:"",o:"",x:"كباب حلال في سوق أميوكو."}]},
+solamachi:{n:"سولاماتشي",s:"تحت سكاي تري",v:[
+{t:"مطاعم سولاماتشي",k:"meal",h:2,p:"",o:"غالبًا 11 لـ 11، ويوم 1 ما اتأكدش",x:"مطاعم كتير في المول."}]},
+tokyost:{n:"محطة طوكيو",s:"",v:[
+{t:"T's Tantan",k:"meal",h:2,p:"رامن بالجيوزا ¥1,650",o:"10 لـ 10، وآخر طلب 9:30 (من بحث نوفمبر)",x:"رامن نباتي جوّه بوابات JR، فمحتاجين تذكرة رصيف. بيبيع بيرة."},
+{t:"Soranoiro Nippon",k:"meal",h:2,p:"رامن نباتي ¥1,400",o:"9 الصبح لـ 11 بالليل (من بحث نوفمبر)",x:"في Tokyo Ramen Street. اطلبوا اللي مكتوب عليه vegan بس."},
+{t:"The City Bakery في Gransta",k:"coffee",p:"كرواسون وقهوة حوالي ¥900",o:"7 الصبح لـ 10 بالليل (من بحث نوفمبر)",x:"فيه أطباق بالبيكون، فاختاروا من غيرها."}]},
+narita:{n:"مطار ناريتا",s:"مبنى 1",v:[
+{t:"Kineya Mugimaru",k:"meal",h:1,p:"حوالي ¥1,000",o:"7:30 الصبح لـ 8:30 بالليل (من بحث نوفمبر)",x:"أودون حلال، وموقع المطار كاتب إن المطبخ حلال معتمد. قبل الأمن."},
+{t:"T's TanTan في Tokyo Food Bar",k:"meal",h:2,p:"حوالي ¥1,900",o:"لحد 9 بالليل (من بحث نوفمبر)",x:"نودلز نباتي بعد الأمن."},
+{t:"مطاعم بعد الجوازات",k:"meal",h:2,p:"",o:"بتقفل من 8:30 بالليل",x:"آخر وجبة قبل الطيارة."}]}
+};
+/* الأيام: المواعيد اللي في البرنامج، والمناطق بالترتيب */
+const DAYS=[
+{d:25,w:"الجمعة",m:"ديسمبر",a:[["asakusa",["9:45 م وجبة"]]]},
+{d:26,w:"السبت",m:"ديسمبر",a:[["asakusa",["9:00 ص فطار"],1],["toyosu",["2:15 م وجبة"]],["ginza",["6:00 م وجبة"]]]},
+{d:27,w:"الأحد",m:"ديسمبر",a:[["asakusa",["9:00 ص فطار"],1],["kamakura",["1:00 م وجبة"]],["yokohama",["7:05 م وجبة"]]]},
+{d:28,w:"الاثنين",m:"ديسمبر",a:[["asakusa",["6:30 ص فطار"],1],["disney",["12:35 م وجبة","1:30 م بريك قهوة","5:00 م وجبة"]]]},
+{d:29,w:"الثلاثاء",m:"ديسمبر",a:[["asakusa",["11:00 ص فطار"],1],["toshimaen",["الضهر وجبة جوّه الاستوديو"]],["harajuku",["حلو وانتو ماشيين"]],["shibuya",["8:50 م وجبة"]]]},
+{d:30,w:"الأربعاء",m:"ديسمبر",a:[["asakusa",["9:30 ص فطار"],1],["odaiba",["الغدا في الوقت الفاضي","5:30 م وجبة"]]]},
+{d:31,w:"الخميس",m:"ديسمبر",a:[["azabudai",["3:15 م وجبة"]],["akiba",["لو جعتوا"]],["ueno",["لو جعتوا"]],["asakusa",["9:00 ص فطار","7:00 م وجبة"]]]},
+{d:1,w:"الجمعة",m:"يناير",a:[["asakusa",["12:00 م فطار"],1],["solamachi",["2:30 م وجبة","6:00 م وجبة"]]]},
+{d:2,w:"السبت",m:"يناير",a:[["tokyost",["12:45 م وجبة"]],["ginza",["قهوة وانتو بتتسوّقوا"]],["asakusa",["9:00 ص فطار","6:00 م عشا الوداع في PANGA"]]],pick:"PANGA"},
+{d:3,w:"الأحد",m:"يناير",a:[["asakusa",["8:30 ص فطار","12:45 م وجبة","1:45 م بريك قهوة"]],["narita",["5:30 م وجبة"]]]}];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const anc=x=>(x.m==="ديسمبر"?"dec":"jan")+x.d;
+const KN={meal:"وجبة",coffee:"قهوة",sweet:"حلو"};
+const card=(v,pick)=>{const isP=pick&&v.t===pick;const L=[`<span class="l ${v.k}">${KN[v.k]}</span>`];
+if(isP)L.push('<span class="l chosen">اخترتوه لعشا الوداع، لسه ما اتحجزش</span>');
+if(v.k==="meal")L.push(v.h===1?'<span class="l halal">حلال</span>':v.h===2?'<span class="l ask">مش حلال: اختاروا من غير خنزير</span>':'<span class="l no">مش حلال</span>');
+if(v.p)L.push(`<span class="l pr">${esc(v.p)}</span>`);
+L.push(v.o?`<span class="l ${v.ok?"ok":"unk"}">${esc(v.o)}${v.ok?" · اتشيك":""}</span>`:'<span class="l unk">المواعيد ما اتشيكتش</span>');
+return `<div class="card${isP?" pick":""}" data-k="${v.k==="meal"?"meal":"coffee"}" data-h="${v.h===1?1:0}"><h3>${esc(v.t)}</h3><div class="labs">${L.join("")}</div><div class="n">${esc(v.x)}</div>${v.ck?`<a class="ck" href="${esc(v.ck)}" target="_blank" rel="noopener noreferrer">Check</a>`:""}</div>`;};
+document.getElementById("days").innerHTML=DAYS.map(x=>`<a class="dl" href="#${anc(x)}"><small>${esc(x.w)}</small><b>${x.d}</b></a>`).join("");
+document.getElementById("list").innerHTML=DAYS.map(x=>`<details class="day" id="${anc(x)}"><summary><h2>${x.d} ${esc(x.m)}</h2><span class="n">${esc(x.w)}</span><span class="ars">${x.a.map(e=>`<span>${esc(V[e[0]].n)}</span>`).join("")}</span></summary><div class="body">${x.a.map(e=>{const A=V[e[0]];const vs=e[2]?A.v.filter(v=>v.bf):A.v;return `<div class="ar"><div class="area">${esc(A.n)}${A.s?` <small>${esc(A.s)}</small>`:""}</div><div class="slots">${e[1].map(s=>`<span class="slot"><b>${esc(s)}</b></span>`).join("")}${e[2]?'<span class="slot">الفطار بس هنا، فالليستة فطار وقهوة</span>':""}</div><div class="grid">${vs.map(v=>card(v,x.pick)).join("")}</div><div class="empty hide">مفيش حاجة هنا بالفلتر ده.</div></div>`;}).join("")}</div></details>`).join("");
+const DS=[...document.querySelectorAll("details.day")];
+const openDay=id=>{DS.forEach(d=>d.open=d.id===id);const el=document.getElementById(id);if(el)el.scrollIntoView({block:"start"});};
+DS.forEach(d=>d.addEventListener("toggle",()=>{if(d.open){DS.forEach(o=>{if(o!==d)o.open=false;});d.scrollIntoView({block:"start"});}}));
+document.querySelectorAll("#days a").forEach(a=>a.onclick=e=>{e.preventDefault();openDay(a.getAttribute("href").slice(1));});
+if(location.hash)openDay(location.hash.slice(1));
+window.addEventListener("hashchange",()=>openDay(location.hash.slice(1)));
+let F="all",H=false;
+const apply=()=>{document.querySelectorAll(".card").forEach(c=>{const ok=(F==="all"||c.dataset.k===F)&&(!H||c.dataset.h==="1"||c.dataset.k==="coffee");c.classList.toggle("hide",!ok);});
+document.querySelectorAll(".ar").forEach(a=>{const any=a.querySelector(".card:not(.hide)");a.querySelector(".empty").classList.toggle("hide",!!any);});};
+document.querySelectorAll("#filters [data-f]").forEach(b=>b.onclick=()=>{F=b.dataset.f;document.querySelectorAll("#filters [data-f]").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));apply();});
+const hb=document.getElementById("hal");hb.onclick=()=>{H=!H;hb.setAttribute("aria-pressed",String(H));apply();};
+}
+</script>
+<script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{})</script></body>
+</html>
